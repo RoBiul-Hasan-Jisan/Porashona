@@ -1,0 +1,50 @@
+{
+  "name": "porashona-cse",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -H localhost",
+    "demo": "node scripts/demo.mjs",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --no-warnings --test tests/*.test.ts",
+    "postinstall": "node scripts/copy-monaco.mjs",
+    "admin": "node --env-file-if-exists=.env --env-file-if-exists=.env.local --experimental-strip-types --no-warnings scripts/make-admin.ts",
+    "seed": "node --env-file-if-exists=.env --env-file-if-exists=.env.local --experimental-strip-types --no-warnings scripts/seed-demo.ts",
+    "content": "node --experimental-strip-types --no-warnings scripts/build-content.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.0",
+    "@fontsource-variable/noto-sans-bengali": "^6.0.0",
+    "@fontsource-variable/nunito": "^6.0.0",
+    "@monaco-editor/react": "^4.7.0",
+    "@radix-ui/react-slot": "^1.5.6",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "firebase": "^13.5.1",
+    "firebase-admin": "^14.7.0",
+    "framer-motion": "^15.0.3",
+    "katex": "^0.19.3",
+    "lucide-react": "^1.96.0",
+    "monaco-editor": "^0.58.0",
+    "mongodb": "^8.0.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/katex": "^0.16.8",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

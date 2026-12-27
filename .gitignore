@@ -1,0 +1,9 @@
+node_modules
+.next
+public/monaco
+.env*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+data/
+demo-accounts.json
