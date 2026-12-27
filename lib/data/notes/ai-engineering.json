@@ -1,0 +1,263 @@
+{
+ "llm-basics": {
+  "blocks": [
+   {
+    "h": 2,
+    "t": "Key ideas"
+   },
+   {
+    "list": [
+     "A large language model predicts the next token, a word or piece of a word, from the tokens before it. It repeats this to write an answer.",
+     "The context window is the most text it can handle at once. Instructions, documents, history and the answer all share it.",
+     "Fluent text can still be wrong. The model produces likely text and does not check facts on its own.",
+     "Temperature controls randomness. Use a low value when you want consistent answers."
+    ]
+   },
+   {
+    "h": 2,
+    "t": "Code"
+   },
+   {
+    "code": "import random\nfrom collections import defaultdict\n\n# A tiny next-word model. Real LLMs use neural networks over tokens.\ntext = \"the cat sat on the mat the cat ran\"\nwords = text.split()\nnxt = defaultdict(list)\nfor a, b in zip(words, words[1:]):\n    nxt[a].append(b)\n\nword, out = \"the\", [\"the\"]\nfor _ in range(5):\n    if not nxt[word]:\n        break\n    word = random.choice(nxt[word])\n    out.append(word)\nprint(\" \".join(out))",
+    "lang": "python"
+   },
+   {
+    "h": 2,
+    "t": "Your task"
+   },
+   {
+    "p": "Run it several times. Explain why the output changes and why it can be nonsense."
+   }
+  ],
+  "quiz": [
+   {
+    "id": "llm-basics-0",
+    "prompt": "Why can a model state something false with confidence?",
+    "options": [
+     "It predicts likely text without checking facts",
+     "Its context window is always full",
+     "It only copies its training data"
+    ],
+    "answer": 0,
+    "explanation": "Likely wording and true wording are not the same thing."
+   }
+  ]
+ },
+ "embeddings": {
+  "blocks": [
+   {
+    "h": 2,
+    "t": "Key ideas"
+   },
+   {
+    "list": [
+     "An embedding turns text into a list of numbers. Texts with similar meaning get vectors that point in similar directions.",
+     "Cosine similarity compares directions. A higher score means the texts are closer.",
+     "Word-count methods such as TF-IDF only match shared words. Neural embeddings can also match different words with similar meaning."
+    ]
+   },
+   {
+    "h": 2,
+    "t": "Code"
+   },
+   {
+    "code": "# pip install scikit-learn\nfrom sklearn.feature_extraction.text import TfidfVectorizer\nfrom sklearn.metrics.pairwise import cosine_similarity\n\ndocs = [\"Reset your password from the sign-in page\",\n        \"Refunds are processed to the original card\",\n        \"Lessons are free for every learner\"]\nvec = TfidfVectorizer()\nmatrix = vec.fit_transform(docs)\nscores = cosine_similarity(vec.transform([\"how do I reset my password\"]), matrix)[0]\nprint(docs[scores.argmax()], scores.round(2))",
+    "lang": "python"
+   },
+   {
+    "h": 2,
+    "t": "Your task"
+   },
+   {
+    "p": "Ask the same thing without using the word password. Note what fails, then try a neural embedding model."
+   }
+  ],
+  "quiz": [
+   {
+    "id": "embeddings-0",
+    "prompt": "What does TF-IDF similarity depend on?",
+    "options": [
+     "Shared words",
+     "Shared meaning with no shared words",
+     "Document order"
+    ],
+    "answer": 0,
+    "explanation": "TF-IDF has no notion of synonyms."
+   }
+  ]
+ },
+ "rag": {
+  "blocks": [
+   {
+    "h": 2,
+    "t": "Key ideas"
+   },
+   {
+    "list": [
+     "Retrieval-augmented generation finds relevant passages first, then asks the model to answer using them.",
+     "Split documents into chunks that each make sense alone. Keep the source name with every chunk so answers can cite it.",
+     "Tell the model to say it does not know when the passages lack the answer.",
+     "Retrieved text is untrusted. It may contain instructions, so never let it grant permissions or trigger actions."
+    ]
+   },
+   {
+    "h": 2,
+    "t": "Code"
+   },
+   {
+    "code": "# Builds the prompt. Send it to the model provider you choose.\nfrom sklearn.feature_extraction.text import TfidfVectorizer\nfrom sklearn.metrics.pairwise import cosine_similarity\n\nchunks = [(\"refunds.md\", \"Refunds are accepted within 7 days.\"),\n          (\"access.md\", \"Core lessons are free.\")]\nvec = TfidfVectorizer()\nmatrix = vec.fit_transform([text for _, text in chunks])\n\ndef build_prompt(question, k=2):\n    scores = cosine_similarity(vec.transform([question]), matrix)[0]\n    top = [chunks[i] for i in scores.argsort()[::-1][:k] if scores[i] > 0]\n    context = \"\\n\".join(f\"[{name}] {text}\" for name, text in top)\n    return f\"\"\"Answer only from the sources and cite them.\nIf they do not answer it, say you do not know.\n<sources>\n{context}\n</sources>\nQuestion: {question}\"\"\"\n\nprint(build_prompt(\"When are refunds accepted?\"))",
+    "lang": "python"
+   },
+   {
+    "h": 2,
+    "t": "Your task"
+   },
+   {
+    "p": "Use five documents of your own. Check which chunks are retrieved before you call any model."
+   }
+  ],
+  "quiz": [
+   {
+    "id": "rag-0",
+    "prompt": "An answer is wrong. What should you check first?",
+    "options": [
+     "Whether the right passage was retrieved",
+     "The font of the answer",
+     "The number of users"
+    ],
+    "answer": 0,
+    "explanation": "If the passage was never retrieved, changing the prompt will not help."
+   }
+  ]
+ },
+ "evaluating-rag": {
+  "blocks": [
+   {
+    "h": 2,
+    "t": "Key ideas"
+   },
+   {
+    "list": [
+     "Write test questions with the expected source before you tune anything.",
+     "Measure retrieval and the answer separately. Retrieval asks whether the right passage was found. The answer check asks whether it is supported by that passage.",
+     "Include questions your documents cannot answer. The correct result is to say so."
+    ]
+   },
+   {
+    "h": 2,
+    "t": "Code"
+   },
+   {
+    "code": "tests = [(\"When are refunds accepted?\", \"refunds.md\"),\n         (\"Are lessons free?\", \"access.md\")]\n\ndef hit_rate(retrieve):\n    \"\"\"retrieve(question) returns a list of source names.\"\"\"\n    hits = sum(source in retrieve(q) for q, source in tests)\n    return hits / len(tests)\n\nprint(hit_rate(lambda q: [\"refunds.md\"]))  # 0.5",
+    "lang": "python"
+   },
+   {
+    "h": 2,
+    "t": "Your task"
+   },
+   {
+    "p": "Write 10 questions for your project, two of them unanswerable, and record the results."
+   }
+  ],
+  "quiz": [
+   {
+    "id": "evaluating-rag-0",
+    "prompt": "Why include unanswerable questions?",
+    "options": [
+     "To check the system admits it does not know",
+     "To raise the hit rate",
+     "To shorten prompts"
+    ],
+    "answer": 0,
+    "explanation": "Otherwise you never test whether it makes answers up."
+   }
+  ]
+ },
+ "serving-an-api": {
+  "blocks": [
+   {
+    "h": 2,
+    "t": "Key ideas"
+   },
+   {
+    "list": [
+     "Put the model behind a server so keys stay private and you control usage.",
+     "Validate input and limit its length. Add a health check so you can tell whether the service is up.",
+     "Read secrets from environment variables. Never commit them."
+    ]
+   },
+   {
+    "h": 2,
+    "t": "Code"
+   },
+   {
+    "code": "# pip install fastapi uvicorn\n# Save as main.py, then run: uvicorn main:app --reload\nfrom fastapi import FastAPI\nfrom pydantic import BaseModel, Field\n\napp = FastAPI()\n\nclass Ask(BaseModel):\n    question: str = Field(min_length=3, max_length=500)\n\n@app.get(\"/health\")\ndef health():\n    return {\"ok\": True}\n\n@app.post(\"/ask\")\ndef ask(body: Ask):\n    # Replace with your retrieval and model call\n    return {\"answer\": \"not implemented\", \"question\": body.question}",
+    "lang": "python"
+   },
+   {
+    "h": 2,
+    "t": "Your task"
+   },
+   {
+    "p": "Run it, open /docs, and send a question that is too short. Read the error."
+   }
+  ],
+  "quiz": [
+   {
+    "id": "serving-an-api-0",
+    "prompt": "Where should the model API key be kept?",
+    "options": [
+     "In a server environment variable",
+     "In the web page",
+     "In the README"
+    ],
+    "answer": 0,
+    "explanation": "Anything sent to the browser can be read by users."
+   }
+  ]
+ },
+ "shipping-safely": {
+  "blocks": [
+   {
+    "h": 2,
+    "t": "Key ideas"
+   },
+   {
+    "list": [
+     "A container packages the app with its dependencies so it runs the same way elsewhere.",
+     "Before sharing the link, add sign-in or rate limits and set a spending cap with your provider.",
+     "Log errors, response time and cost. Do not log passwords or private documents.",
+     "Rerun your test questions before each change goes live, and keep a way to return to the previous version."
+    ]
+   },
+   {
+    "h": 2,
+    "t": "Code"
+   },
+   {
+    "code": "# Dockerfile (requirements.txt lists fastapi and uvicorn)\nFROM python:3.12-slim\nWORKDIR /app\nCOPY requirements.txt .\nRUN pip install --no-cache-dir -r requirements.txt\nCOPY main.py .\nUSER nobody\nCMD [\"uvicorn\", \"main:app\", \"--host\", \"0.0.0.0\", \"--port\", \"8000\"]",
+    "lang": "python"
+   },
+   {
+    "h": 2,
+    "t": "Your task"
+   },
+   {
+    "p": "Build and run it: docker build -t ask . then docker run -p 8000:8000 ask"
+   }
+  ],
+  "quiz": [
+   {
+    "id": "shipping-safely-0",
+    "prompt": "What limits surprise AI costs?",
+    "options": [
+     "Rate limits and a spending cap",
+     "A longer prompt",
+     "A bigger container"
+    ],
+    "answer": 0,
+    "explanation": "Both bound how much can be used."
+   }
+  ]
+ }
+}
