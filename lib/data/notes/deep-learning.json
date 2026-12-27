@@ -1,0 +1,718 @@
+{
+ "dl-intro": {
+  "blocks": [
+   {
+    "h": 2,
+    "t": "What is Deep Learning?"
+   },
+   {
+    "p": "Deep Learning is a specialized subfield of Machine Learning that uses neural networks with multiple layers to progressively extract higher-level features from raw input."
+   },
+   {
+    "h": 3,
+    "t": "Real-world Analogy"
+   },
+   {
+    "p": "Think of deep learning like a human brain processing visual information: low-level neurons detect edges, mid-level neurons recognize shapes, and high-level neurons identify complete objects like faces or cars."
+   },
+   {
+    "h": 2,
+    "t": "AI Hierarchy: The Relationship"
+   },
+   {
+    "p": "Deep Learning exists within the broader domains of Artificial Intelligence and Machine Learning."
+   },
+   {
+    "h": 3,
+    "t": "Artificial Intelligence"
+   },
+   {
+    "p": "Broadest field - intelligent machines"
+   },
+   {
+    "h": 3,
+    "t": "Machine Learning"
+   },
+   {
+    "p": "Learn from data without explicit programming"
+   },
+   {
+    "h": 3,
+    "t": "Deep Learning"
+   },
+   {
+    "p": "Neural networks with multiple layers"
+   },
+   {
+    "h": 2,
+    "t": "Machine Learning vs Deep Learning"
+   },
+   {
+    "h": 3,
+    "t": "Machine Learning"
+   },
+   {
+    "p": "A subset of AI that enables systems to learn from data and improve from experience without being explicitly programmed. ML algorithms use statistical methods to find patterns."
+   },
+   {
+    "h": 3,
+    "t": "Deep Learning"
+   },
+   {
+    "p": "A specialized subset of ML based on artificial neural networks with multiple layers that progressively extract higher-level features from raw input."
+   },
+   {
+    "h": 3,
+    "t": "✓ ML is Ideal For:"
+   },
+   {
+    "list": [
+     "Smaller datasets with clear features",
+     "Projects with limited computational resources",
+     "Applications requiring model interpretability",
+     "Structured data problems"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "✓ DL Shines With:"
+   },
+   {
+    "list": [
+     "Complex pattern recognition tasks",
+     "Unstructured data (images, audio, text)",
+     "Abundant data and computing power",
+     "State-of-the-art performance needs"
+    ]
+   },
+   {
+    "h": 2,
+    "t": "Neural Network Architecture"
+   },
+   {
+    "p": "A Neural Network is a computational model inspired by the human brain, learning patterns through interconnected layers of artificial neurons."
+   },
+   {
+    "p": "Input Layer → Hidden Layers → Output Layer"
+   },
+   {
+    "h": 3,
+    "t": "Input Layer"
+   },
+   {
+    "p": "Receives raw data (images, text, audio, numbers)"
+   },
+   {
+    "h": 3,
+    "t": "Hidden Layers"
+   },
+   {
+    "p": "Extract features and learn complex patterns"
+   },
+   {
+    "h": 3,
+    "t": "Weights & Biases"
+   },
+   {
+    "p": "Adjustable parameters optimized during training"
+   },
+   {
+    "h": 3,
+    "t": "Output Layer"
+   },
+   {
+    "p": "Produces predictions or decisions"
+   },
+   {
+    "h": 2,
+    "t": "Types of Neural Networks"
+   },
+   {
+    "p": "Different architectures are designed for different types of data and problems."
+   },
+   {
+    "h": 3,
+    "t": "ANN"
+   },
+   {
+    "p": "Key Strength: Versatility"
+   },
+   {
+    "p": "Primary Data: Tabular data"
+   },
+   {
+    "p": "Memory: No"
+   },
+   {
+    "p": "Difficulty: Easier"
+   },
+   {
+    "p": "Applications:"
+   },
+   {
+    "list": [
+     "Classification",
+     "Regression",
+     "Pattern Recognition"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "CNN"
+   },
+   {
+    "p": "Key Strength: Spatial patterns"
+   },
+   {
+    "p": "Primary Data: Images"
+   },
+   {
+    "p": "Memory: No"
+   },
+   {
+    "p": "Difficulty: Moderate"
+   },
+   {
+    "p": "Applications:"
+   },
+   {
+    "list": [
+     "Image Recognition",
+     "Object Detection",
+     "Medical Imaging"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "RNN"
+   },
+   {
+    "p": "Key Strength: Sequential data"
+   },
+   {
+    "p": "Primary Data: Text/Time series"
+   },
+   {
+    "p": "Memory: Yes"
+   },
+   {
+    "p": "Difficulty: Harder"
+   },
+   {
+    "p": "Applications:"
+   },
+   {
+    "list": [
+     "Speech Recognition",
+     "Text Generation",
+     "Time Series Prediction"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "GAN"
+   },
+   {
+    "p": "Key Strength: Generation"
+   },
+   {
+    "p": "Primary Data: Images/Text"
+   },
+   {
+    "p": "Memory: No"
+   },
+   {
+    "p": "Difficulty: Very challenging"
+   },
+   {
+    "p": "Applications:"
+   },
+   {
+    "list": [
+     "Image Generation",
+     "Data Augmentation",
+     "Super-Resolution"
+    ]
+   },
+   {
+    "h": 2,
+    "t": "Accuracy Evolution on ImageNet"
+   },
+   {
+    "h": 3,
+    "t": "Key Milestones"
+   },
+   {
+    "p": "2010: ML: 72%"
+   },
+   {
+    "p": "2012: AlexNet: 84.7%"
+   },
+   {
+    "p": "2015: ResNet: 96.4%"
+   },
+   {
+    "p": "2021+: 99%+"
+   },
+   {
+    "h": 2,
+    "t": "Industry Impact & Adoption"
+   },
+   {
+    "h": 2,
+    "t": "Common Challenges"
+   },
+   {
+    "h": 3,
+    "t": "Data Requirements"
+   },
+   {
+    "p": "Deep learning models typically require massive amounts of labeled data to perform well."
+   },
+   {
+    "h": 3,
+    "t": "Computational Cost"
+   },
+   {
+    "p": "Training deep networks requires significant GPU/TPU resources and time."
+   },
+   {
+    "h": 3,
+    "t": "Interpretability"
+   },
+   {
+    "p": "Deep learning models are often \"black boxes\" - understanding why they make decisions is difficult."
+   },
+   {
+    "h": 2,
+    "t": "Key Takeaways"
+   },
+   {
+    "h": 3,
+    "t": "Deep Learning = Neural Networks with Multiple Layers"
+   },
+   {
+    "p": "Automatically learn features from data without manual engineering"
+   },
+   {
+    "h": 3,
+    "t": "Success Drivers"
+   },
+   {
+    "p": "Big Data + Powerful Hardware + Better Algorithms + Open-source"
+   },
+   {
+    "h": 3,
+    "t": "When to Use DL"
+   },
+   {
+    "p": "Large datasets, unstructured data, maximum accuracy needed"
+   },
+   {
+    "h": 3,
+    "t": "Considerations"
+   },
+   {
+    "p": "Data requirements, interpretability, computational cost"
+   }
+  ],
+  "quiz": []
+ },
+ "type-NN": {
+  "blocks": [
+   {
+    "p": "Deep Learning · Architecture Guide"
+   },
+   {
+    "h": 2,
+    "t": "Types of Neural Networks"
+   },
+   {
+    "p": "A structured reference covering the five core families of neural networks — their architectures, training dynamics, variants, and applications."
+   },
+   {
+    "p": "01"
+   },
+   {
+    "h": 2,
+    "t": "Multi-Layer PerceptronFeed-Forward"
+   },
+   {
+    "p": "MLPs (also called"
+   },
+   {
+    "p": ") are the simplest feed-forward neural networks. Data passes linearly from input to output, making them ideal for supervised learning — classification and regression — especially where non-linear relationships exist in data."
+   },
+   {
+    "p": "architecture"
+   },
+   {
+    "p": "training process"
+   },
+   {
+    "p": "Forward pass"
+   },
+   {
+    "p": "Data flows through layers generating predictions"
+   },
+   {
+    "p": "Backpropagation"
+   },
+   {
+    "p": "Error propagated backward to adjust weights"
+   },
+   {
+    "p": "Gradient descent"
+   },
+   {
+    "p": "Connection strengths updated iteratively"
+   },
+   {
+    "p": "Strengths"
+   },
+   {
+    "list": [
+     "Universal function approximators",
+     "Good for non-linear tabular data",
+     "Simple, versatile architecture"
+    ]
+   },
+   {
+    "p": "Limitations"
+   },
+   {
+    "list": [
+     "Cannot handle spatial data (images)",
+     "Struggles with sequential data",
+     "Requires flattened input"
+    ]
+   },
+   {
+    "p": "02"
+   },
+   {
+    "h": 2,
+    "t": "Convolutional Neural NetworksSpatial"
+   },
+   {
+    "p": "CNNs are feed-forward networks requiring at least one"
+   },
+   {
+    "p": ". Specialized for grid-like data (images, video), they are the backbone of computer vision — from self-driving cars to medical imaging."
+   },
+   {
+    "p": "pipeline"
+   },
+   {
+    "p": "Key operations"
+   },
+   {
+    "list": [
+     "Kernels — small filter matrices that extract features",
+     "Feature maps — outputs after applying filters",
+     "Max pooling — selects maximum in region",
+     "Stride — controls filter movement step",
+     "Padding — preserves spatial dimensions"
+    ]
+   },
+   {
+    "p": "Famous architectures"
+   },
+   {
+    "list": [
+     "LeNet-5 (1998) — digit recognition pioneer",
+     "AlexNet (2012) — ImageNet winner",
+     "VGGNet (2014) — depth demonstrated",
+     "ResNet (2015) — skip connections",
+     "Inception/GoogLeNet — multi-scale"
+    ]
+   },
+   {
+    "p": "03"
+   },
+   {
+    "h": 2,
+    "t": "Recurrent Neural NetworksSequential"
+   },
+   {
+    "p": "RNNs process sequential data by maintaining a hidden state that carries memory across time steps. The output is"
+   },
+   {
+    "p": ", enabling temporal pattern recognition. Widely paired with LSTM for NLP applications like Siri."
+   },
+   {
+    "p": "unrolled through time"
+   },
+   {
+    "p": "h0"
+   },
+   {
+    "p": "x0"
+   },
+   {
+    "p": "t=0"
+   },
+   {
+    "p": "h1"
+   },
+   {
+    "p": "t=1"
+   },
+   {
+    "p": "h2"
+   },
+   {
+    "p": "t=2"
+   },
+   {
+    "p": "h3"
+   },
+   {
+    "p": "t=3"
+   },
+   {
+    "p": "Each time step shares the same weights (W x , W h )"
+   },
+   {
+    "p": "h t = tanh(W x · x t + W h · h t-1 + b)"
+   },
+   {
+    "p": "x_t: input at t · h_t: hidden state at t · W_x, W_h: weight matrices · b: bias"
+   },
+   {
+    "p": "variants"
+   },
+   {
+    "p": "LSTM"
+   },
+   {
+    "p": "Input, forget & output gates. Cell state stores long-term memory. Mitigates vanishing/exploding gradients."
+   },
+   {
+    "p": "GRU"
+   },
+   {
+    "p": "Reset & update gates only. Fewer parameters than LSTM. Faster training with similar performance."
+   },
+   {
+    "p": "Bidirectional RNN"
+   },
+   {
+    "p": "Two directions: forward & backward. Captures both past and future context for richer representations."
+   },
+   {
+    "p": "Deep RNN"
+   },
+   {
+    "p": "Multiple stacked recurrent layers. Learns more abstract temporal hierarchies from sequences."
+   },
+   {
+    "p": "Applications"
+   },
+   {
+    "list": [
+     "Natural language processing",
+     "Speech recognition",
+     "Time-series prediction",
+     "Sequence generation"
+    ]
+   },
+   {
+    "p": "Challenges"
+   },
+   {
+    "list": [
+     "Vanishing / exploding gradients",
+     "Slow sequential processing",
+     "Limited memory on long sequences"
+    ]
+   },
+   {
+    "p": "04"
+   },
+   {
+    "h": 2,
+    "t": "AutoencodersUnsupervised"
+   },
+   {
+    "p": "Autoencoders learn efficient compressed representations through an encoder–bottleneck–decoder structure. Primarily used for"
+   },
+   {
+    "p": "of text, images, and video, and for feature learning without labeled data."
+   },
+   {
+    "p": "encoder → bottleneck → decoder"
+   },
+   {
+    "p": "variants"
+   },
+   {
+    "p": "Vanilla Autoencoder"
+   },
+   {
+    "p": "Basic encoder-decoder. Undercomplete latent space. Used for dimensionality reduction."
+   },
+   {
+    "p": "VAE"
+   },
+   {
+    "p": "Probabilistic encoder. Adds KL divergence loss. Can generate new samples from latent space."
+   },
+   {
+    "p": "Denoising AE"
+   },
+   {
+    "p": "Input is deliberately corrupted. Must reconstruct clean output. Learns noise-invariant features."
+   },
+   {
+    "p": "Sparse AE"
+   },
+   {
+    "p": "Penalizes active neurons. Only a small subset fires at once. More efficient representations."
+   },
+   {
+    "p": "05"
+   },
+   {
+    "h": 2,
+    "t": "Generative Adversarial NetworksGenerative"
+   },
+   {
+    "p": "GANs employ two competing networks in an adversarial game: a"
+   },
+   {
+    "p": "that creates synthetic data and a"
+   },
+   {
+    "p": "that distinguishes real from fake. Used to generate images, music, and stories."
+   },
+   {
+    "p": "min G max D V(D,G) = 𝔼 x~p_data [log D(x)] + 𝔼 z~p_z [log(1 − D(G(z)))]"
+   },
+   {
+    "p": "G: generator · D: discriminator · z: random noise · Nash equilibrium = convergence"
+   },
+   {
+    "p": "DCGAN"
+   },
+   {
+    "p": "Uses CNNs in both networks. Better training stability and higher resolution outputs."
+   },
+   {
+    "p": "CycleGAN"
+   },
+   {
+    "p": "Domain translation without paired examples. Cycle consistency enforces coherent mapping."
+   },
+   {
+    "p": "StyleGAN"
+   },
+   {
+    "p": "Separates content from style. Progressive training. State-of-the-art image generation quality."
+   },
+   {
+    "p": "Conditional GAN"
+   },
+   {
+    "p": "Generates samples conditioned on class labels. Enables text-to-image and image translation."
+   },
+   {
+    "p": "comparison"
+   },
+   {
+    "rows": [
+     [
+      "Type",
+      "Data",
+      "Memory",
+      "Supervised",
+      "Primary use"
+     ],
+     [
+      "MLP",
+      "Tabular",
+      "No",
+      "Yes",
+      "Classification, regression"
+     ],
+     [
+      "CNN",
+      "Grid (images)",
+      "No",
+      "Yes",
+      "Computer vision"
+     ],
+     [
+      "RNN",
+      "Sequential",
+      "Yes",
+      "Yes",
+      "NLP, time series"
+     ],
+     [
+      "Autoencoder",
+      "Any",
+      "No",
+      "No*",
+      "Dimensionality reduction"
+     ],
+     [
+      "GAN",
+      "Any",
+      "No",
+      "No*",
+      "Synthetic data generation"
+     ]
+    ]
+   },
+   {
+    "p": "* Self-supervised — creates its own supervision signal"
+   },
+   {
+    "p": "evolution timeline"
+   },
+   {
+    "p": "1950s"
+   },
+   {
+    "p": "Perceptron"
+   },
+   {
+    "p": "1980–90s"
+   },
+   {
+    "p": "MLP + Backprop"
+   },
+   {
+    "p": "1990s"
+   },
+   {
+    "p": "CNN & RNN"
+   },
+   {
+    "p": "2012–15"
+   },
+   {
+    "p": "Deep CNN era"
+   },
+   {
+    "p": "2017+"
+   },
+   {
+    "p": "Transformers"
+   },
+   {
+    "p": "references & further reading"
+   },
+   {
+    "list": [
+     "Goodfellow, I., Bengio, Y., & Courville, A. (2016).Deep Learning. MIT Press.",
+     "LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning.Nature, 521(7553), 436-444.",
+     "Schmidhuber, J. (2015). Deep learning in neural networks: An overview.Neural Networks, 61, 85-117.",
+     "https://playground.tensorflow.org Copied!— Interactive neural network visualization"
+    ]
+   }
+  ],
+  "quiz": []
+ }
+}
