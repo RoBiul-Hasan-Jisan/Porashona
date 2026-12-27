@@ -1,0 +1,1060 @@
+{
+ "ai-engineering": [
+  {
+   "slug": "llm-basics",
+   "title": "How language models work",
+   "minutes": 3,
+   "summary": "Run it several times. Explain why the output changes and why it can be nonsense."
+  },
+  {
+   "slug": "embeddings",
+   "title": "Embeddings and similarity search",
+   "minutes": 3,
+   "summary": "Ask the same thing without using the word password. Note what fails, then try a neural embedding model."
+  },
+  {
+   "slug": "rag",
+   "title": "Build a retrieval pipeline",
+   "minutes": 3,
+   "summary": "Use five documents of your own. Check which chunks are retrieved before you call any model."
+  },
+  {
+   "slug": "evaluating-rag",
+   "title": "Test your answers",
+   "minutes": 3,
+   "summary": "Write 10 questions for your project, two of them unanswerable, and record the results."
+  },
+  {
+   "slug": "serving-an-api",
+   "title": "Serve your model as an API",
+   "minutes": 3,
+   "summary": "Run it, open /docs, and send a question that is too short. Read the error."
+  },
+  {
+   "slug": "shipping-safely",
+   "title": "Deploy, limit and monitor",
+   "minutes": 3,
+   "summary": "Build and run it: docker build -t ask . then docker run -p 8000:8000 ask"
+  }
+ ],
+ "dsa": [
+  {
+   "slug": "arrays",
+   "title": "Arrays",
+   "minutes": 4,
+   "summary": "An array is a fundamental data structure that stores elements in contiguous memory locations. Think of it like a row of boxes, where each box can hold one item and has a number (index) so you can find it quickly."
+  },
+  {
+   "slug": "linked-lists",
+   "title": "Linked Lists",
+   "minutes": 8,
+   "summary": "A Linked List is a linear data structure where elements are stored in nodes, and each node points to the next node in the sequence. Unlike arrays, linked list elements are not stored in contiguous memory locations - they are connected through pointers."
+  },
+  {
+   "slug": "graphs",
+   "title": "Graphs",
+   "minutes": 5,
+   "summary": "A graph is a non-linear data structure consisting of nodes (vertices) and edges connecting these nodes. Think of it as a network of interconnected points, like social networks, road maps, or web pages linked together.",
+   "visualizer": "graph"
+  },
+  {
+   "slug": "bfsandbfs",
+   "title": "BFS and DFS",
+   "minutes": 23,
+   "summary": "Comprehensive guide to essential graph algorithms with implementations, patterns, and interview strategies."
+  },
+  {
+   "slug": "cycles",
+   "title": "Cycles",
+   "minutes": 20,
+   "summary": "Comprehensive guide to cycle detection, enumeration, and analysis with advanced algorithms and real-world applications."
+  },
+  {
+   "slug": "shortestpath",
+   "title": "Shortest Path",
+   "minutes": 10,
+   "summary": "Comprehensive guide to all shortest path algorithms with implementations, comparisons, and applications."
+  },
+  {
+   "slug": "spanningtree",
+   "title": "Minimum Spanning Tree",
+   "minutes": 11,
+   "summary": "Complete guide to MST algorithms: Prim's, Kruskal's, Boruvka's, and their applications in network design and optimization."
+  },
+  {
+   "slug": "topologicalsorting",
+   "title": "Topological Sorting",
+   "minutes": 11,
+   "summary": "Complete guide to topological sorting, DAG algorithms, and their applications in scheduling, dependency resolution, and path finding."
+  },
+  {
+   "slug": "two-sum",
+   "title": "Two Sum",
+   "minutes": 5,
+   "summary": "Given an integer array nums and an integer target , return the indices of two different elements such that their sum is target ."
+  }
+ ],
+ "operating-systems": [
+  {
+   "slug": "os-deep-overview",
+   "title": "Operating System Foundations in Depth",
+   "part": "In depth: foundations, processes and CPU",
+   "summary": "An operating system is the software that manages the hardware on behalf of every other program. No single definition fits all systems, so it helps to look at it from two sides. To the user it is what makes the computer convenient. To the machine it is a resource allocator that decides who gets the CPU, memory and devices, and a control program that stops programs from misusing them.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-deep-structures",
+   "title": "Services, System Calls and Kernel Design",
+   "part": "In depth: foundations, processes and CPU",
+   "summary": "Some services help the user: a command line or graphical interface, loading and running programs, I/O, file manipulation, communication between processes and error detection. Others keep the system itself efficient: resource allocation, accounting, protection and security.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-deep-processes",
+   "title": "Processes and Communication Between Them",
+   "part": "In depth: foundations, processes and CPU",
+   "summary": "A process is a program in execution. Its memory has a text section (code), data (initialised globals), BSS (globals that start as zero), a heap that grows with dynamic allocation and a stack holding function frames.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-deep-threads",
+   "title": "Threads and Multicore Programming",
+   "part": "In depth: foundations, processes and CPU",
+   "summary": "A thread is one path of execution inside a process. It has its own program counter, registers and stack, and shares the code, data and open files with the other threads of that process. Threads give responsiveness, cheap sharing, lower cost than processes and use of several cores.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-deep-scheduling",
+   "title": "CPU Scheduling Theory and Worked Problems",
+   "part": "In depth: foundations, processes and CPU",
+   "summary": "A process alternates between CPU bursts and I/O waits. When the CPU becomes free, the short-term scheduler picks a ready process and the dispatcher performs the switch; the time it takes is dispatch latency. Scheduling is preemptive if the CPU can be taken away, and non-preemptive if a process keeps it until it blocks or ends.",
+   "minutes": 4,
+   "visualizer": "scheduling"
+  },
+  {
+   "slug": "os-deep-synchronization",
+   "title": "Synchronization Theory",
+   "part": "In depth: synchronization and memory",
+   "summary": "When two threads update shared data and the result depends on timing, we have a race condition. count++ is really three steps (load, add, store), so two increments can overlap and one is lost.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-deep-classic-problems",
+   "title": "Classic Synchronization Problems",
+   "part": "In depth: synchronization and memory",
+   "summary": "Producers add to a buffer of n slots and consumers remove. Use a mutex, a semaphore empty = n and a semaphore full = 0.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-deep-deadlocks",
+   "title": "Deadlock Theory and the Banker's Algorithm",
+   "part": "In depth: synchronization and memory",
+   "summary": "Deadlock is possible only when all four hold together.",
+   "minutes": 4,
+   "visualizer": "deadlock"
+  },
+  {
+   "slug": "os-deep-main-memory",
+   "title": "Main Memory Management",
+   "part": "In depth: synchronization and memory",
+   "summary": "A CPU generates a logical (virtual) address and the memory unit sees a physical address. The memory management unit translates between them while the program runs. Binding can happen at compile time, at load time or at execution time; modern systems use execution time, so a process can be placed anywhere.",
+   "minutes": 4,
+   "visualizer": "paging"
+  },
+  {
+   "slug": "os-deep-virtual-memory",
+   "title": "Virtual Memory and Paging Policies",
+   "part": "In depth: synchronization and memory",
+   "summary": "A program does not need all of itself in memory at once. Virtual memory separates the logical space from physical memory, so programs can be larger than RAM, more of them fit and startup is faster.",
+   "minutes": 4,
+   "visualizer": "paging"
+  },
+  {
+   "slug": "os-deep-mass-storage",
+   "title": "Mass Storage and Disk Scheduling",
+   "part": "In depth: storage, I/O and file systems",
+   "summary": "A hard disk has spinning platters divided into tracks and sectors, with heads on a moving arm. Access time is mainly seek time (moving the arm) plus rotational latency (waiting for the sector). At 7200 RPM one turn takes 8.33 ms, so the average wait is half of that, about 4.17 ms.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-deep-io-systems",
+   "title": "I/O Systems",
+   "part": "In depth: storage, I/O and file systems",
+   "summary": "A device connects through a port or bus and is run by a controller with registers for data, status and commands. The CPU reaches them with special I/O instructions or, more often, memory-mapped I/O.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-deep-file-interface",
+   "title": "File System Interface",
+   "part": "In depth: storage, I/O and file systems",
+   "summary": "A file is a named collection of related data on secondary storage. Its attributes include name, identifier, type, location, size, protection, times and owner. The basic operations are create, open, read, write, seek, delete and truncate.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-deep-file-implementation",
+   "title": "File System Implementation",
+   "part": "In depth: storage, I/O and file systems",
+   "summary": "Application → Logical file system → File organisation → Basic file system → Drivers → Device",
+   "minutes": 4
+  },
+  {
+   "slug": "os-deep-file-internals",
+   "title": "Mounting, Virtual File Systems and Sharing",
+   "part": "In depth: storage, I/O and file systems",
+   "summary": "A device is divided into partitions or combined into volumes, each holding a file system or raw data. Mounting attaches a file system at a directory, the mount point, so users see one tree. The root file system is mounted at boot.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-deep-security",
+   "title": "Security Threats and Defences",
+   "part": "In depth: security, virtualization and case studies",
+   "summary": "A system is secure when its resources are used only as intended. Attacks target confidentiality (reading), integrity (changing), availability (denying service) and authenticity. Security must cover the physical machine, the network, the operating system and the applications, and people are part of it.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-deep-protection",
+   "title": "Protection Models and Access Control",
+   "part": "In depth: security, virtualization and case studies",
+   "summary": "Security deals with attackers and the outside world. Protection is the internal mechanism that controls which process or user may use which resource, and how.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-deep-virtual-machines",
+   "title": "Virtualization in Depth",
+   "part": "In depth: security, virtualization and case studies",
+   "summary": "A hypervisor (virtual machine monitor) runs on a host and gives each guest the illusion of its own hardware. Benefits are isolation, consolidation of servers, snapshots, cloning, migration and testing other systems.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-deep-distributed",
+   "title": "Networks and Distributed Systems",
+   "part": "In depth: security, virtualization and case studies",
+   "summary": "A distributed system is a set of computers with no shared memory or clock, connected by a network. It offers resource sharing, speedup, and reliability, since other machines can continue when one fails.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-deep-linux",
+   "title": "Case Study: Linux",
+   "part": "In depth: security, virtualization and case studies",
+   "summary": "Linus Torvalds started Linux in 1991. It is a UNIX-like, open-source kernel, combined with GNU tools and other software into distributions. It aims at speed, standards compliance and portability.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-deep-windows",
+   "title": "Case Study: Windows",
+   "part": "In depth: security, virtualization and case studies",
+   "summary": "Modern Windows descends from Windows NT, designed in the late 1980s under Dave Cutler for security, reliability, portability and compatibility with older software. Windows 10 and 11 belong to this family.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-introduction",
+   "title": "What an Operating System Does",
+   "part": "Introduction and CPU virtualization",
+   "summary": "An operating system sits between programs and hardware. It makes the machine easy to use and shares it fairly and safely.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-processes",
+   "title": "The Process",
+   "part": "Introduction and CPU virtualization",
+   "summary": "A program is instructions stored on disk. A process is that program while it runs, together with its state.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-process-api",
+   "title": "Process API: fork, exec and wait",
+   "part": "Introduction and CPU virtualization",
+   "summary": "fork() returns twice: 0 in the child and the child's ID in the parent.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-direct-execution",
+   "title": "Limited Direct Execution",
+   "part": "Introduction and CPU virtualization",
+   "summary": "Run the program directly on the CPU so it is fast, but limit what it can do so the OS stays in control.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-scheduling",
+   "title": "CPU Scheduling Basics",
+   "part": "Introduction and CPU virtualization",
+   "summary": "Jobs A, B, C arrive together and need 100, 10 and 10 units.",
+   "minutes": 4,
+   "visualizer": "scheduling"
+  },
+  {
+   "slug": "os-mlfq",
+   "title": "Multi-Level Feedback Queue",
+   "part": "Introduction and CPU virtualization",
+   "summary": "Get short response times for interactive work and good turnaround, without knowing job lengths in advance.",
+   "minutes": 4,
+   "visualizer": "scheduling"
+  },
+  {
+   "slug": "os-lottery",
+   "title": "Proportional Share Scheduling",
+   "part": "Introduction and CPU virtualization",
+   "summary": "In lottery scheduling each job holds tickets. The scheduler draws a random ticket and runs its owner, so a job with 75 of 100 tickets gets about 75% of the CPU over time.",
+   "minutes": 4,
+   "visualizer": "scheduling"
+  },
+  {
+   "slug": "os-multicpu",
+   "title": "Multiprocessor Scheduling",
+   "part": "Introduction and CPU virtualization",
+   "summary": "Each CPU has its own cache. Cache coherence hardware keeps copies consistent, but shared data still needs locks. A process runs faster on a CPU that already holds its data: cache affinity.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-address-spaces",
+   "title": "Address Spaces",
+   "part": "Memory virtualization",
+   "summary": "Each process sees its own address space, starting at address 0, though it actually lives elsewhere in physical memory.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-memory-api",
+   "title": "The Memory API",
+   "part": "Memory virtualization",
+   "summary": "Stack memory is allocated and freed automatically with function calls. Heap memory lasts until you free it.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-address-translation",
+   "title": "Address Translation: Base and Bounds",
+   "part": "Memory virtualization",
+   "summary": "The MMU translates every memory access. The simplest scheme uses two registers per CPU:",
+   "minutes": 4
+  },
+  {
+   "slug": "os-segmentation",
+   "title": "Segmentation",
+   "part": "Memory virtualization",
+   "summary": "Give code, heap and stack each their own base and bounds. Only used parts need physical memory.",
+   "minutes": 4,
+   "visualizer": "allocation"
+  },
+  {
+   "slug": "os-free-space",
+   "title": "Free Space Management",
+   "part": "Memory virtualization",
+   "summary": "An allocator keeps a free list. It splits a large block to satisfy a small request and coalesces neighbouring free blocks when they are returned. A header before each block records its size, so free needs only the pointer.",
+   "minutes": 4,
+   "visualizer": "allocation"
+  },
+  {
+   "slug": "os-paging",
+   "title": "Introduction to Paging",
+   "part": "Memory virtualization",
+   "summary": "Split the address space into pages and physical memory into frames of the same size. Any page can go in any frame, so there is no external fragmentation.",
+   "minutes": 4,
+   "visualizer": "paging"
+  },
+  {
+   "slug": "os-tlb",
+   "title": "Translation Lookaside Buffer",
+   "part": "Memory virtualization",
+   "summary": "The TLB in the MMU remembers recent VPN to PFN mappings. A hit translates quickly. A miss requires walking the page table, then the entry is cached.",
+   "minutes": 4,
+   "visualizer": "paging"
+  },
+  {
+   "slug": "os-small-page-tables",
+   "title": "Smaller Page Tables",
+   "part": "Memory virtualization",
+   "summary": "Linear tables spend entries on huge unused gaps.",
+   "minutes": 4,
+   "visualizer": "paging"
+  },
+  {
+   "slug": "os-swapping",
+   "title": "Swapping: Mechanisms",
+   "part": "Memory virtualization",
+   "summary": "The OS can keep some pages in swap space on disk. The present bit says whether a page is in memory.",
+   "minutes": 4,
+   "visualizer": "paging"
+  },
+  {
+   "slug": "os-page-replacement",
+   "title": "Swapping: Replacement Policies",
+   "part": "Memory virtualization",
+   "summary": "AMAT = memory time + miss rate × disk time. With 100 ns memory, 10 ms disk and 10% misses, AMAT is about 1 ms, so even rare misses dominate.",
+   "minutes": 4,
+   "visualizer": "paging"
+  },
+  {
+   "slug": "os-complete-vm",
+   "title": "Complete Virtual Memory Systems",
+   "part": "Memory virtualization",
+   "summary": "It combined segmentation with paging and used segmented FIFO with second-chance lists. It introduced demand zeroing (zero a page only when used) and copy-on-write (share pages until someone writes).",
+   "minutes": 4
+  },
+  {
+   "slug": "os-threads",
+   "title": "Concurrency and Threads",
+   "part": "Concurrency",
+   "summary": "Threads of one process share its address space but each has its own registers and stack. They give parallelism on many CPUs and let one thread wait for I/O while others work.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-thread-api",
+   "title": "The Thread API",
+   "part": "Concurrency",
+   "summary": "Keep critical sections short, initialise locks, check return codes, and never return a pointer to a thread's stack variable.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-locks",
+   "title": "Locks",
+   "part": "Concurrency",
+   "summary": "Mutual exclusion, fairness (no starvation) and performance.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-lock-data-structures",
+   "title": "Lock-based Concurrent Data Structures",
+   "part": "Concurrency",
+   "summary": "Add one lock around the whole structure. It is correct and often fast enough.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-condition-variables",
+   "title": "Condition Variables",
+   "part": "Concurrency",
+   "summary": "pthread_cond_wait releases the mutex and sleeps atomically, then reacquires it on waking. pthread_cond_signal wakes one waiter; broadcast wakes all.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-semaphores",
+   "title": "Semaphores",
+   "part": "Concurrency",
+   "summary": "A semaphore is an integer with two atomic operations. sem_wait decrements and blocks if no unit is available. sem_post increments and wakes a waiter.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-concurrency-bugs",
+   "title": "Concurrency Bugs",
+   "part": "Concurrency",
+   "summary": "These are very common: atomicity violations (a check and a use are separated) and order violations (B runs before A has set things up). Fix with locks or condition variables.",
+   "minutes": 4,
+   "visualizer": "deadlock"
+  },
+  {
+   "slug": "os-event-based",
+   "title": "Event-based Concurrency",
+   "part": "Concurrency",
+   "summary": "One thread waits for events and runs a short handler for each. With a single thread no locks are needed between handlers.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-io-devices",
+   "title": "I/O Devices",
+   "part": "Persistence",
+   "summary": "It exposes status, command and data registers. The OS waits until it is ready, writes data and a command, then waits for completion.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-hard-disks",
+   "title": "Hard Disk Drives",
+   "part": "Persistence",
+   "summary": "Platters spin; a head on an arm reads tracks divided into sectors.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-raid",
+   "title": "Redundant Arrays of Disks (RAID)",
+   "part": "Persistence",
+   "summary": "Parity is the XOR of the data blocks. A lost block is the XOR of the survivors.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-files-directories",
+   "title": "Files and Directories",
+   "part": "Persistence",
+   "summary": "A file is a byte array with a low-level name, its inode number. A directory maps human names to inode numbers, forming a tree.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-file-system-implementation",
+   "title": "File System Implementation",
+   "part": "Persistence",
+   "summary": "Superblock, inode bitmap, data bitmap, inode table and data blocks.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-ffs",
+   "title": "Fast File System",
+   "part": "Persistence",
+   "summary": "The early UNIX file system scattered inodes and data, causing long seeks and using only a tiny part of disk bandwidth.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-journaling",
+   "title": "Crash Consistency and Journaling",
+   "part": "Persistence",
+   "summary": "Appending a block updates data, the inode and the bitmap. A crash between writes can leave them disagreeing.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-lfs",
+   "title": "Log-structured File System",
+   "part": "Persistence",
+   "summary": "Memory caches serve most reads, so optimise writes: buffer updates and write them sequentially in large segments, never overwriting in place.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-ssd",
+   "title": "Flash-based SSDs",
+   "part": "Persistence",
+   "summary": "Data is read and programmed in pages but erased in much larger blocks. A page cannot be reprogrammed without erasing its block, and blocks wear out.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-data-integrity",
+   "title": "Data Integrity and Protection",
+   "part": "Persistence",
+   "summary": "Store a checksum with each block and verify on read: XOR, addition, Fletcher or CRC, trading strength for speed. Include the block's physical identity to catch misdirected writes, and keep a separate copy of checksums to catch lost writes.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-distributed-systems",
+   "title": "Distributed Systems",
+   "part": "Distributed systems, security and virtualization",
+   "summary": "Machines, disks and networks fail. Messages can be lost, delayed, duplicated or reordered.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-nfs",
+   "title": "Network File System (NFS)",
+   "part": "Distributed systems, security and virtualization",
+   "summary": "In NFSv2 the server keeps no record of open files. Each request carries everything needed: a file handle, offset and count.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-afs",
+   "title": "Andrew File System (AFS)",
+   "part": "Distributed systems, security and virtualization",
+   "summary": "On open the client fetches the whole file to its local disk; reads and writes are local; on close a changed file is sent back.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-security-intro",
+   "title": "Introduction to OS Security",
+   "part": "Distributed systems, security and virtualization",
+   "summary": "The OS matters because every program relies on it.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-authentication",
+   "title": "Authentication",
+   "part": "Distributed systems, security and virtualization",
+   "summary": "Based on something you know (password), have (token, phone) or are (fingerprint). Combining them is multi-factor authentication.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-access-control",
+   "title": "Access Control",
+   "part": "Distributed systems, security and virtualization",
+   "summary": "Rows are subjects, columns are objects, cells list rights.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-cryptography",
+   "title": "Protecting Data with Cryptography",
+   "part": "Distributed systems, security and virtualization",
+   "summary": "A cryptographic hash (SHA-256) detects change. A digital signature shows who produced data and that it is unchanged.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-distributed-security",
+   "title": "Distributed System Security",
+   "part": "Distributed systems, security and virtualization",
+   "summary": "A remote machine cannot be trusted just because it says who it is. Trust must be established with cryptography.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-virtual-machines",
+   "title": "Virtual Machine Monitors",
+   "part": "Distributed systems, security and virtualization",
+   "summary": "A virtual machine monitor (hypervisor) gives each guest OS the illusion of its own hardware. Uses: server consolidation, testing and isolation.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-monitors",
+   "title": "Monitors",
+   "part": "Distributed systems, security and virtualization",
+   "summary": "A monitor groups shared data with the methods that use it, and allows only one thread inside at a time. The language manages the lock.",
+   "minutes": 4
+  },
+  {
+   "slug": "process-thread",
+   "title": "Process vs Thread",
+   "minutes": 3,
+   "summary": "In operating systems, processes and threads are fundamental concepts for program execution. Understanding the difference between them is crucial for writing efficient software and acing technical interviews."
+  },
+  {
+   "slug": "cpu-scheduling-notes",
+   "title": "CPU Scheduling",
+   "minutes": 3,
+   "summary": "The scheduler chooses which ready process gets the CPU. Waiting time is turnaround time minus the CPU time needed.",
+   "visualizer": "scheduling"
+  },
+  {
+   "slug": "deadlocks-notes",
+   "title": "Deadlocks",
+   "minutes": 3,
+   "summary": "A deadlock needs mutual exclusion, hold and wait, no preemption and circular wait, all at once. The Banker's algorithm checks whether every process can still finish.",
+   "visualizer": "deadlock"
+  },
+  {
+   "slug": "memory-management",
+   "title": "Memory Management",
+   "minutes": 3,
+   "summary": "The operating system places each process in a free block. First fit takes the first that fits, best fit the smallest that fits, worst fit the largest.",
+   "visualizer": "allocation"
+  },
+  {
+   "slug": "virtual-memory",
+   "title": "Virtual Memory",
+   "minutes": 3,
+   "summary": "Virtual memory keeps only some pages in RAM. Asking for a missing page causes a page fault, and a replacement rule picks which page to remove.",
+   "visualizer": "paging"
+  },
+  {
+   "slug": "file-systems",
+   "title": "File Systems",
+   "minutes": 3,
+   "summary": "A file system records which disk blocks belong to each file. Blocks can be contiguous, linked one to the next, or listed in an index block."
+  }
+ ],
+ "python": [
+  {
+   "slug": "hello-world",
+   "title": "Hello, World! & Environment Setup",
+   "minutes": 3,
+   "summary": "\"Hello, World!\" is traditionally the first program written when learning a new programming language. It simply prints a message to the console, confirming that your development environment is set up correctly and that you can run code."
+  },
+  {
+   "slug": "variables",
+   "title": "Variables & Data Types (int, float, str, bool)",
+   "minutes": 3,
+   "summary": "Variables store data in memory. Python is dynamically typed — variables can hold any type, and types are checked at runtime."
+  },
+  {
+   "slug": "basic-io",
+   "title": "Basic I/O: print(), input(), f-strings",
+   "minutes": 4,
+   "summary": "Input and Output (I/O) operations allow programs to interact with users. Python provides print() for output and input() for user input, forming the foundation of interactive programming."
+  },
+  {
+   "slug": "control-flow",
+   "title": "Control Flow: if, elif, else, match/case",
+   "minutes": 5,
+   "summary": "Control flow determines the order in which statements are executed. Think of it as the traffic signals of your code - telling Python which path to take based on conditions."
+  },
+  {
+   "slug": "loops-notes",
+   "title": "Loops: for, while, break, continue",
+   "minutes": 4,
+   "summary": "Loops repeat a block of code multiple times. Python provides for loops for iteration and while loops for condition-based repetition."
+  },
+  {
+   "slug": "match-pattern",
+   "title": "Match-pattern",
+   "minutes": 5,
+   "summary": "Structural pattern matching picks one branch by matching a value against patterns. Python's match (3.10+) often replaces long if – elif – else chains when you're branching on \"one of these exact values\" or on the shape of the value (e.g. how long a list is or which keys a dict has)."
+  },
+  {
+   "slug": "collections",
+   "title": "Collections: list, tuple, dict, set",
+   "minutes": 6,
+   "summary": "Collections are data structures that store multiple items in a single object. Python provides four main collection types: lists , tuples , dictionaries , and sets — each with unique properties and use cases."
+  },
+  {
+   "slug": "string",
+   "title": "String",
+   "minutes": 5,
+   "summary": "Strings are immutable sequences of Unicode characters. They support concatenation, formatting, searching, slicing, and type-checking methods. Mastery of these operations is essential for text processing and interview problems."
+  },
+  {
+   "slug": "tuple",
+   "title": "Tuple",
+   "minutes": 9,
+   "summary": "Tuples are ordered, immutable sequences. They can hold mixed types and allow duplicate values."
+  },
+  {
+   "slug": "list",
+   "title": "Lists",
+   "minutes": 4,
+   "summary": "Lists are ordered, mutable sequences that can hold mixed types. Lists show up everywhere in Python - and in interviews."
+  },
+  {
+   "slug": "dict",
+   "title": "Dictionaries",
+   "minutes": 9,
+   "summary": "Dictionaries store key–value pairs. Keys must be hashable; values can be any type. As of Python 3.7, dictionaries preserve insertion order."
+  },
+  {
+   "slug": "set",
+   "title": "set",
+   "minutes": 7,
+   "summary": "A set is an unordered, mutable collection of unique elements. Sets are optimized for membership testing and mathematical operations like union, intersection, and difference."
+  },
+  {
+   "slug": "range",
+   "title": "Range",
+   "minutes": 4,
+   "summary": "range produces a sequence of integers without storing them all. It computes each value on demand, so it stays cheap even for huge spans like 0 to 10⁸. Typical uses: for loops by index, repeating something N times, or building lists/tuples of numbers."
+  },
+  {
+   "slug": "iterators",
+   "title": "Iterators",
+   "minutes": 4,
+   "summary": "An iterator is an object that yields values one after another. When something is looped over with for , or when next() is called on it, an iterator is doing the work behind the scenes."
+  },
+  {
+   "slug": "functions-notes",
+   "title": "Functions",
+   "minutes": 5,
+   "summary": "Functions are reusable blocks of code that accept inputs, perform a task, and optionally return a result."
+  },
+  {
+   "slug": "lambda",
+   "title": "Lambda",
+   "minutes": 6,
+   "summary": "A lambda is a small, anonymous function that can be defined inline. Unlike functions defined with def , a lambda is a single expression and returns its value implicitly."
+  },
+  {
+   "slug": "error-handling",
+   "title": "Exception Handling",
+   "minutes": 4,
+   "summary": "Exception handling allows you to respond to runtime errors gracefully. Instead of crashing, your program can catch, log, and recover from unexpected situations."
+  },
+  {
+   "slug": "file-handling-notes",
+   "title": "File I/O",
+   "minutes": 6,
+   "summary": "File handling enables reading from and writing to files on disk. Python provides built-in functions like open() and the with statement for safe resource management."
+  },
+  {
+   "slug": "recursion",
+   "title": "Recursion in Python",
+   "minutes": 6,
+   "summary": "Recursion is a programming technique where a function calls itself to solve a problem by breaking it down into smaller, similar subproblems."
+  },
+  {
+   "slug": "advanced-python",
+   "title": "Advanced Python",
+   "minutes": 8,
+   "summary": "Master Python's advanced features: iterators, generators, decorators, context managers, concurrency, asyncio, metaclasses, descriptors, type hints, testing, profiling, and packaging."
+  },
+  {
+   "slug": "oop-notes",
+   "title": "oop-python",
+   "minutes": 6,
+   "summary": "Everything in Python is an object. Integers, strings, functions, and even classes themselves are objects. Object-oriented programming (OOP) takes advantage of this by building programs around objects that combine data and behavior."
+  },
+  {
+   "slug": "execution",
+   "title": "Execution",
+   "minutes": 5,
+   "summary": "What it means that Python is interpreted, what happens when you run a .py file, and how source code becomes executed instructions."
+  },
+  {
+   "slug": "json",
+   "title": "Working with JSON",
+   "minutes": 4,
+   "summary": "JSON (JavaScript Object Notation) is a lightweight text format for exchanging data. Python's json module serializes Python objects to JSON strings and deserializes JSON back to Python. It is built into the standard library and requires no installation."
+  },
+  {
+   "slug": "two-sum",
+   "title": "two-sum",
+   "minutes": 4,
+   "summary": "Given an integer array nums and an integer target , return the indices of two different elements such that their sum is target ."
+  }
+ ],
+ "oop": [
+  {
+   "slug": "classes",
+   "title": "Classes & Objects",
+   "minutes": 14,
+   "summary": "Important 5-Mark Questions with Complete Answers and Examples"
+  },
+  {
+   "slug": "constructors-destructors",
+   "title": "Constructors & Destructors",
+   "minutes": 22,
+   "summary": "Constructors are special methods that initialize objects when they are created. Destructors clean up resources when objects are destroyed (C++ only - Java uses garbage collection)."
+  },
+  {
+   "slug": "inheritance",
+   "title": "Inheritance",
+   "minutes": 21,
+   "summary": "Inheritance is one of the four pillars of OOP. It allows a class to inherit attributes and methods from another class, promoting code reuse and establishing a hierarchical relationship between classes."
+  },
+  {
+   "slug": "polymorphism",
+   "title": "Polymorphism",
+   "minutes": 15,
+   "summary": "Polymorphism (from Greek, meaning \"many forms\") is the ability of objects to take on multiple forms. It allows the same interface to be used for different underlying data types."
+  },
+  {
+   "slug": "encapsulation",
+   "title": "Encapsulation",
+   "minutes": 6,
+   "summary": "Encapsulation is the bundling of data (attributes) and methods that operate on that data within a single unit (class), while restricting direct access to some components."
+  },
+  {
+   "slug": "abstraction",
+   "title": "Abstraction",
+   "minutes": 7,
+   "summary": "Abstraction is the concept of hiding complex implementation details and showing only the necessary features of an object. It focuses on what an object does rather than how it does it."
+  },
+  {
+   "slug": "static-members",
+   "title": "Static Members",
+   "minutes": 10,
+   "summary": "Static members belong to the class itself rather than to individual instances (objects). They are shared across all objects of the class."
+  },
+  {
+   "slug": "inner-classes",
+   "title": "Inner Classes",
+   "minutes": 8,
+   "summary": "Inner classes (also called nested classes) are classes defined within another class. They help in logical grouping of classes that are only used in one place, increasing encapsulation and creating more readable code."
+  },
+  {
+   "slug": "exception-handling",
+   "title": "Exception Handling",
+   "minutes": 14,
+   "summary": "Exception handling is a mechanism to handle runtime errors gracefully without crashing the program. It separates error-handling code from regular code, making programs more robust and maintainable."
+  },
+  {
+   "slug": "solid-principles",
+   "title": "SOLID Principles",
+   "minutes": 14,
+   "summary": "SOLID principles are five design principles introduced by Robert C. Martin that help create maintainable, scalable, and robust object-oriented software."
+  },
+  {
+   "slug": "design-patterns",
+   "title": "Design Patterns",
+   "minutes": 14,
+   "summary": "Design patterns are reusable solutions to common software design problems. They provide templates and best practices for solving recurring design challenges."
+  },
+  {
+   "slug": "uml-ooad",
+   "title": "UML and OOAD",
+   "minutes": 13,
+   "summary": "UML (Unified Modeling Language) is a standardized visual language for modeling software systems. It provides various diagram types to represent different aspects of a system."
+  },
+  {
+   "slug": "advanced-concepts",
+   "title": "Advanced Concepts",
+   "minutes": 17,
+   "summary": "These advanced OOP concepts explore deeper aspects of object-oriented programming including paradigm comparisons, runtime features, design principles, and best practices."
+  },
+  {
+   "slug": "java-cpp-specific",
+   "title": "Java and C++ Specifics",
+   "minutes": 35,
+   "summary": "Language-specific features that are important for interviews and exams."
+  },
+  {
+   "slug": "quick-reference",
+   "title": "Quick Reference",
+   "minutes": 13,
+   "summary": "Essential concepts for exams and interviews - 5-minute refresher"
+  },
+  {
+   "slug": "exam-core",
+   "title": "Exam questions I: Core OOP",
+   "minutes": 3,
+   "summary": "A class is a user-defined blueprint or template that defines the structure (data members) and behavior (member functions) of objects. An object is an instance of a class — a concrete entity created from the blueprint."
+  },
+  {
+   "slug": "exam-polymorphism",
+   "title": "Exam questions I: Polymorphism",
+   "minutes": 3,
+   "summary": "Definition: Polymorphism (Greek: \"many forms\") allows entities to behave differently based on context."
+  },
+  {
+   "slug": "exam-constructors",
+   "title": "Exam questions I: Constructors",
+   "minutes": 3,
+   "summary": "Definition: A constructor is a special member function automatically invoked when an object is created. It has:"
+  },
+  {
+   "slug": "exam-inheritance",
+   "title": "Exam questions I: Inheritance",
+   "minutes": 3,
+   "summary": "Definition: A derived class (child) acquires properties from a base class (parent), enabling code reusability."
+  },
+  {
+   "slug": "exam-output",
+   "title": "Exam questions I: Output Tracing",
+   "minutes": 4,
+   "summary": "Constructor Overloading: Multiple constructors with different parameter lists."
+  },
+  {
+   "slug": "exam2-exceptions",
+   "title": "Exam questions II: Exception Handling",
+   "minutes": 3,
+   "summary": "Definition: Exception handling is a mechanism to handle runtime errors gracefully without crashing the program. It separates error-handling code from normal code."
+  },
+  {
+   "slug": "exam2-abstract",
+   "title": "Exam questions II: Abstract & Interface",
+   "minutes": 3,
+   "summary": "Abstract Class: Cannot be instantiated; may contain abstract (unimplemented) methods. Interface: A contract — defines WHAT a class should do, not HOW."
+  },
+  {
+   "slug": "exam2-cpp-special",
+   "title": "Exam questions II: C++ Special",
+   "minutes": 5,
+   "summary": "Definition: A friend function is NOT a member of the class, but has access to the class's private and protected members. Declared inside the class using friend."
+  },
+  {
+   "slug": "exam2-java-special",
+   "title": "Exam questions II: Java Special",
+   "minutes": 5,
+   "summary": "Definition: Once a String object is created, its value cannot be changed. Any \"modification\" creates a new String object."
+  },
+  {
+   "slug": "exam2-design-patterns",
+   "title": "Exam questions II: Patterns & UML",
+   "minutes": 8,
+   "summary": "Definition: Ensures a class has ONLY ONE instance and provides a global access point. Used for: config managers, logging, DB connections, thread pools."
+  }
+ ],
+ "software-engineering": [
+  {
+   "slug": "sdlc",
+   "title": "SDLC Models",
+   "minutes": 6,
+   "summary": "SDLC is a structured process for building software that ensures quality, meets requirements, and is delivered on time and within budget. It encompasses all activities from initial concept to maintenance and support."
+  },
+  {
+   "slug": "design-patterns",
+   "title": "Design Patterns",
+   "minutes": 12,
+   "summary": "Design Patterns are reusable solutions to common software design problems. They represent best practices evolved over time by experienced software developers."
+  }
+ ],
+ "machine-learning": [
+  {
+   "slug": "ml-intro",
+   "title": "Introduction to ML",
+   "minutes": 6,
+   "summary": "Machine Learning is a subset of Artificial Intelligence that enables systems to learn and improve from experience without being explicitly programmed. It focuses on developing computer programs that can access data and use it to learn for themselves."
+  },
+  {
+   "slug": "data-preprocessing",
+   "title": "Data Preprocessing",
+   "minutes": 6,
+   "summary": "Data preprocessing is the process of cleaning, transforming, and organizing raw data into a format that is suitable for machine learning models."
+  },
+  {
+   "slug": "exploratory-data-analysis",
+   "title": "Exploratory Data Analysis (EDA)",
+   "minutes": 6,
+   "summary": "Exploratory Data Analysis (EDA) is the process of analyzing datasets to summarize their main characteristics, often using visual methods. It's a critical first step before any formal modeling."
+  },
+  {
+   "slug": "feature-engineering",
+   "title": "Feature Engineering",
+   "minutes": 8,
+   "summary": "Feature engineering is the process of creating, transforming, and selecting features to improve model performance. It's about making the patterns in data more apparent to algorithms."
+  },
+  {
+   "slug": "supervised",
+   "title": "Supervised Learning",
+   "minutes": 5,
+   "summary": "A comprehensive guide to understanding supervised learning, algorithms, evaluation metrics, and best practices"
+  },
+  {
+   "slug": "regression",
+   "title": "Regression",
+   "minutes": 8,
+   "summary": "Regression is a supervised learning technique used to predict continuous numerical values based on input features. It models the relationship between variables."
+  },
+  {
+   "slug": "standardization",
+   "title": "Standardization",
+   "minutes": 4,
+   "summary": "Standardization is a technique used to transform features to have a mean of 0 and standard deviation of 1 . It's one of the most important preprocessing steps for many machine learning algorithms."
+  },
+  {
+   "slug": "normalization",
+   "title": "Normalization",
+   "minutes": 6,
+   "summary": "Normalization is a scaling technique that transforms data to a specific range , typically [0, 1]. It's a crucial preprocessing step for many machine learning algorithms."
+  },
+  {
+   "slug": "encoding",
+   "title": "Encoding",
+   "minutes": 8,
+   "summary": "Categorical encoding is the process of converting categorical (non-numeric) variables into numerical format that machine learning algorithms can work with."
+  },
+  {
+   "slug": "label-encoding",
+   "title": "Label Encoding",
+   "minutes": 8,
+   "summary": "Label Encoding is a technique that converts categorical variables into numerical format by assigning a unique integer to each category."
+  },
+  {
+   "slug": "one-hot",
+   "title": "One-Hot Encoding",
+   "minutes": 6,
+   "summary": "One-Hot Encoding is a technique that converts categorical variables into binary columns , where each category becomes a separate column with values 0 or 1."
+  },
+  {
+   "slug": "ordinal-encoding",
+   "title": "Ordinal Encoding",
+   "minutes": 7,
+   "summary": "Ordinal Encoding is a technique that converts categorical variables into numerical format while preserving the natural order of categories."
+  },
+  {
+   "slug": "binary-encoding",
+   "title": "Binary Encoding",
+   "minutes": 7,
+   "summary": "Binary Encoding is the simplest form of categorical encoding that converts binary categories (variables with exactly two possible values) into numeric 0 and 1 values ."
+  },
+  {
+   "slug": "target-encoding",
+   "title": "Target Encoding",
+   "minutes": 8,
+   "summary": "Target Encoding (also known as Mean Encoding ) is a technique that replaces categorical values with statistics calculated from the target variable."
+  },
+  {
+   "slug": "linear-regression-notes",
+   "title": "Linear Regression",
+   "minutes": 7,
+   "summary": "Linear regression is a statistical method that models the relationship between a dependent variable (y) and one or more independent variables (x) by fitting a linear equation to observed data."
+  },
+  {
+   "slug": "unsupervised",
+   "title": "Unsupervised Learning",
+   "minutes": 5,
+   "summary": "A comprehensive guide to understanding unsupervised learning, clustering, dimensionality reduction, and association rules"
+  },
+  {
+   "slug": "neural-networks",
+   "title": "Neural Networks",
+   "minutes": 5,
+   "summary": "A neural network is a computing system inspired by biological neural networks that constitute animal brains. It consists of interconnected nodes (neurons) that process information."
+  }
+ ],
+ "deep-learning": [
+  {
+   "slug": "dl-intro",
+   "title": "Introduction to Deep Learning",
+   "minutes": 3,
+   "summary": "Deep Learning is a specialized subfield of Machine Learning that uses neural networks with multiple layers to progressively extract higher-level features from raw input."
+  },
+  {
+   "slug": "type-NN",
+   "title": "Types of Neural Networks",
+   "minutes": 3,
+   "summary": "A structured reference covering the five core families of neural networks — their architectures, training dynamics, variants, and applications."
+  }
+ ]
+}
