@@ -1,0 +1,3408 @@
+{
+ "sdlc": {
+  "blocks": [
+   {
+    "h": 2,
+    "t": "Software Development Life Cycle (SDLC)"
+   },
+   {
+    "p": "SDLC is a structured process for building software that ensures quality, meets requirements, and is delivered on time and within budget. It encompasses all activities from initial concept to maintenance and support."
+   },
+   {
+    "h": 3,
+    "t": "Why SDLC Matters"
+   },
+   {
+    "p": "Following a proper SDLC is like having a blueprint for construction. It provides structure, reduces risks, ensures quality, and helps teams deliver software that actually meets user needs. Without it, projects often fail due to scope creep, poor quality, or missed deadlines."
+   },
+   {
+    "h": 2,
+    "t": "SDLC Phases"
+   },
+   {
+    "p": "The software development life cycle typically consists of seven main phases, each with specific activities and deliverables."
+   },
+   {
+    "h": 3,
+    "t": "Communication"
+   },
+   {
+    "p": "1-4 weeks"
+   },
+   {
+    "p": "Key Role: Project Manager / Business Analyst"
+   },
+   {
+    "h": 3,
+    "t": "Description"
+   },
+   {
+    "p": "Initial project initiation and requirement gathering"
+   },
+   {
+    "h": 3,
+    "t": "Activities"
+   },
+   {
+    "p": "Project initiation meeting"
+   },
+   {
+    "p": "Stakeholder identification"
+   },
+   {
+    "p": "Feasibility study"
+   },
+   {
+    "p": "Scope definition"
+   },
+   {
+    "h": 3,
+    "t": "Deliverables"
+   },
+   {
+    "list": [
+     "Project charter",
+     "Initial requirement document",
+     "Feasibility report"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Planning"
+   },
+   {
+    "p": "2-6 weeks"
+   },
+   {
+    "p": "Key Role: Project Manager"
+   },
+   {
+    "h": 3,
+    "t": "Description"
+   },
+   {
+    "p": "Detailed project planning and resource allocation"
+   },
+   {
+    "h": 3,
+    "t": "Activities"
+   },
+   {
+    "p": "Project planning"
+   },
+   {
+    "p": "Resource allocation"
+   },
+   {
+    "p": "Risk assessment"
+   },
+   {
+    "p": "Cost estimation"
+   },
+   {
+    "p": "Schedule creation"
+   },
+   {
+    "h": 3,
+    "t": "Deliverables"
+   },
+   {
+    "list": [
+     "Project plan",
+     "Risk management plan",
+     "Budget estimate",
+     "Schedule"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Modeling/Analysis"
+   },
+   {
+    "p": "3-8 weeks"
+   },
+   {
+    "p": "Key Role: System Architect / Designer"
+   },
+   {
+    "h": 3,
+    "t": "Description"
+   },
+   {
+    "p": "System design and architecture planning"
+   },
+   {
+    "h": 3,
+    "t": "Activities"
+   },
+   {
+    "p": "Requirement analysis"
+   },
+   {
+    "p": "System design"
+   },
+   {
+    "p": "Architecture planning"
+   },
+   {
+    "p": "UI/UX design"
+   },
+   {
+    "p": "Database design"
+   },
+   {
+    "h": 3,
+    "t": "Deliverables"
+   },
+   {
+    "list": [
+     "SRS document",
+     "System design document",
+     "Architecture diagram",
+     "Wireframes"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Construction/Implementation"
+   },
+   {
+    "p": "8-20 weeks"
+   },
+   {
+    "p": "Key Role: Software Developer"
+   },
+   {
+    "h": 3,
+    "t": "Description"
+   },
+   {
+    "p": "Actual coding and development of the software"
+   },
+   {
+    "h": 3,
+    "t": "Activities"
+   },
+   {
+    "p": "Coding"
+   },
+   {
+    "p": "Unit testing"
+   },
+   {
+    "p": "Code review"
+   },
+   {
+    "p": "Integration"
+   },
+   {
+    "p": "Version control"
+   },
+   {
+    "h": 3,
+    "t": "Deliverables"
+   },
+   {
+    "list": [
+     "Source code",
+     "Unit test cases",
+     "Technical documentation",
+     "Build artifacts"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Testing"
+   },
+   {
+    "p": "4-8 weeks"
+   },
+   {
+    "p": "Key Role: QA Engineer / Tester"
+   },
+   {
+    "h": 3,
+    "t": "Description"
+   },
+   {
+    "p": "Verification and validation of the software"
+   },
+   {
+    "h": 3,
+    "t": "Activities"
+   },
+   {
+    "p": "Test planning"
+   },
+   {
+    "p": "Test case development"
+   },
+   {
+    "p": "Test execution"
+   },
+   {
+    "p": "Bug reporting"
+   },
+   {
+    "p": "Performance testing"
+   },
+   {
+    "h": 3,
+    "t": "Deliverables"
+   },
+   {
+    "list": [
+     "Test plans",
+     "Test cases",
+     "Bug reports",
+     "Test summary report"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Deployment"
+   },
+   {
+    "p": "1-2 weeks"
+   },
+   {
+    "p": "Key Role: DevOps Engineer"
+   },
+   {
+    "h": 3,
+    "t": "Description"
+   },
+   {
+    "p": "Release and installation of software in production"
+   },
+   {
+    "h": 3,
+    "t": "Activities"
+   },
+   {
+    "p": "Deployment planning"
+   },
+   {
+    "p": "Environment setup"
+   },
+   {
+    "p": "Data migration"
+   },
+   {
+    "p": "User training"
+   },
+   {
+    "p": "Go-live"
+   },
+   {
+    "h": 3,
+    "t": "Deliverables"
+   },
+   {
+    "list": [
+     "Deployed system",
+     "User manuals",
+     "Training materials",
+     "Release notes"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Maintenance"
+   },
+   {
+    "p": "Ongoing"
+   },
+   {
+    "p": "Key Role: Support Engineer"
+   },
+   {
+    "h": 3,
+    "t": "Description"
+   },
+   {
+    "p": "Post-deployment support and enhancements"
+   },
+   {
+    "h": 3,
+    "t": "Activities"
+   },
+   {
+    "p": "Bug fixing"
+   },
+   {
+    "p": "Performance monitoring"
+   },
+   {
+    "p": "Updates and patches"
+   },
+   {
+    "p": "Enhancements"
+   },
+   {
+    "p": "User support"
+   },
+   {
+    "h": 3,
+    "t": "Deliverables"
+   },
+   {
+    "list": [
+     "Maintenance logs",
+     "Patch releases",
+     "Performance reports",
+     "Support tickets"
+    ]
+   },
+   {
+    "h": 2,
+    "t": "Types of Requirements"
+   },
+   {
+    "p": "Requirements define what needs to be built. They are categorized into functional and non-functional requirements."
+   },
+   {
+    "h": 3,
+    "t": "Functional Requirements"
+   },
+   {
+    "p": "What the system should do - specific behaviors and functions"
+   },
+   {
+    "h": 3,
+    "t": "Examples"
+   },
+   {
+    "p": "User authentication and authorization"
+   },
+   {
+    "p": "Data processing and calculations"
+   },
+   {
+    "p": "Reporting and analytics"
+   },
+   {
+    "p": "Integration with other systems"
+   },
+   {
+    "p": "Business rules implementation"
+   },
+   {
+    "h": 3,
+    "t": "Format"
+   },
+   {
+    "p": "User stories, use cases, functional specifications"
+   },
+   {
+    "h": 3,
+    "t": "Verification"
+   },
+   {
+    "p": "Unit testing, integration testing"
+   },
+   {
+    "h": 3,
+    "t": "Non-Functional Requirements"
+   },
+   {
+    "p": "How the system should perform - quality attributes"
+   },
+   {
+    "h": 3,
+    "t": "Examples"
+   },
+   {
+    "p": "Performance (response time, throughput)"
+   },
+   {
+    "p": "Security (authentication, encryption)"
+   },
+   {
+    "p": "Reliability (uptime, error rates)"
+   },
+   {
+    "p": "Usability (user interface, accessibility)"
+   },
+   {
+    "p": "Scalability (load handling, growth)"
+   },
+   {
+    "p": "Maintainability (code quality, documentation)"
+   },
+   {
+    "h": 3,
+    "t": "Format"
+   },
+   {
+    "p": "Technical specifications, SLA documents"
+   },
+   {
+    "h": 3,
+    "t": "Verification"
+   },
+   {
+    "p": "Performance testing, security testing"
+   },
+   {
+    "h": 3,
+    "t": "Requirements Specification Example"
+   },
+   {
+    "h": 3,
+    "t": "Functional Requirement"
+   },
+   {
+    "p": "User Story: As a registered user, I want to reset my password so that I can regain access to my account if I forget it."
+   },
+   {
+    "p": "Acceptance Criteria:"
+   },
+   {
+    "list": [
+     "Password reset link sent to registered email",
+     "Link expires after 24 hours",
+     "Password must meet security requirements"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Non-Functional Requirement"
+   },
+   {
+    "p": "Performance Requirement: The password reset page must load within 2 seconds for 95% of users under normal load conditions."
+   },
+   {
+    "p": "Quality Attributes:"
+   },
+   {
+    "list": [
+     "Response time: < 2 seconds",
+     "Availability: 99.9% uptime",
+     "Security: HTTPS encryption required"
+    ]
+   },
+   {
+    "h": 2,
+    "t": "Process Models"
+   },
+   {
+    "p": "Different approaches to organizing and executing the software development process."
+   },
+   {
+    "h": 3,
+    "t": "waterfall-model"
+   },
+   {
+    "h": 3,
+    "t": "Waterfall Model"
+   },
+   {
+    "p": "Linear sequential approach where each phase must be completed before the next begins"
+   },
+   {
+    "h": 3,
+    "t": "Phases"
+   },
+   {
+    "p": "1"
+   },
+   {
+    "p": "Requirements"
+   },
+   {
+    "p": "2"
+   },
+   {
+    "p": "Design"
+   },
+   {
+    "p": "3"
+   },
+   {
+    "p": "Implementation"
+   },
+   {
+    "p": "4"
+   },
+   {
+    "p": "Verification"
+   },
+   {
+    "p": "5"
+   },
+   {
+    "p": "Maintenance"
+   },
+   {
+    "h": 3,
+    "t": "When to Use"
+   },
+   {
+    "p": "Projects with clear, stable requirements"
+   },
+   {
+    "p": "Example: Government systems, Banking applications"
+   },
+   {
+    "h": 3,
+    "t": "Advantages"
+   },
+   {
+    "list": [
+     "Simple and easy to understand",
+     "Clear milestones and deliverables",
+     "Good for small, well-defined projects",
+     "Easy to manage due to rigidity"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Disadvantages"
+   },
+   {
+    "p": "Inflexible to changes"
+   },
+   {
+    "p": "No working software until late"
+   },
+   {
+    "p": "High risk and uncertainty"
+   },
+   {
+    "p": "Not suitable for complex projects"
+   },
+   {
+    "h": 3,
+    "t": "agile-model"
+   },
+   {
+    "h": 3,
+    "t": "Agile Model"
+   },
+   {
+    "p": "Iterative approach with focus on customer collaboration and responding to change"
+   },
+   {
+    "h": 3,
+    "t": "Phases"
+   },
+   {
+    "p": "1"
+   },
+   {
+    "p": "Sprint Planning"
+   },
+   {
+    "p": "2"
+   },
+   {
+    "p": "Development"
+   },
+   {
+    "p": "3"
+   },
+   {
+    "p": "Review"
+   },
+   {
+    "p": "4"
+   },
+   {
+    "p": "Retrospective"
+   },
+   {
+    "h": 3,
+    "t": "When to Use"
+   },
+   {
+    "p": "Projects with evolving requirements"
+   },
+   {
+    "p": "Example: Startups, Web applications, Mobile apps"
+   },
+   {
+    "h": 3,
+    "t": "Advantages"
+   },
+   {
+    "list": [
+     "Flexible to changing requirements",
+     "Early and continuous delivery",
+     "Customer collaboration",
+     "Reduced risk through iterations"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Disadvantages"
+   },
+   {
+    "p": "Less predictable"
+   },
+   {
+    "p": "Requires experienced team"
+   },
+   {
+    "p": "Documentation can be minimal"
+   },
+   {
+    "p": "Difficult to scale"
+   },
+   {
+    "h": 3,
+    "t": "incremental-model"
+   },
+   {
+    "h": 3,
+    "t": "Incremental Model"
+   },
+   {
+    "p": "Multiple development cycles where system is built in increments"
+   },
+   {
+    "h": 3,
+    "t": "Phases"
+   },
+   {
+    "p": "1"
+   },
+   {
+    "p": "Requirements"
+   },
+   {
+    "p": "2"
+   },
+   {
+    "p": "Design"
+   },
+   {
+    "p": "3"
+   },
+   {
+    "p": "Implementation"
+   },
+   {
+    "p": "4"
+   },
+   {
+    "p": "Testing (per increment)"
+   },
+   {
+    "h": 3,
+    "t": "When to Use"
+   },
+   {
+    "p": "Large projects that can be modularized"
+   },
+   {
+    "p": "Example: ERP systems, Large enterprise applications"
+   },
+   {
+    "h": 3,
+    "t": "Advantages"
+   },
+   {
+    "list": [
+     "Early delivery of partial functionality",
+     "Easier to test and debug",
+     "Flexible to changes",
+     "Lower initial delivery cost"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Disadvantages"
+   },
+   {
+    "p": "Need good planning"
+   },
+   {
+    "p": "Total cost may be higher"
+   },
+   {
+    "p": "Requires clear interfaces"
+   },
+   {
+    "p": "System architecture must be robust"
+   },
+   {
+    "h": 3,
+    "t": "spiral-model"
+   },
+   {
+    "h": 3,
+    "t": "Spiral Model"
+   },
+   {
+    "p": "Risk-driven iterative model combining waterfall and prototyping"
+   },
+   {
+    "h": 3,
+    "t": "Phases"
+   },
+   {
+    "p": "1"
+   },
+   {
+    "p": "Planning"
+   },
+   {
+    "p": "2"
+   },
+   {
+    "p": "Risk Analysis"
+   },
+   {
+    "p": "3"
+   },
+   {
+    "p": "Engineering"
+   },
+   {
+    "p": "4"
+   },
+   {
+    "p": "Evaluation"
+   },
+   {
+    "h": 3,
+    "t": "When to Use"
+   },
+   {
+    "p": "Large, complex, high-risk projects"
+   },
+   {
+    "p": "Example: Military systems, Space missions"
+   },
+   {
+    "h": 3,
+    "t": "Advantages"
+   },
+   {
+    "list": [
+     "Good risk management",
+     "Flexible to changes",
+     "Early prototyping",
+     "Customer feedback incorporation"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Disadvantages"
+   },
+   {
+    "p": "Complex to manage"
+   },
+   {
+    "p": "Expensive"
+   },
+   {
+    "p": "Not suitable for small projects"
+   },
+   {
+    "p": "Requires risk assessment expertise"
+   },
+   {
+    "h": 3,
+    "t": "v-model"
+   },
+   {
+    "h": 3,
+    "t": "V-Model"
+   },
+   {
+    "p": "Extension of waterfall with verification and validation at each stage"
+   },
+   {
+    "h": 3,
+    "t": "Phases"
+   },
+   {
+    "p": "1"
+   },
+   {
+    "p": "Requirements"
+   },
+   {
+    "p": "2"
+   },
+   {
+    "p": "Design"
+   },
+   {
+    "p": "3"
+   },
+   {
+    "p": "Implementation"
+   },
+   {
+    "p": "4"
+   },
+   {
+    "p": "Testing"
+   },
+   {
+    "p": "5"
+   },
+   {
+    "p": "Deployment"
+   },
+   {
+    "h": 3,
+    "t": "When to Use"
+   },
+   {
+    "p": "Mission-critical systems"
+   },
+   {
+    "p": "Example: Medical software, Aviation systems"
+   },
+   {
+    "h": 3,
+    "t": "Advantages"
+   },
+   {
+    "list": [
+     "High quality assurance",
+     "Early defect detection",
+     "Disciplined approach",
+     "Good for critical systems"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Disadvantages"
+   },
+   {
+    "p": "Rigid and inflexible"
+   },
+   {
+    "p": "No early prototypes"
+   },
+   {
+    "p": "Expensive"
+   },
+   {
+    "p": "Not good for complex projects"
+   },
+   {
+    "h": 3,
+    "t": "rad-model"
+   },
+   {
+    "h": 3,
+    "t": "RAD Model"
+   },
+   {
+    "p": "Rapid Application Development using prototypes and iterative design"
+   },
+   {
+    "h": 3,
+    "t": "Phases"
+   },
+   {
+    "p": "1"
+   },
+   {
+    "p": "Requirements Planning"
+   },
+   {
+    "p": "2"
+   },
+   {
+    "p": "User Design"
+   },
+   {
+    "p": "3"
+   },
+   {
+    "p": "Construction"
+   },
+   {
+    "p": "4"
+   },
+   {
+    "p": "Cutover"
+   },
+   {
+    "h": 3,
+    "t": "When to Use"
+   },
+   {
+    "p": "Systems that can be modularized"
+   },
+   {
+    "p": "Example: E-commerce sites, Business applications"
+   },
+   {
+    "h": 3,
+    "t": "Advantages"
+   },
+   {
+    "list": [
+     "Reduced development time",
+     "Increased customer satisfaction",
+     "Early integration",
+     "Reusability of components"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Disadvantages"
+   },
+   {
+    "p": "Requires strong team skills"
+   },
+   {
+    "p": "Only for modularizable systems"
+   },
+   {
+    "p": "High dependency on modeling skills"
+   },
+   {
+    "p": "Not suitable for high-risk projects"
+   },
+   {
+    "h": 2,
+    "t": "Scrum Framework"
+   },
+   {
+    "p": "Scrum is an Agile framework for managing complex software development projects."
+   },
+   {
+    "h": 3,
+    "t": "Scrum Roles"
+   },
+   {
+    "h": 3,
+    "t": "Product Owner"
+   },
+   {
+    "p": "Represents stakeholders and business, manages product backlog"
+   },
+   {
+    "h": 3,
+    "t": "Responsibilities"
+   },
+   {
+    "p": "Define product vision"
+   },
+   {
+    "p": "Prioritize backlog items"
+   },
+   {
+    "p": "Accept or reject work results"
+   },
+   {
+    "p": "Communicate with stakeholders"
+   },
+   {
+    "h": 3,
+    "t": "Key Skills"
+   },
+   {
+    "p": "Business knowledge Decision making Communication"
+   },
+   {
+    "h": 3,
+    "t": "Scrum Master"
+   },
+   {
+    "p": "Facilitates Scrum process, removes impediments, ensures team follows practices"
+   },
+   {
+    "h": 3,
+    "t": "Responsibilities"
+   },
+   {
+    "p": "Facilitate Scrum events"
+   },
+   {
+    "p": "Remove obstacles"
+   },
+   {
+    "p": "Coach team on Scrum"
+   },
+   {
+    "p": "Protect team from distractions"
+   },
+   {
+    "h": 3,
+    "t": "Key Skills"
+   },
+   {
+    "p": "Facilitation Coaching Conflict resolution"
+   },
+   {
+    "h": 3,
+    "t": "Development Team"
+   },
+   {
+    "p": "Cross-functional team that delivers product increments"
+   },
+   {
+    "h": 3,
+    "t": "Responsibilities"
+   },
+   {
+    "p": "Plan sprint work"
+   },
+   {
+    "p": "Design and develop features"
+   },
+   {
+    "p": "Test and integrate"
+   },
+   {
+    "p": "Maintain quality standards"
+   },
+   {
+    "h": 3,
+    "t": "Key Skills"
+   },
+   {
+    "p": "Technical expertise Collaboration Problem solving"
+   },
+   {
+    "h": 3,
+    "t": "Scrum Artifacts"
+   },
+   {
+    "h": 3,
+    "t": "Product Backlog"
+   },
+   {
+    "p": "Ordered list of everything needed in the product"
+   },
+   {
+    "h": 3,
+    "t": "Content"
+   },
+   {
+    "p": "User stories, features, enhancements, bug fixes"
+   },
+   {
+    "h": 3,
+    "t": "Management"
+   },
+   {
+    "p": "Owned by Product Owner, regularly refined"
+   },
+   {
+    "h": 3,
+    "t": "Sprint Backlog"
+   },
+   {
+    "p": "Set of Product Backlog items selected for Sprint plus plan"
+   },
+   {
+    "h": 3,
+    "t": "Content"
+   },
+   {
+    "p": "Tasks, estimated effort, assignment, progress"
+   },
+   {
+    "h": 3,
+    "t": "Management"
+   },
+   {
+    "p": "Owned by Development Team, updated daily"
+   },
+   {
+    "h": 3,
+    "t": "Increment"
+   },
+   {
+    "p": "Sum of all Product Backlog items completed during Sprint"
+   },
+   {
+    "h": 3,
+    "t": "Content"
+   },
+   {
+    "p": "Working software, documentation, tests"
+   },
+   {
+    "h": 3,
+    "t": "Management"
+   },
+   {
+    "p": "Must be in usable condition, potentially shippable"
+   },
+   {
+    "h": 3,
+    "t": "Scrum Events"
+   },
+   {
+    "h": 3,
+    "t": "Sprint Planning"
+   },
+   {
+    "p": "4*8h-week"
+   },
+   {
+    "h": 3,
+    "t": "Purpose"
+   },
+   {
+    "p": "Plan work for upcoming sprint"
+   },
+   {
+    "h": 3,
+    "t": "Participants"
+   },
+   {
+    "p": "Scrum Team"
+   },
+   {
+    "h": 3,
+    "t": "Output"
+   },
+   {
+    "p": "Sprint backlog, Sprint goal"
+   },
+   {
+    "h": 3,
+    "t": "Daily Scrum"
+   },
+   {
+    "p": "15 minutes"
+   },
+   {
+    "h": 3,
+    "t": "Purpose"
+   },
+   {
+    "p": "Inspect progress toward Sprint Goal"
+   },
+   {
+    "h": 3,
+    "t": "Participants"
+   },
+   {
+    "p": "Development Team, Scrum Master"
+   },
+   {
+    "h": 3,
+    "t": "Output"
+   },
+   {
+    "p": "Updated plan for next 24 hours"
+   },
+   {
+    "h": 3,
+    "t": "Sprint Review"
+   },
+   {
+    "p": "4*4h-week"
+   },
+   {
+    "h": 3,
+    "t": "Purpose"
+   },
+   {
+    "p": "Inspect increment and adapt Product Backlog"
+   },
+   {
+    "h": 3,
+    "t": "Participants"
+   },
+   {
+    "p": "Scrum Team, stakeholders"
+   },
+   {
+    "h": 3,
+    "t": "Output"
+   },
+   {
+    "p": "Revised Product Backlog"
+   },
+   {
+    "h": 3,
+    "t": "Sprint Retrospective"
+   },
+   {
+    "h": 3,
+    "t": "Purpose"
+   },
+   {
+    "p": "Plan improvements for next Sprint"
+   },
+   {
+    "h": 3,
+    "t": "Participants"
+   },
+   {
+    "p": "Scrum Team"
+   },
+   {
+    "h": 3,
+    "t": "Output"
+   },
+   {
+    "p": "Improvement plan"
+   },
+   {
+    "h": 2,
+    "t": "Tools & Software"
+   },
+   {
+    "h": 3,
+    "t": "Project Management"
+   },
+   {
+    "h": 3,
+    "t": "Jira"
+   },
+   {
+    "p": "Agile project management and issue tracking"
+   },
+   {
+    "h": 3,
+    "t": "Key Features"
+   },
+   {
+    "list": [
+     "Scrum/Kanban boards",
+     "Backlog management",
+     "Sprint planning",
+     "Reports"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Pricing"
+   },
+   {
+    "p": "Free for up to 10 users"
+   },
+   {
+    "h": 3,
+    "t": "Best For"
+   },
+   {
+    "p": "Software development teams"
+   },
+   {
+    "h": 3,
+    "t": "ClickUp"
+   },
+   {
+    "p": "All-in-one productivity platform"
+   },
+   {
+    "h": 3,
+    "t": "Key Features"
+   },
+   {
+    "list": [
+     "Tasks, Docs, Goals",
+     "Time tracking",
+     "Mind maps",
+     "Custom views"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Pricing"
+   },
+   {
+    "p": "Free plan available"
+   },
+   {
+    "h": 3,
+    "t": "Best For"
+   },
+   {
+    "p": "Teams needing flexibility"
+   },
+   {
+    "h": 3,
+    "t": "Trello"
+   },
+   {
+    "p": "Visual collaboration tool"
+   },
+   {
+    "h": 3,
+    "t": "Key Features"
+   },
+   {
+    "list": [
+     "Kanban boards",
+     "Cards and lists",
+     "Power-ups",
+     "Automation"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Pricing"
+   },
+   {
+    "p": "Free basic plan"
+   },
+   {
+    "h": 3,
+    "t": "Best For"
+   },
+   {
+    "p": "Simple project tracking"
+   },
+   {
+    "h": 3,
+    "t": "Asana"
+   },
+   {
+    "p": "Work management platform"
+   },
+   {
+    "h": 3,
+    "t": "Key Features"
+   },
+   {
+    "list": [
+     "Task management",
+     "Timeline view",
+     "Workflow automation",
+     "Portfolios"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Pricing"
+   },
+   {
+    "p": "Free for up to 15 users"
+   },
+   {
+    "h": 3,
+    "t": "Best For"
+   },
+   {
+    "p": "Cross-functional teams"
+   },
+   {
+    "h": 3,
+    "t": "Requirements Management"
+   },
+   {
+    "h": 3,
+    "t": "Confluence"
+   },
+   {
+    "p": "Team collaboration and documentation"
+   },
+   {
+    "h": 3,
+    "t": "Key Features"
+   },
+   {
+    "list": [
+     "Requirements docs",
+     "Meeting notes",
+     "Knowledge base",
+     "Integration with Jira"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Pricing"
+   },
+   {
+    "p": "Free for up to 10 users"
+   },
+   {
+    "h": 3,
+    "t": "Best For"
+   },
+   {
+    "p": "Documentation and collaboration"
+   },
+   {
+    "h": 3,
+    "t": "Jama Connect"
+   },
+   {
+    "p": "Requirements management and traceability"
+   },
+   {
+    "h": 3,
+    "t": "Key Features"
+   },
+   {
+    "list": [
+     "Requirements tracking",
+     "Traceability matrix",
+     "Compliance",
+     "Reviews"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Pricing"
+   },
+   {
+    "p": "Enterprise pricing"
+   },
+   {
+    "h": 3,
+    "t": "Best For"
+   },
+   {
+    "p": "Complex, regulated projects"
+   },
+   {
+    "h": 3,
+    "t": "IBM DOORS"
+   },
+   {
+    "p": "Enterprise requirements management"
+   },
+   {
+    "h": 3,
+    "t": "Key Features"
+   },
+   {
+    "list": [
+     "Requirements capture",
+     "Change management",
+     "Impact analysis",
+     "Reporting"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Pricing"
+   },
+   {
+    "p": "Enterprise pricing"
+   },
+   {
+    "h": 3,
+    "t": "Best For"
+   },
+   {
+    "p": "Large-scale enterprise projects"
+   },
+   {
+    "h": 3,
+    "t": "Modeling & Design"
+   },
+   {
+    "h": 3,
+    "t": "Lucidchart"
+   },
+   {
+    "p": "Diagramming and visualization"
+   },
+   {
+    "h": 3,
+    "t": "Key Features"
+   },
+   {
+    "list": [
+     "UML diagrams",
+     "Flowcharts",
+     "Wireframes",
+     "Collaboration"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Pricing"
+   },
+   {
+    "p": "Free basic plan"
+   },
+   {
+    "h": 3,
+    "t": "Best For"
+   },
+   {
+    "p": "Visual design and modeling"
+   },
+   {
+    "h": 3,
+    "t": "Draw.io"
+   },
+   {
+    "p": "Free diagramming tool"
+   },
+   {
+    "h": 3,
+    "t": "Key Features"
+   },
+   {
+    "list": [
+     "Multiple diagram types",
+     "Export options",
+     "Integration",
+     "Open source"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Pricing"
+   },
+   {
+    "p": "Completely free"
+   },
+   {
+    "h": 3,
+    "t": "Best For"
+   },
+   {
+    "p": "Budget-conscious teams"
+   },
+   {
+    "h": 3,
+    "t": "Figma"
+   },
+   {
+    "p": "Interface design and prototyping"
+   },
+   {
+    "h": 3,
+    "t": "Key Features"
+   },
+   {
+    "list": [
+     "UI/UX design",
+     "Prototyping",
+     "Design systems",
+     "Collaboration"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Pricing"
+   },
+   {
+    "p": "Free for individuals"
+   },
+   {
+    "h": 3,
+    "t": "Best For"
+   },
+   {
+    "p": "UI/UX designers"
+   },
+   {
+    "h": 3,
+    "t": "Jira vs ClickUp: Comparison"
+   },
+   {
+    "rows": [
+     [
+      "Aspect",
+      "Jira",
+      "ClickUp"
+     ],
+     [
+      "Primary Focus",
+      "Software development & Agile",
+      "All-in-one productivity"
+     ],
+     [
+      "Agile Support",
+      "Excellent Native Scrum/Kanban, advanced reporting",
+      "Good Basic Agile features, flexible views"
+     ],
+     [
+      "Learning Curve",
+      "Steep Complex setup, many configurations",
+      "Gentle Intuitive interface, easy to start"
+     ],
+     [
+      "Customization",
+      "High (via add-ons)",
+      "Very High (built-in)"
+     ],
+     [
+      "Integration",
+      "Excellent (3000+ apps)",
+      "Good (1000+ apps)"
+     ],
+     [
+      "Best For",
+      "Software teams needing deep Agile features",
+      "Teams wanting all-in-one flexibility"
+     ]
+    ]
+   },
+   {
+    "h": 2,
+    "t": "Common SDLC Mistakes"
+   },
+   {
+    "h": 3,
+    "t": "Skipping Requirements Phase"
+   },
+   {
+    "p": "Jumping straight to coding without proper requirements leads to scope creep, rework, and unsatisfied stakeholders."
+   },
+   {
+    "h": 3,
+    "t": "Ignoring Non-Functional Requirements"
+   },
+   {
+    "p": "Focusing only on what the system does (functional) while ignoring how it performs (non-functional) leads to poor user experience and system failures."
+   },
+   {
+    "h": 3,
+    "t": "Wrong Process Model Selection"
+   },
+   {
+    "p": "Using Waterfall for rapidly changing requirements or Agile for highly regulated, fixed-scope projects leads to project failure."
+   },
+   {
+    "h": 3,
+    "t": "Poor Tool Selection"
+   },
+   {
+    "p": "Choosing complex tools for simple projects or simple tools for complex projects reduces productivity and increases frustration."
+   },
+   {
+    "h": 2,
+    "t": "Best Practices"
+   },
+   {
+    "h": 3,
+    "t": "Stakeholder Involvement"
+   },
+   {
+    "p": "Involve stakeholders throughout the process. Regular communication and feedback prevent misunderstandings and ensure the final product meets needs."
+   },
+   {
+    "h": 3,
+    "t": "Clear Requirements"
+   },
+   {
+    "p": "Document both functional and non-functional requirements clearly. Use user stories, acceptance criteria, and measurable quality attributes."
+   },
+   {
+    "h": 3,
+    "t": "Right Process Model"
+   },
+   {
+    "p": "Choose the process model based on project characteristics: Waterfall for stable requirements, Agile for changing requirements, Hybrid for mixed scenarios."
+   },
+   {
+    "h": 3,
+    "t": "Appropriate Tools"
+   },
+   {
+    "p": "Select tools that match your team size, process, and complexity. Don't over-complicate with enterprise tools for small projects."
+   }
+  ],
+  "quiz": [
+   {
+    "id": "sdlc-0",
+    "prompt": "Which SDLC phase involves stakeholder identification and feasibility study?",
+    "options": [
+     "Planning",
+     "Communication",
+     "Modeling",
+     "Construction"
+    ],
+    "answer": 1,
+    "explanation": "The Communication phase includes project initiation, stakeholder identification, and feasibility study."
+   },
+   {
+    "id": "sdlc-1",
+    "prompt": "What is the main difference between functional and non-functional requirements?",
+    "options": [
+     "Functional are about what system does, non-functional are about how",
+     "Functional are technical, non-functional are business",
+     "Functional are optional, non-functional are mandatory",
+     "There is no difference"
+    ],
+    "answer": 0,
+    "explanation": "Functional requirements specify what the system should do, while non-functional requirements specify how it should perform."
+   },
+   {
+    "id": "sdlc-2",
+    "prompt": "Which process model is best for projects with clear, stable requirements?",
+    "options": [
+     "Waterfall",
+     "Agile",
+     "Spiral",
+     "RAD"
+    ],
+    "answer": 0,
+    "explanation": "Waterfall model works best for projects with clear, stable requirements due to its sequential nature."
+   },
+   {
+    "id": "sdlc-3",
+    "prompt": "Who is responsible for managing the product backlog in Scrum?",
+    "options": [
+     "Scrum Master",
+     "Product Owner",
+     "Development Team",
+     "Project Manager"
+    ],
+    "answer": 1,
+    "explanation": "The Product Owner is responsible for managing and prioritizing the product backlog."
+   },
+   {
+    "id": "sdlc-4",
+    "prompt": "Which tool is specifically designed for Agile project management?",
+    "options": [
+     "Jira",
+     "Microsoft Project",
+     "Excel",
+     "Google Sheets"
+    ],
+    "answer": 0,
+    "explanation": "Jira is specifically designed for Agile project management with features for Scrum and Kanban."
+   },
+   {
+    "id": "sdlc-5",
+    "prompt": "What is the purpose of the Sprint Retrospective in Scrum?",
+    "options": [
+     "To demonstrate completed work",
+     "To plan improvements for next sprint",
+     "To assign new tasks",
+     "To report to management"
+    ],
+    "answer": 1,
+    "explanation": "The Sprint Retrospective is for the team to reflect and plan improvements for the next sprint."
+   }
+  ]
+ },
+ "design-patterns": {
+  "blocks": [
+   {
+    "h": 2,
+    "t": "Design Patterns"
+   },
+   {
+    "p": "Design Patterns are reusable solutions to common software design problems. They represent best practices evolved over time by experienced software developers."
+   },
+   {
+    "h": 3,
+    "t": "Why Design Patterns Matter"
+   },
+   {
+    "p": "Think of design patterns as proven architectural blueprints for software. Just as architects use patterns for buildings (like \"open plan\" or \"split level\"), developers use patterns for software structure. They provide shared vocabulary, prevent reinventing the wheel, and create maintainable, scalable code."
+   },
+   {
+    "h": 2,
+    "t": "Pattern Categories"
+   },
+   {
+    "h": 3,
+    "t": "Creational"
+   },
+   {
+    "p": "Deal with object creation mechanisms"
+   },
+   {
+    "h": 3,
+    "t": "Common Patterns"
+   },
+   {
+    "p": "Singleton Factory Method Abstract Factory Builder Prototype"
+   },
+   {
+    "h": 3,
+    "t": "Primary Purpose"
+   },
+   {
+    "p": "Control object creation, provide flexibility in what gets created"
+   },
+   {
+    "h": 3,
+    "t": "When to Use"
+   },
+   {
+    "p": "When object creation is complex or needs to be controlled"
+   },
+   {
+    "h": 3,
+    "t": "Structural"
+   },
+   {
+    "p": "Deal with object composition and relationships"
+   },
+   {
+    "h": 3,
+    "t": "Common Patterns"
+   },
+   {
+    "p": "Adapter Decorator Facade Proxy Composite Bridge Flyweight"
+   },
+   {
+    "h": 3,
+    "t": "Primary Purpose"
+   },
+   {
+    "p": "Form larger structures from individual objects"
+   },
+   {
+    "h": 3,
+    "t": "When to Use"
+   },
+   {
+    "p": "When you need to compose objects or manage relationships"
+   },
+   {
+    "h": 3,
+    "t": "Behavioral"
+   },
+   {
+    "p": "Deal with object interaction and responsibility distribution"
+   },
+   {
+    "h": 3,
+    "t": "Common Patterns"
+   },
+   {
+    "p": "Observer Strategy Command State Template Method Iterator Mediator"
+   },
+   {
+    "h": 3,
+    "t": "Primary Purpose"
+   },
+   {
+    "p": "Define communication between objects and assign responsibilities"
+   },
+   {
+    "h": 3,
+    "t": "When to Use"
+   },
+   {
+    "p": "When objects need to communicate or algorithms need to vary"
+   },
+   {
+    "h": 2,
+    "t": "Creational Patterns"
+   },
+   {
+    "p": "Control object creation mechanisms, trying to create objects in a manner suitable to the situation."
+   },
+   {
+    "h": 3,
+    "t": "singleton"
+   },
+   {
+    "h": 3,
+    "t": "Singleton"
+   },
+   {
+    "p": "Ensures a class has only one instance and provides global access"
+   },
+   {
+    "h": 3,
+    "t": "Intent"
+   },
+   {
+    "p": "Control object creation, limiting to single instance"
+   },
+   {
+    "h": 3,
+    "t": "Structure"
+   },
+   {
+    "p": "Private constructor, static instance, static access method"
+   },
+   {
+    "h": 3,
+    "t": "Common Use Cases"
+   },
+   {
+    "p": "Database connections"
+   },
+   {
+    "p": "Logging"
+   },
+   {
+    "p": "Configuration"
+   },
+   {
+    "p": "Cache"
+   },
+   {
+    "h": 3,
+    "t": "Example Implementation"
+   },
+   {
+    "code": "class Database {\n  private static instance: Database;\n  private connection: Connection;\n  \n  private constructor() {\n    this.connection = new Connection();\n  }\n  \n  public static getInstance(): Database {\n    if (!Database.instance) {\n      Database.instance = new Database();\n    }\n    return Database.instance;\n  }\n  \n  public query(sql: string): Result {\n    return this.connection.execute(sql);\n  }\n}",
+    "lang": ""
+   },
+   {
+    "h": 3,
+    "t": "Pros"
+   },
+   {
+    "list": [
+     "Controlled access",
+     "Reduced memory usage",
+     "Global state management"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Cons"
+   },
+   {
+    "p": "Difficult to test"
+   },
+   {
+    "p": "Hidden dependencies"
+   },
+   {
+    "p": "Violates Single Responsibility"
+   },
+   {
+    "h": 3,
+    "t": "factory-method"
+   },
+   {
+    "h": 3,
+    "t": "Factory Method"
+   },
+   {
+    "p": "Creates objects without specifying exact class, using factory method"
+   },
+   {
+    "h": 3,
+    "t": "Intent"
+   },
+   {
+    "p": "Define interface for creating objects, let subclasses decide"
+   },
+   {
+    "h": 3,
+    "t": "Structure"
+   },
+   {
+    "p": "Creator class with factory method, Concrete creators, Product interface"
+   },
+   {
+    "h": 3,
+    "t": "Common Use Cases"
+   },
+   {
+    "p": "UI frameworks"
+   },
+   {
+    "p": "Document editors"
+   },
+   {
+    "p": "Payment processors"
+   },
+   {
+    "h": 3,
+    "t": "Example Implementation"
+   },
+   {
+    "code": "interface PaymentProcessor {\n  process(amount: number): void;\n}\n\nclass CreditCardProcessor implements PaymentProcessor {\n  process(amount: number) {\n    console.log(`Processing ${amount} via Credit Card`);\n  }\n}\n\nclass PayPalProcessor implements PaymentProcessor {\n  process(amount: number) {\n    console.log(`Processing ${amount} via PayPal`);\n  }\n}\n\nabstract class PaymentFactory {\n  abstract createProcessor(): PaymentProcessor;\n  \n  processPayment(amount: number) {\n    const processor = this.createProcessor();\n    processor.process(amount);\n  }\n}\n\nclass CreditCardFactory extends PaymentFactory {\n  createProcessor(): PaymentProcessor {\n    return new CreditCardProcessor();\n  }\n}",
+    "lang": ""
+   },
+   {
+    "h": 3,
+    "t": "Pros"
+   },
+   {
+    "list": [
+     "Loose coupling",
+     "Easy to extend",
+     "Single Responsibility"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Cons"
+   },
+   {
+    "p": "More classes"
+   },
+   {
+    "p": "Complex hierarchy"
+   },
+   {
+    "p": "Overhead for simple cases"
+   },
+   {
+    "h": 3,
+    "t": "abstract-factory"
+   },
+   {
+    "h": 3,
+    "t": "Abstract Factory"
+   },
+   {
+    "p": "Creates families of related objects without specifying concrete classes"
+   },
+   {
+    "h": 3,
+    "t": "Intent"
+   },
+   {
+    "p": "Provide interface for creating families of related objects"
+   },
+   {
+    "h": 3,
+    "t": "Structure"
+   },
+   {
+    "p": "Abstract factory, Concrete factories, Product interfaces"
+   },
+   {
+    "h": 3,
+    "t": "Common Use Cases"
+   },
+   {
+    "p": "Cross-platform UI"
+   },
+   {
+    "p": "Database drivers"
+   },
+   {
+    "p": "Theme systems"
+   },
+   {
+    "h": 3,
+    "t": "Example Implementation"
+   },
+   {
+    "code": "interface Button {\n  render(): void;\n}\n\ninterface Checkbox {\n  render(): void;\n}\n\nclass WindowsButton implements Button {\n  render() { console.log(\"Windows button\"); }\n}\n\nclass MacButton implements Button {\n  render() { console.log(\"Mac button\"); }\n}\n\ninterface GUIFactory {\n  createButton(): Button;\n  createCheckbox(): Checkbox;\n}\n\nclass WindowsFactory implements GUIFactory {\n  createButton(): Button { return new WindowsButton(); }\n  createCheckbox(): Checkbox { return new WindowsCheckbox(); }\n}",
+    "lang": ""
+   },
+   {
+    "h": 3,
+    "t": "Pros"
+   },
+   {
+    "list": [
+     "Product consistency",
+     "Easy to swap families",
+     "Promotes composition"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Cons"
+   },
+   {
+    "p": "Complex"
+   },
+   {
+    "p": "Hard to extend"
+   },
+   {
+    "p": "Many interfaces"
+   },
+   {
+    "h": 3,
+    "t": "builder"
+   },
+   {
+    "h": 3,
+    "t": "Builder"
+   },
+   {
+    "p": "Constructs complex objects step by step, separating construction from representation"
+   },
+   {
+    "h": 3,
+    "t": "Intent"
+   },
+   {
+    "p": "Separate construction of complex object from its representation"
+   },
+   {
+    "h": 3,
+    "t": "Structure"
+   },
+   {
+    "p": "Builder interface, Concrete builders, Director, Product"
+   },
+   {
+    "h": 3,
+    "t": "Common Use Cases"
+   },
+   {
+    "p": "SQL queries"
+   },
+   {
+    "p": "HTTP requests"
+   },
+   {
+    "p": "Complex configurations"
+   },
+   {
+    "h": 3,
+    "t": "Example Implementation"
+   },
+   {
+    "code": "class Pizza {\n  private dough: string = '';\n  private sauce: string = '';\n  private toppings: string[] = [];\n  \n  setDough(dough: string) { this.dough = dough; }\n  setSauce(sauce: string) { this.sauce = sauce; }\n  addTopping(topping: string) { this.toppings.push(topping); }\n}\n\ninterface PizzaBuilder {\n  buildDough(): void;\n  buildSauce(): void;\n  buildToppings(): void;\n  getPizza(): Pizza;\n}\n\nclass HawaiianPizzaBuilder implements PizzaBuilder {\n  private pizza: Pizza = new Pizza();\n  \n  buildDough() { this.pizza.setDough(\"cross\"); }\n  buildSauce() { this.pizza.setSauce(\"mild\"); }\n  buildToppings() { \n    this.pizza.addTopping(\"ham\");\n    this.pizza.addTopping(\"pineapple\");\n  }\n  getPizza() { return this.pizza; }\n}",
+    "lang": ""
+   },
+   {
+    "h": 3,
+    "t": "Pros"
+   },
+   {
+    "list": [
+     "Fine control",
+     "Reusable builders",
+     "Immutability"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Cons"
+   },
+   {
+    "p": "Verbose"
+   },
+   {
+    "p": "Many classes"
+   },
+   {
+    "p": "Runtime errors possible"
+   },
+   {
+    "h": 3,
+    "t": "prototype"
+   },
+   {
+    "h": 3,
+    "t": "Prototype"
+   },
+   {
+    "p": "Creates new objects by cloning existing ones"
+   },
+   {
+    "h": 3,
+    "t": "Intent"
+   },
+   {
+    "p": "Create new objects by copying existing prototype"
+   },
+   {
+    "h": 3,
+    "t": "Structure"
+   },
+   {
+    "p": "Prototype interface, Concrete prototypes, Client"
+   },
+   {
+    "h": 3,
+    "t": "Common Use Cases"
+   },
+   {
+    "p": "Game objects"
+   },
+   {
+    "p": "Document templates"
+   },
+   {
+    "p": "Caching"
+   },
+   {
+    "h": 3,
+    "t": "Example Implementation"
+   },
+   {
+    "code": "interface Shape {\n  clone(): Shape;\n  draw(): void;\n}\n\nclass Circle implements Shape {\n  private radius: number;\n  private color: string;\n  \n  constructor(radius: number, color: string) {\n    this.radius = radius;\n    this.color = color;\n  }\n  \n  clone(): Shape {\n    return new Circle(this.radius, this.color);\n  }\n  \n  draw() {\n    console.log(`Drawing circle with radius ${this.radius}`);\n  }\n}\n\n// Usage\nconst circle1 = new Circle(10, \"red\");\nconst circle2 = circle1.clone();",
+    "lang": ""
+   },
+   {
+    "h": 3,
+    "t": "Pros"
+   },
+   {
+    "list": [
+     "Reduced subclassing",
+     "Runtime object creation",
+     "Performance"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Cons"
+   },
+   {
+    "p": "Cloning complex objects"
+   },
+   {
+    "p": "Deep vs shallow copy"
+   },
+   {
+    "p": "Circular references"
+   },
+   {
+    "h": 2,
+    "t": "Structural Patterns"
+   },
+   {
+    "p": "Deal with object composition and relationships, forming larger structures from individual objects."
+   },
+   {
+    "h": 3,
+    "t": "adapter"
+   },
+   {
+    "h": 3,
+    "t": "Adapter"
+   },
+   {
+    "p": "Allows incompatible interfaces to work together"
+   },
+   {
+    "h": 3,
+    "t": "Intent"
+   },
+   {
+    "p": "Convert interface of class into another interface clients expect"
+   },
+   {
+    "h": 3,
+    "t": "Structure"
+   },
+   {
+    "p": "Target interface, Adaptee, Adapter"
+   },
+   {
+    "h": 3,
+    "t": "Common Use Cases"
+   },
+   {
+    "p": "Legacy integration"
+   },
+   {
+    "p": "Third-party libraries"
+   },
+   {
+    "p": "API wrappers"
+   },
+   {
+    "h": 3,
+    "t": "Example Implementation"
+   },
+   {
+    "code": "// Old system\nclass OldPrinter {\n  printText(text: string) {\n    console.log(`Old printer: ${text}`);\n  }\n}\n\n// New interface\ninterface Printer {\n  print(content: string): void;\n}\n\n// Adapter\nclass PrinterAdapter implements Printer {\n  private oldPrinter: OldPrinter;\n  \n  constructor(oldPrinter: OldPrinter) {\n    this.oldPrinter = oldPrinter;\n  }\n  \n  print(content: string): void {\n    this.oldPrinter.printText(content);\n  }\n}",
+    "lang": ""
+   },
+   {
+    "h": 3,
+    "t": "Pros"
+   },
+   {
+    "list": [
+     "Reuse legacy code",
+     "Single Responsibility",
+     "Flexibility"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Cons"
+   },
+   {
+    "p": "Additional complexity"
+   },
+   {
+    "p": "Performance overhead"
+   },
+   {
+    "p": "Overuse warning"
+   },
+   {
+    "h": 3,
+    "t": "decorator"
+   },
+   {
+    "h": 3,
+    "t": "Decorator"
+   },
+   {
+    "p": "Adds behavior to objects dynamically without inheritance"
+   },
+   {
+    "h": 3,
+    "t": "Intent"
+   },
+   {
+    "p": "Attach additional responsibilities to object dynamically"
+   },
+   {
+    "h": 3,
+    "t": "Structure"
+   },
+   {
+    "p": "Component interface, Concrete component, Decorator"
+   },
+   {
+    "h": 3,
+    "t": "Common Use Cases"
+   },
+   {
+    "p": "Stream processing"
+   },
+   {
+    "p": "UI components"
+   },
+   {
+    "p": "Middleware"
+   },
+   {
+    "h": 3,
+    "t": "Example Implementation"
+   },
+   {
+    "code": "interface Coffee {\n  cost(): number;\n  description(): string;\n}\n\nclass SimpleCoffee implements Coffee {\n  cost() { return 5; }\n  description() { return \"Simple coffee\"; }\n}\n\nabstract class CoffeeDecorator implements Coffee {\n  protected coffee: Coffee;\n  \n  constructor(coffee: Coffee) {\n    this.coffee = coffee;\n  }\n  \n  cost() { return this.coffee.cost(); }\n  description() { return this.coffee.description(); }\n}\n\nclass MilkDecorator extends CoffeeDecorator {\n  cost() { return this.coffee.cost() + 2; }\n  description() { return this.coffee.description() + \", milk\"; }\n}",
+    "lang": ""
+   },
+   {
+    "h": 3,
+    "t": "Pros"
+   },
+   {
+    "list": [
+     "Flexible extension",
+     "Avoids subclass explosion",
+     "Runtime behavior"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Cons"
+   },
+   {
+    "p": "Many small objects"
+   },
+   {
+    "p": "Complex instantiation"
+   },
+   {
+    "p": "Debugging difficult"
+   },
+   {
+    "h": 3,
+    "t": "facade"
+   },
+   {
+    "h": 3,
+    "t": "Facade"
+   },
+   {
+    "p": "Provides simplified interface to complex subsystem"
+   },
+   {
+    "h": 3,
+    "t": "Intent"
+   },
+   {
+    "p": "Provide unified interface to set of interfaces in subsystem"
+   },
+   {
+    "h": 3,
+    "t": "Structure"
+   },
+   {
+    "p": "Facade, Complex subsystem classes"
+   },
+   {
+    "h": 3,
+    "t": "Common Use Cases"
+   },
+   {
+    "p": "API simplification"
+   },
+   {
+    "p": "Library wrappers"
+   },
+   {
+    "p": "System integration"
+   },
+   {
+    "h": 3,
+    "t": "Example Implementation"
+   },
+   {
+    "code": "class CPU {\n  execute() { console.log(\"CPU executing\"); }\n}\n\nclass Memory {\n  load() { console.log(\"Memory loading\"); }\n}\n\nclass HardDrive {\n  read() { console.log(\"Hard drive reading\"); }\n}\n\nclass ComputerFacade {\n  private cpu: CPU = new CPU();\n  private memory: Memory = new Memory();\n  private hardDrive: HardDrive = new HardDrive();\n  \n  start() {\n    this.cpu.execute();\n    this.memory.load();\n    this.hardDrive.read();\n    console.log(\"Computer started\");\n  }\n}",
+    "lang": ""
+   },
+   {
+    "h": 3,
+    "t": "Pros"
+   },
+   {
+    "list": [
+     "Simplified interface",
+     "Reduced coupling",
+     "Better organization"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Cons"
+   },
+   {
+    "p": "Can become god object"
+   },
+   {
+    "p": "Limited flexibility"
+   },
+   {
+    "p": "Hidden functionality"
+   },
+   {
+    "h": 3,
+    "t": "proxy"
+   },
+   {
+    "h": 3,
+    "t": "Proxy"
+   },
+   {
+    "p": "Provides surrogate or placeholder for another object"
+   },
+   {
+    "h": 3,
+    "t": "Intent"
+   },
+   {
+    "p": "Provide surrogate or placeholder for another object"
+   },
+   {
+    "h": 3,
+    "t": "Structure"
+   },
+   {
+    "p": "Subject interface, Real subject, Proxy"
+   },
+   {
+    "h": 3,
+    "t": "Common Use Cases"
+   },
+   {
+    "p": "Lazy loading"
+   },
+   {
+    "p": "Access control"
+   },
+   {
+    "p": "Caching"
+   },
+   {
+    "p": "Logging"
+   },
+   {
+    "h": 3,
+    "t": "Example Implementation"
+   },
+   {
+    "code": "interface Image {\n  display(): void;\n}\n\nclass RealImage implements Image {\n  private filename: string;\n  \n  constructor(filename: string) {\n    this.filename = filename;\n    this.loadFromDisk();\n  }\n  \n  private loadFromDisk() {\n    console.log(`Loading ${this.filename}`);\n  }\n  \n  display() {\n    console.log(`Displaying ${this.filename}`);\n  }\n}\n\nclass ImageProxy implements Image {\n  private realImage: RealImage | null = null;\n  private filename: string;\n  \n  constructor(filename: string) {\n    this.filename = filename;\n  }\n  \n  display() {\n    if (!this.realImage) {\n      this.realImage = new RealImage(this.filename);\n    }\n    this.realImage.display();\n  }\n}",
+    "lang": ""
+   },
+   {
+    "h": 3,
+    "t": "Pros"
+   },
+   {
+    "list": [
+     "Lazy initialization",
+     "Access control",
+     "Performance optimization"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Cons"
+   },
+   {
+    "p": "Response time"
+   },
+   {
+    "p": "Complexity"
+   },
+   {
+    "p": "Debugging overhead"
+   },
+   {
+    "h": 3,
+    "t": "composite"
+   },
+   {
+    "h": 3,
+    "t": "Composite"
+   },
+   {
+    "p": "Composes objects into tree structures to represent part-whole hierarchies"
+   },
+   {
+    "h": 3,
+    "t": "Intent"
+   },
+   {
+    "p": "Compose objects into tree structures"
+   },
+   {
+    "h": 3,
+    "t": "Structure"
+   },
+   {
+    "p": "Component interface, Leaf, Composite"
+   },
+   {
+    "h": 3,
+    "t": "Common Use Cases"
+   },
+   {
+    "p": "File systems"
+   },
+   {
+    "p": "UI components"
+   },
+   {
+    "p": "Organization charts"
+   },
+   {
+    "h": 3,
+    "t": "Example Implementation"
+   },
+   {
+    "code": "interface FileSystemComponent {\n  showDetails(indent: string): void;\n}\n\nclass File implements FileSystemComponent {\n  constructor(private name: string) {}\n  \n  showDetails(indent: string) {\n    console.log(`${indent}File: ${this.name}`);\n  }\n}\n\nclass Directory implements FileSystemComponent {\n  private children: FileSystemComponent[] = [];\n  \n  constructor(private name: string) {}\n  \n  add(component: FileSystemComponent) {\n    this.children.push(component);\n  }\n  \n  showDetails(indent: string) {\n    console.log(`${indent}Directory: ${this.name}`);\n    this.children.forEach(child => \n      child.showDetails(indent + \"  \")\n    );\n  }\n}",
+    "lang": ""
+   },
+   {
+    "h": 3,
+    "t": "Pros"
+   },
+   {
+    "list": [
+     "Uniform treatment",
+     "Easy to add components",
+     "Simplified client"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Cons"
+   },
+   {
+    "p": "Type safety"
+   },
+   {
+    "p": "Performance"
+   },
+   {
+    "p": "Limited operations"
+   },
+   {
+    "h": 2,
+    "t": "Behavioral Patterns"
+   },
+   {
+    "p": "Deal with object interaction and responsibility distribution among objects."
+   },
+   {
+    "h": 3,
+    "t": "observer"
+   },
+   {
+    "h": 3,
+    "t": "Observer"
+   },
+   {
+    "p": "Defines one-to-many dependency between objects"
+   },
+   {
+    "h": 3,
+    "t": "Intent"
+   },
+   {
+    "p": "Define one-to-many dependency between objects"
+   },
+   {
+    "h": 3,
+    "t": "Structure"
+   },
+   {
+    "p": "Subject, Observer interface, Concrete observers"
+   },
+   {
+    "h": 3,
+    "t": "Common Use Cases"
+   },
+   {
+    "p": "Event handling"
+   },
+   {
+    "p": "Pub/Sub systems"
+   },
+   {
+    "p": "MVC architecture"
+   },
+   {
+    "h": 3,
+    "t": "Example Implementation"
+   },
+   {
+    "code": "interface Observer {\n  update(temperature: number, humidity: number): void;\n}\n\ninterface Subject {\n  registerObserver(o: Observer): void;\n  removeObserver(o: Observer): void;\n  notifyObservers(): void;\n}\n\nclass WeatherStation implements Subject {\n  private observers: Observer[] = [];\n  private temperature: number = 0;\n  private humidity: number = 0;\n  \n  registerObserver(o: Observer) {\n    this.observers.push(o);\n  }\n  \n  removeObserver(o: Observer) {\n    const index = this.observers.indexOf(o);\n    if (index > -1) this.observers.splice(index, 1);\n  }\n  \n  notifyObservers() {\n    this.observers.forEach(observer => \n      observer.update(this.temperature, this.humidity)\n    );\n  }\n  \n  setMeasurements(temp: number, humidity: number) {\n    this.temperature = temp;\n    this.humidity = humidity;\n    this.notifyObservers();\n  }\n}",
+    "lang": ""
+   },
+   {
+    "h": 3,
+    "t": "Pros"
+   },
+   {
+    "list": [
+     "Loose coupling",
+     "Broadcast communication",
+     "Dynamic relationships"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Cons"
+   },
+   {
+    "p": "Memory leaks"
+   },
+   {
+    "p": "Unexpected updates"
+   },
+   {
+    "p": "Performance"
+   },
+   {
+    "h": 3,
+    "t": "strategy"
+   },
+   {
+    "h": 3,
+    "t": "Strategy"
+   },
+   {
+    "p": "Defines family of algorithms, encapsulates each, makes interchangeable"
+   },
+   {
+    "h": 3,
+    "t": "Intent"
+   },
+   {
+    "p": "Define family of algorithms, encapsulate each, make interchangeable"
+   },
+   {
+    "h": 3,
+    "t": "Structure"
+   },
+   {
+    "p": "Strategy interface, Concrete strategies, Context"
+   },
+   {
+    "h": 3,
+    "t": "Common Use Cases"
+   },
+   {
+    "p": "Sorting algorithms"
+   },
+   {
+    "p": "Payment methods"
+   },
+   {
+    "p": "Compression algorithms"
+   },
+   {
+    "h": 3,
+    "t": "Example Implementation"
+   },
+   {
+    "code": "interface PaymentStrategy {\n  pay(amount: number): void;\n}\n\nclass CreditCardStrategy implements PaymentStrategy {\n  private cardNumber: string;\n  \n  constructor(cardNumber: string) {\n    this.cardNumber = cardNumber;\n  }\n  \n  pay(amount: number) {\n    console.log(`Paid ${amount} using credit card ${this.cardNumber}`);\n  }\n}\n\nclass ShoppingCart {\n  private paymentStrategy: PaymentStrategy;\n  \n  setPaymentStrategy(strategy: PaymentStrategy) {\n    this.paymentStrategy = strategy;\n  }\n  \n  checkout(amount: number) {\n    this.paymentStrategy.pay(amount);\n  }\n}",
+    "lang": ""
+   },
+   {
+    "h": 3,
+    "t": "Pros"
+   },
+   {
+    "list": [
+     "Eliminates conditionals",
+     "Open/Closed principle",
+     "Runtime algorithm switching"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Cons"
+   },
+   {
+    "p": "Increased objects"
+   },
+   {
+    "p": "Client awareness"
+   },
+   {
+    "p": "Communication overhead"
+   },
+   {
+    "h": 3,
+    "t": "command"
+   },
+   {
+    "h": 3,
+    "t": "Command"
+   },
+   {
+    "p": "Encapsulates request as object, allowing parameterization and queuing"
+   },
+   {
+    "h": 3,
+    "t": "Intent"
+   },
+   {
+    "p": "Encapsulate request as object"
+   },
+   {
+    "h": 3,
+    "t": "Structure"
+   },
+   {
+    "p": "Command interface, Concrete command, Invoker, Receiver"
+   },
+   {
+    "h": 3,
+    "t": "Common Use Cases"
+   },
+   {
+    "p": "Undo/Redo"
+   },
+   {
+    "p": "Job queues"
+   },
+   {
+    "p": "Transactional systems"
+   },
+   {
+    "h": 3,
+    "t": "Example Implementation"
+   },
+   {
+    "code": "interface Command {\n  execute(): void;\n  undo(): void;\n}\n\nclass Light {\n  turnOn() { console.log(\"Light is ON\"); }\n  turnOff() { console.log(\"Light is OFF\"); }\n}\n\nclass LightOnCommand implements Command {\n  private light: Light;\n  \n  constructor(light: Light) {\n    this.light = light;\n  }\n  \n  execute() { this.light.turnOn(); }\n  undo() { this.light.turnOff(); }\n}\n\nclass RemoteControl {\n  private command: Command;\n  \n  setCommand(command: Command) {\n    this.command = command;\n  }\n  \n  pressButton() {\n    this.command.execute();\n  }\n}",
+    "lang": ""
+   },
+   {
+    "h": 3,
+    "t": "Pros"
+   },
+   {
+    "list": [
+     "Decouples invoker",
+     "Undo/Redo support",
+     "Command queuing"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Cons"
+   },
+   {
+    "p": "Increased classes"
+   },
+   {
+    "p": "Complex implementation"
+   },
+   {
+    "p": "Memory usage"
+   },
+   {
+    "h": 3,
+    "t": "state"
+   },
+   {
+    "h": 3,
+    "t": "State"
+   },
+   {
+    "p": "Allows object to alter behavior when internal state changes"
+   },
+   {
+    "h": 3,
+    "t": "Intent"
+   },
+   {
+    "p": "Allow object to alter behavior when its internal state changes"
+   },
+   {
+    "h": 3,
+    "t": "Structure"
+   },
+   {
+    "p": "Context, State interface, Concrete states"
+   },
+   {
+    "h": 3,
+    "t": "Common Use Cases"
+   },
+   {
+    "p": "TCP connections"
+   },
+   {
+    "p": "Document states"
+   },
+   {
+    "p": "Game characters"
+   },
+   {
+    "h": 3,
+    "t": "Example Implementation"
+   },
+   {
+    "code": "interface State {\n  handle(context: DocumentContext): void;\n}\n\nclass DocumentContext {\n  private state: State;\n  \n  constructor(state: State) {\n    this.state = state;\n  }\n  \n  setState(state: State) {\n    this.state = state;\n  }\n  \n  request() {\n    this.state.handle(this);\n  }\n}\n\nclass DraftState implements State {\n  handle(context: DocumentContext) {\n    console.log(\"Document is in draft state\");\n    context.setState(new ReviewState());\n  }\n}\n\nclass ReviewState implements State {\n  handle(context: DocumentContext) {\n    console.log(\"Document is under review\");\n    context.setState(new PublishedState());\n  }\n}",
+    "lang": ""
+   },
+   {
+    "h": 3,
+    "t": "Pros"
+   },
+   {
+    "list": [
+     "Localizes state behavior",
+     "Eliminates conditionals",
+     "Easy to add states"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Cons"
+   },
+   {
+    "p": "Many classes"
+   },
+   {
+    "p": "Context coupling"
+   },
+   {
+    "p": "Complex transitions"
+   },
+   {
+    "h": 3,
+    "t": "template-method"
+   },
+   {
+    "h": 3,
+    "t": "Template Method"
+   },
+   {
+    "p": "Defines skeleton of algorithm in superclass, lets subclasses override steps"
+   },
+   {
+    "h": 3,
+    "t": "Intent"
+   },
+   {
+    "p": "Define skeleton of algorithm in operation, deferring steps to subclasses"
+   },
+   {
+    "h": 3,
+    "t": "Structure"
+   },
+   {
+    "p": "Abstract class, Concrete classes"
+   },
+   {
+    "h": 3,
+    "t": "Common Use Cases"
+   },
+   {
+    "p": "Framework hooks"
+   },
+   {
+    "p": "Data processing"
+   },
+   {
+    "p": "Report generation"
+   },
+   {
+    "h": 3,
+    "t": "Example Implementation"
+   },
+   {
+    "code": "abstract class DataProcessor {\n  // Template method\n  process() {\n    this.readData();\n    this.transformData();\n    this.saveData();\n  }\n  \n  abstract readData(): void;\n  abstract transformData(): void;\n  \n  saveData() {\n    console.log(\"Saving data to database...\");\n  }\n}\n\nclass CSVProcessor extends DataProcessor {\n  readData() {\n    console.log(\"Reading CSV file...\");\n  }\n  \n  transformData() {\n    console.log(\"Transforming CSV data...\");\n  }\n}\n\nclass JSONProcessor extends DataProcessor {\n  readData() {\n    console.log(\"Reading JSON file...\");\n  }\n  \n  transformData() {\n    console.log(\"Transforming JSON data...\");\n  }\n}",
+    "lang": ""
+   },
+   {
+    "h": 3,
+    "t": "Pros"
+   },
+   {
+    "list": [
+     "Code reuse",
+     "Inversion of control",
+     "Consistent algorithm"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Cons"
+   },
+   {
+    "p": "Limited flexibility"
+   },
+   {
+    "p": "Inheritance issues"
+   },
+   {
+    "p": "Debugging difficulty"
+   },
+   {
+    "h": 2,
+    "t": "Real-world Applications"
+   },
+   {
+    "p": "Singleton"
+   },
+   {
+    "h": 3,
+    "t": "Database Connection Pool"
+   },
+   {
+    "p": "Manages limited database connections across application"
+   },
+   {
+    "h": 3,
+    "t": "Key Benefits"
+   },
+   {
+    "p": "Resource optimization Thread safety Centralized management"
+   },
+   {
+    "code": "class ConnectionPool {\n  private static instance: ConnectionPool;\n  private connections: Connection[] = [];\n  private MAX_CONNECTIONS = 10;\n  \n  private constructor() {\n    this.initializePool();\n  }\n  \n  public static getInstance(): ConnectionPool {\n    if (!ConnectionPool.instance) {\n      ConnectionPool.instance = new ConnectionPool();\n    }\n    return ConnectionPool.instance;\n  }\n  \n  public getConnection(): Connection {\n    return this.connections.pop() || new Connection();\n  }\n}",
+    "lang": ""
+   },
+   {
+    "p": "Observer"
+   },
+   {
+    "h": 3,
+    "t": "Stock Market Notifications"
+   },
+   {
+    "p": "Notifies multiple investors when stock prices change"
+   },
+   {
+    "h": 3,
+    "t": "Key Benefits"
+   },
+   {
+    "p": "Real-time updates Decoupled components Scalable"
+   },
+   {
+    "code": "class StockMarket {\n  private investors: Investor[] = [];\n  private stockPrice: number = 100;\n  \n  subscribe(investor: Investor) {\n    this.investors.push(investor);\n  }\n  \n  setPrice(price: number) {\n    this.stockPrice = price;\n    this.investors.forEach(investor => \n      investor.update(this.stockPrice)\n    );\n  }\n}",
+    "lang": ""
+   },
+   {
+    "p": "Strategy"
+   },
+   {
+    "h": 3,
+    "t": "E-commerce Shipping"
+   },
+   {
+    "p": "Different shipping strategies (Standard, Express, Overnight)"
+   },
+   {
+    "h": 3,
+    "t": "Key Benefits"
+   },
+   {
+    "p": "Flexible pricing Easy to add new methods Clean code"
+   },
+   {
+    "code": "interface ShippingStrategy {\n  calculate(weight: number): number;\n}\n\nclass StandardShipping implements ShippingStrategy {\n  calculate(weight: number): number {\n    return weight * 1.5;\n  }\n}\n\nclass Order {\n  private shipping: ShippingStrategy;\n  \n  setShipping(strategy: ShippingStrategy) {\n    this.shipping = strategy;\n  }\n  \n  calculateShipping(weight: number): number {\n    return this.shipping.calculate(weight);\n  }\n}",
+    "lang": ""
+   },
+   {
+    "p": "Decorator"
+   },
+   {
+    "h": 3,
+    "t": "Web Request Middleware"
+   },
+   {
+    "p": "Adds functionality to HTTP requests (logging, auth, compression)"
+   },
+   {
+    "h": 3,
+    "t": "Key Benefits"
+   },
+   {
+    "p": "Modular Chainable Runtime composition"
+   },
+   {
+    "code": "interface Handler {\n  handle(request: Request): Response;\n}\n\nclass LoggingDecorator implements Handler {\n  constructor(private next: Handler) {}\n  \n  handle(request: Request): Response {\n    console.log(`Request: ${request.url}`);\n    return this.next.handle(request);\n  }\n}",
+    "lang": ""
+   },
+   {
+    "h": 2,
+    "t": "Common Anti-patterns"
+   },
+   {
+    "p": "These are common bad practices that design patterns help you avoid."
+   },
+   {
+    "h": 3,
+    "t": "God Object"
+   },
+   {
+    "p": "One class does too many things, knows too much"
+   },
+   {
+    "h": 3,
+    "t": "Symptoms"
+   },
+   {
+    "p": "3000+ lines of code Many dependencies Frequent changes"
+   },
+   {
+    "h": 3,
+    "t": "Fix"
+   },
+   {
+    "p": "Apply Single Responsibility Principle, split into smaller classes"
+   },
+   {
+    "h": 3,
+    "t": "Example"
+   },
+   {
+    "code": "// BAD: God object\nclass Application {\n  // Handles everything: UI, business logic, database, logging, etc.\n}\n\n// GOOD: Separate responsibilities\nclass UserService { }\nclass DatabaseService { }\nclass Logger { }",
+    "lang": ""
+   },
+   {
+    "h": 3,
+    "t": "Spaghetti Code"
+   },
+   {
+    "p": "Unstructured, tangled code with no clear separation"
+   },
+   {
+    "h": 3,
+    "t": "Symptoms"
+   },
+   {
+    "p": "Goto statements Deep nesting Global variables"
+   },
+   {
+    "h": 3,
+    "t": "Fix"
+   },
+   {
+    "p": "Apply design patterns, refactor with clear structure"
+   },
+   {
+    "h": 3,
+    "t": "Example"
+   },
+   {
+    "code": "// BAD: Spaghetti code\nif (condition1) {\n  if (condition2) {\n    // ... 10 more nested levels\n  }\n}\n\n// GOOD: Clean structure\nfunction processCondition1() {\n  if (!condition1) return;\n  processCondition2();\n}",
+    "lang": ""
+   },
+   {
+    "h": 3,
+    "t": "Golden Hammer"
+   },
+   {
+    "p": "Using same solution (pattern) for every problem"
+   },
+   {
+    "h": 3,
+    "t": "Symptoms"
+   },
+   {
+    "p": "Singleton everywhere Factory for simple objects Over-engineered"
+   },
+   {
+    "h": 3,
+    "t": "Fix"
+   },
+   {
+    "p": "Choose patterns based on problem, not habit"
+   },
+   {
+    "h": 3,
+    "t": "Example"
+   },
+   {
+    "code": "// BAD: Using Singleton unnecessarily\nclass Logger {\n  private static instance: Logger;\n  // ... but we only need one logger instance?\n}\n\n// GOOD: Simple static class might suffice\nclass Logger {\n  static log(message: string) { console.log(message); }\n}",
+    "lang": ""
+   },
+   {
+    "h": 3,
+    "t": "Circular Dependency"
+   },
+   {
+    "p": "Two or more classes depend on each other"
+   },
+   {
+    "h": 3,
+    "t": "Symptoms"
+   },
+   {
+    "p": "Import cycles Compilation errors Tight coupling"
+   },
+   {
+    "h": 3,
+    "t": "Fix"
+   },
+   {
+    "p": "Use Dependency Injection, introduce interfaces, refactor"
+   },
+   {
+    "h": 3,
+    "t": "Example"
+   },
+   {
+    "code": "// BAD: Circular dependency\nclass A { constructor(private b: B) {} }\nclass B { constructor(private a: A) {} }\n\n// GOOD: Break the cycle\ninterface IA { /* methods */ }\nclass A implements IA { constructor(private b: B) {} }\nclass B { constructor(private a: IA) {} }",
+    "lang": ""
+   },
+   {
+    "h": 2,
+    "t": "Pattern Selection Guide"
+   },
+   {
+    "rows": [
+     [
+      "Problem",
+      "Consider These Patterns",
+      "Quick Decision"
+     ],
+     [
+      "Need to ensure only one instance",
+      "Singleton",
+      "Use for: DB connections, config, logging"
+     ],
+     [
+      "Creating complex objects",
+      "Builder, Factory Method, Abstract Factory",
+      "Builder for step-by-step, Factory for families"
+     ],
+     [
+      "Adding behavior dynamically",
+      "Decorator",
+      "Better than inheritance for runtime changes"
+     ],
+     [
+      "Simplifying complex system",
+      "Facade",
+      "When clients need simple interface to complex code"
+     ],
+     [
+      "Algorithm selection at runtime",
+      "Strategy",
+      "Replace conditional logic with objects"
+     ],
+     [
+      "One-to-many notifications",
+      "Observer",
+      "For event-driven, pub/sub systems"
+     ],
+     [
+      "Need undo/redo functionality",
+      "Command",
+      "Encapsulate requests as objects"
+     ],
+     [
+      "Object behavior depends on state",
+      "State",
+      "Replace state conditionals with objects"
+     ]
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Golden Rule"
+   },
+   {
+    "p": "Don't force patterns. Use them when they solve actual problems in your code. Patterns should emerge from refactoring, not be applied prematurely."
+   },
+   {
+    "h": 2,
+    "t": "Best Practices"
+   },
+   {
+    "h": 3,
+    "t": "Start Simple"
+   },
+   {
+    "p": "Begin with simple code. Apply patterns during refactoring when you see duplication, complexity, or inflexibility. Don't over-engineer from the start."
+   },
+   {
+    "h": 3,
+    "t": "Know SOLID Principles"
+   },
+   {
+    "p": "Patterns work best with SOLID principles. Understand Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion."
+   },
+   {
+    "h": 3,
+    "t": "Choose Wisely"
+   },
+   {
+    "p": "Not every problem needs a pattern. Sometimes a simple function or class is enough. Use patterns to solve specific problems, not as a goal in themselves."
+   },
+   {
+    "h": 3,
+    "t": "Refactor Gradually"
+   },
+   {
+    "p": "Apply patterns incrementally. Refactor small parts at a time, ensuring tests pass. This reduces risk and makes changes manageable."
+   },
+   {
+    "h": 2,
+    "t": "Test Your Pattern Knowledge"
+   },
+   {
+    "h": 2,
+    "t": "Further Resources"
+   },
+   {
+    "h": 3,
+    "t": "Essential Books"
+   },
+   {
+    "list": [
+     "Design Patterns: Elements of Reusable OO Software Gang of Four",
+     "Head First Design Patterns Beginner Friendly",
+     "Patterns of Enterprise Application Architecture Martin Fowler",
+     "Clean Architecture Robert C. Martin"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Online Resources"
+   },
+   {
+    "list": [
+     "Refactoring.Guru Free",
+     "SourceMaking Patterns Free",
+     "Dofactory .NET Patterns Free",
+     "Pattern Language (C2 Wiki) Community"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Practice Problems"
+   },
+   {
+    "h": 3,
+    "t": "Beginner"
+   },
+   {
+    "list": [
+     "Logger with Singleton",
+     "Payment system with Strategy",
+     "File system with Composite",
+     "Coffee shop with Decorator"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Intermediate"
+   },
+   {
+    "list": [
+     "E-commerce with Factory",
+     "Text editor with Command",
+     "Weather station with Observer",
+     "Game character with State"
+    ]
+   },
+   {
+    "h": 3,
+    "t": "Advanced"
+   },
+   {
+    "list": [
+     "ORM with Proxy/Decorator",
+     "Workflow engine with Template",
+     "Microservices with Facade",
+     "Plugin system with Strategy"
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "id": "design-patterns-0",
+    "prompt": "Which pattern ensures a class has only one instance?",
+    "options": [
+     "Factory Method",
+     "Singleton",
+     "Builder",
+     "Prototype"
+    ],
+    "answer": 1,
+    "explanation": "Singleton pattern ensures only one instance of a class exists and provides global access."
+   },
+   {
+    "id": "design-patterns-1",
+    "prompt": "What pattern would you use to add logging to HTTP requests without modifying the core handler?",
+    "options": [
+     "Adapter",
+     "Decorator",
+     "Facade",
+     "Proxy"
+    ],
+    "answer": 1,
+    "explanation": "Decorator pattern allows adding behavior dynamically without modifying the original object."
+   },
+   {
+    "id": "design-patterns-2",
+    "prompt": "Which pattern is best for implementing undo/redo functionality?",
+    "options": [
+     "Observer",
+     "Command",
+     "Strategy",
+     "State"
+    ],
+    "answer": 1,
+    "explanation": "Command pattern encapsulates requests as objects, making undo/redo operations possible."
+   },
+   {
+    "id": "design-patterns-3",
+    "prompt": "What pattern defines a family of algorithms and makes them interchangeable?",
+    "options": [
+     "Template Method",
+     "Strategy",
+     "Observer",
+     "Factory Method"
+    ],
+    "answer": 1,
+    "explanation": "Strategy pattern defines a family of algorithms, encapsulates each, and makes them interchangeable."
+   },
+   {
+    "id": "design-patterns-4",
+    "prompt": "Which pattern converts the interface of a class into another interface clients expect?",
+    "options": [
+     "Adapter",
+     "Bridge",
+     "Proxy",
+     "Facade"
+    ],
+    "answer": 0,
+    "explanation": "Adapter pattern allows incompatible interfaces to work together by converting one interface to another."
+   },
+   {
+    "id": "design-patterns-5",
+    "prompt": "What pattern provides a simplified interface to a complex subsystem?",
+    "options": [
+     "Facade",
+     "Proxy",
+     "Decorator",
+     "Composite"
+    ],
+    "answer": 0,
+    "explanation": "Facade pattern provides a simplified interface to a complex subsystem of classes."
+   }
+  ]
+ }
+}
