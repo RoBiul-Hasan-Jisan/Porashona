@@ -940,11 +940,11 @@
     "list": [
      "False",
      "None",
-     "0,0.0",
-     "\"\"(empty string)",
-     "[](empty list)",
+     "0, 0.0",
+     "\"\" (empty string)",
+     "[] (empty list)",
      "(empty dict)",
-     "set()(empty set)"
+     "set() (empty set)"
     ]
    },
    {
@@ -954,9 +954,9 @@
    {
     "list": [
      "True",
-     "Non-zero numbers (1,-5,3.14)",
+     "Non-zero numbers (1, -5, 3.14)",
      "Non-empty strings (\"Hello\")",
-     "Non-empty containers ([1, 2],{\"a\": 1})"
+     "Non-empty containers ([1, 2], {\"a\": 1})"
     ]
    },
    {
@@ -1334,7 +1334,7 @@
      ],
      [
       "Binding",
-      "Capture andasbind names",
+      "Capture and as bind names",
       "No automatic binding"
      ],
      [
@@ -2052,9 +2052,9 @@
    },
    {
     "list": [
-     "Order:sep.join(parts)producesparts[0] + sep + parts[1] + sep + ...",
-     "Non-string elements:All elements must be strings",
-     "Empty separator:\"\".join(parts)concatenates with no separator"
+     "Order: sep.join(parts) produces parts[0] + sep + parts[1] + sep + ...",
+     "Non-string elements: All elements must be strings",
+     "Empty separator: \"\".join(parts) concatenates with no separator"
     ]
    },
    {
@@ -2504,8 +2504,8 @@
    },
    {
     "list": [
-     "tuple(reversed(t))-reversed()returns a reverse iterator; wrap intuple()to get a tuple. O(n) time, O(n) space.",
-     "t[::-1]- Slice with step -1; creates a new tuple. O(n) time, O(n) space."
+     "tuple(reversed(t)) - reversed() returns a reverse iterator; wrap in tuple() to get a tuple. O(n) time, O(n) space.",
+     "t[::-1] - Slice with step -1; creates a new tuple. O(n) time, O(n) space."
     ]
    },
    {
@@ -2636,9 +2636,9 @@
    },
    {
     "list": [
-     "reversed(t)- Returns a reverse iterator; does not create a new tuple.",
-     "t[::-1]- Slice with step -1; creates a new tuple in reverse order.",
-     "range(len(t)-1, -1, -1)- Index-based; iterate from last index down to 0."
+     "reversed(t) - Returns a reverse iterator; does not create a new tuple.",
+     "t[::-1] - Slice with step -1; creates a new tuple in reverse order.",
+     "range(len(t)-1, -1, -1) - Index-based; iterate from last index down to 0."
     ]
    },
    {
@@ -2738,8 +2738,8 @@
    },
    {
     "list": [
-     "Return values:A function that \"returns multiple values\" actually returns a tuple. You can unpack it:def min_max(vals): return min(vals), max(vals)→lo, hi = min_max([2, 4, 6, 8])giveslo=2,hi=8.",
-     "Dict keys and set elements:Tuples are hashable when all elements are hashable, so they can be dict keys or set members. Lists cannot:{(2, 4): \"point\"}is valid;{[2, 4]: \"point\"}raisesTypeError: unhashable type: 'list'."
+     "Return values: A function that \"returns multiple values\" actually returns a tuple. You can unpack it: def min_max(vals): return min(vals), max(vals) → lo, hi = min_max([2, 4, 6, 8]) gives lo=2, hi=8.",
+     "Dict keys and set elements: Tuples are hashable when all elements are hashable, so they can be dict keys or set members. Lists cannot: {(2, 4): \"point\"} is valid; {[2, 4]: \"point\"} raises TypeError: unhashable type: 'list'."
     ]
    },
    {
@@ -3205,10 +3205,10 @@
    },
    {
     "list": [
-     "Ordered(Python 3.7+) - insertion order is preserved; iteration order is stable.",
-     "Changeable- add, change, or remove items after creation.",
-     "Unique keys- duplicate keys overwrite earlier values; only the last wins.",
-     "Hashable keys- keys must be immutable (strings, numbers, tuples of immutables)."
+     "Ordered (Python 3.7+) - insertion order is preserved; iteration order is stable.",
+     "Changeable - add, change, or remove items after creation.",
+     "Unique keys - duplicate keys overwrite earlier values; only the last wins.",
+     "Hashable keys - keys must be immutable (strings, numbers, tuples of immutables)."
     ]
    },
    {
@@ -3319,9 +3319,9 @@
    },
    {
     "list": [
-     "keys()- view of keys",
-     "values()- view of values",
-     "items()- view of (key, value) tuples"
+     "keys() - view of keys",
+     "values() - view of values",
+     "items() - view of (key, value) tuples"
     ]
    },
    {
@@ -3458,9 +3458,9 @@
    },
    {
     "list": [
-     "By keys (default):for k in diterates over keys.",
-     "By values:for v in d.values().",
-     "By keys and values:for k, v in d.items()."
+     "By keys (default): for k in d iterates over keys.",
+     "By values: for v in d.values().",
+     "By keys and values: for k, v in d.items()."
     ]
    },
    {
@@ -3824,11 +3824,11 @@
    },
    {
     "list": [
-     "Unordered:Elements have no index; you cannot access by position",
-     "Unique:Duplicate elements are automatically removed",
-     "Mutable:You can add and remove elements",
-     "Hashable elements only:Elements must be immutable (no lists or dicts in sets)",
-     "Fast membership testing:O(1) average case for \"in\" operator"
+     "Unordered: Elements have no index; you cannot access by position",
+     "Unique: Duplicate elements are automatically removed",
+     "Mutable: You can add and remove elements",
+     "Hashable elements only: Elements must be immutable (no lists or dicts in sets)",
+     "Fast membership testing: O(1) average case for \"in\" operator"
     ]
    },
    {
@@ -4174,17 +4174,17 @@
      ],
      [
       "range(stop)",
-      "0 up to but not includingstop",
+      "0 up to but not including stop",
       "range(6) → 0, 1, 2, 3, 4, 5"
      ],
      [
       "range(start, stop)",
-      "startup to but not includingstop",
+      "start up to but not including stop",
       "range(2, 8) → 2, 3, 4, 5, 6, 7"
      ],
      [
       "range(start, stop, step)",
-      "startbystepuntilstopis reached or passed",
+      "start by step until stop is reached or passed",
       "range(0, 10, 2) → 0, 2, 4, 6, 8"
      ]
     ]
@@ -4387,8 +4387,8 @@
    },
    {
     "list": [
-     "__iter__– returns the iterator itself (so iterators are also iterables)",
-     "__next__– returns the next value, or raisesStopIterationwhen there are no more items"
+     "__iter__ – returns the iterator itself (so iterators are also iterables)",
+     "__next__ – returns the next value, or raises StopIteration when there are no more items"
     ]
    },
    {
@@ -4406,11 +4406,11 @@
      ],
      [
       "Iterable",
-      "Any object that can be passed toiter()and yields an iterator"
+      "Any object that can be passed to iter() and yields an iterator"
      ],
      [
       "Iterator",
-      "An object with__iter__(returns self) and__next__(next item orStopIteration)"
+      "An object with __iter__ (returns self) and __next__ (next item or StopIteration)"
      ]
     ]
    },
@@ -4427,8 +4427,8 @@
    },
    {
     "list": [
-     "iter(obj)callsobj.__iter__()",
-     "next(obj)callsobj.__next__()- returns next value or raisesStopIteration"
+     "iter(obj) calls obj.__iter__()",
+     "next(obj) calls obj.__next__() - returns next value or raises StopIteration"
     ]
    },
    {
@@ -4702,7 +4702,7 @@
      [
       "Return",
       "Implicit (expression result)",
-      "Explicitreturn"
+      "Explicit return"
      ],
      [
       "Docstring",
@@ -5716,7 +5716,7 @@
    },
    {
     "list": [
-     "You write source code in.pyfiles.",
+     "You write source code in .py files.",
      "The Python interpreter implementation, most often CPython, reads and processes that code.",
      "Execution happens through Python's virtual machine layer."
     ]
@@ -5733,8 +5733,8 @@
    },
    {
     "list": [
-     "Python isinterpreted at runtime, and",
-     "Python code is alsocompiled to bytecodebefore execution."
+     "Python is interpreted at runtime, and",
+     "Python code is also compiled to bytecode before execution."
     ]
    },
    {
@@ -5763,14 +5763,14 @@
    },
    {
     "h": 2,
-    "t": "What Happens When You Runpython script.py?"
+    "t": "What Happens When You Run python script.py?"
    },
    {
     "p": "High-level flow:"
    },
    {
     "list": [
-     "Python readsscript.py.",
+     "Python reads script.py.",
      "Source code is tokenized and parsed into an internal syntax tree.",
      "Python compiles it to bytecode instructions.",
      "Bytecode is executed by the Python Virtual Machine.",
@@ -5794,8 +5794,8 @@
    },
    {
     "list": [
-     "Source:module.py",
-     "Cached bytecode: inside__pycache__asmodule.cpython-3x.pyc"
+     "Source: module.py",
+     "Cached bytecode: inside __pycache__ as module.cpython-3x.pyc"
     ]
    },
    {
@@ -5803,8 +5803,8 @@
    },
    {
     "list": [
-     "__pycache__is a cache optimization, not required for correctness.",
-     "The presence or absence of.pycfiles does not change program behavior.",
+     "__pycache__ is a cache optimization, not required for correctness.",
+     "The presence or absence of .pyc files does not change program behavior.",
      "Cache reuse depends on matching source timestamp, source hash, and interpreter version."
     ]
    },
@@ -5839,8 +5839,8 @@
    },
    {
     "list": [
-     "ForCPU-boundwork, Python threads in one CPython process do not run Python bytecode in true parallel across multiple CPU cores.",
-     "ForI/O boundwork, threading is still useful because threads can run while others wait on network, disk, or sleep calls."
+     "For CPU-bound work, Python threads in one CPython process do not run Python bytecode in true parallel across multiple CPU cores.",
+     "For I/O bound work, threading is still useful because threads can run while others wait on network, disk, or sleep calls."
     ]
    },
    {
@@ -5848,7 +5848,7 @@
    },
    {
     "list": [
-     "multiprocessingwith separate processes",
+     "multiprocessing with separate processes",
      "Native extensions that release the GIL",
      "Distributed execution systems when needed"
     ]
@@ -5881,7 +5881,7 @@
    {
     "list": [
      "The file is treated as the entry point.",
-     "__name__is set to\"__main__\".",
+     "__name__ is set to \"__main__\".",
      "Top-level code executes."
     ]
    },
@@ -5890,14 +5890,14 @@
    },
    {
     "list": [
-     "script.pyexecutes once per process on first import.",
-     "__name__is\"script\"(module name), not\"__main__\".",
-     "Module object is cached insys.modules."
+     "script.py executes once per process on first import.",
+     "__name__ is \"script\" (module name), not \"__main__\".",
+     "Module object is cached in sys.modules."
     ]
    },
    {
     "h": 2,
-    "t": "Theif __name__ == \"__main__\"Guard"
+    "t": "The if __name__ == \"__main__\" Guard"
    },
    {
     "p": "Code inside this guard runs only when the file is executed directly. It does not run when the file is imported."
@@ -5939,7 +5939,7 @@
      "Why import side effects happen.",
      "Why top-level code runs on import.",
      "Why Python startup and execution are slower than precompiled native binaries.",
-     "Why deleting__pycache__is usually safe."
+     "Why deleting __pycache__ is usually safe."
     ]
    },
    {
@@ -6109,7 +6109,7 @@
    },
    {
     "h": 2,
-    "t": "Serialize:json.dumps()"
+    "t": "Serialize: json.dumps()"
    },
    {
     "p": "json.dumps(obj) converts a Python object to a JSON string. The result is a str , not bytes."
@@ -6162,7 +6162,7 @@
    },
    {
     "h": 2,
-    "t": "Deserialize:json.loads()"
+    "t": "Deserialize: json.loads()"
    },
    {
     "p": "json.loads(s) parses a JSON string and returns a Python object. The input must be a str or bytes (decoded as UTF-8)."
@@ -6173,7 +6173,7 @@
    },
    {
     "h": 2,
-    "t": "File Operations:json.dump()andjson.load()"
+    "t": "File Operations: json.dump() and json.load()"
    },
    {
     "code": "import json\n\n# Write to file\ndata = {\"scores\": [82, 84, 86, 88]}\nwith open(\"scores.json\", \"w\") as f:\n    json.dump(data, f)\n\n# With options\nwith open(\"out.json\", \"w\") as f:\n    json.dump(data, f, indent=2, sort_keys=True)\n\n# Read from file\nwith open(\"scores.json\") as f:\n    data = json.load(f)\nprint(data)  # {'scores': [82, 84, 86, 88]}",
@@ -6185,7 +6185,7 @@
    },
    {
     "h": 3,
-    "t": "ThedefaultCallable"
+    "t": "The default Callable"
    },
    {
     "code": "import json\nfrom datetime import datetime\n\ndef serialize(obj):\n    if isinstance(obj, datetime):\n        return obj.isoformat()\n    if isinstance(obj, set):\n        return list(obj)\n    raise TypeError(f\"Object of type {type(obj).__name__} is not JSON serializable\")\n\ndata = {\"created\": datetime(2024, 2, 4), \"tags\": {2, 4, 6}}\ns = json.dumps(data, default=serialize)\nprint(s)  # {\"created\": \"2024-02-04T00:00:00\", \"tags\": [2, 4, 6]}\n\n# Custom class serialization\nclass Point:\n    def __init__(self, x, y):\n        self.x = x\n        self.y = y\n\ndef default(obj):\n    if hasattr(obj, \"__dict__\"):\n        return obj.__dict__\n    raise TypeError(f\"{type(obj).__name__} not serializable\")\n\ndata = {\"p\": Point(2, 4)}\nprint(json.dumps(data, default=default))  # {\"p\": {\"x\": 2, \"y\": 4}}",
@@ -6201,7 +6201,7 @@
    },
    {
     "h": 2,
-    "t": "Custom Decoding withobject_hook"
+    "t": "Custom Decoding with object_hook"
    },
    {
     "code": "import json\n\ndef decode_set(d):\n    if d.get(\"__set__\") is True:\n        return set(d[\"items\"])\n    return d\n\ns = '{\"ids\": {\"__set__\": true, \"items\": [2, 4, 6]}}'\ndata = json.loads(s, object_hook=decode_set)\nprint(data)  # {'ids': {2, 4, 6}}\nprint(type(data[\"ids\"]))  # <class 'set'>",
@@ -6485,8 +6485,8 @@
    {
     "list": [
      "needed = target - nums[i]",
-     "Ifneededis already in the map, we found the pair.",
-     "Otherwise, storenums[i]with indexi."
+     "If needed is already in the map, we found the pair.",
+     "Otherwise, store nums[i] with index i."
     ]
    },
    {
@@ -6985,7 +6985,7 @@
     "list": [
      "Use lowercase with underscores (snake_case) for function names",
      "Names should describe what the function does, not how",
-     "A function without an explicitreturnreturnsNoneimplicitly"
+     "A function without an explicit return returns None implicitly"
     ]
    },
    {
@@ -7460,10 +7460,10 @@
    },
    {
     "list": [
-     "FileNotFoundError- File doesn't exist",
-     "PermissionError- Don't have permission to read/write",
-     "IsADirectoryError- Tried to read a directory as a file",
-     "UnicodeDecodeError- Wrong encoding when reading text"
+     "FileNotFoundError - File doesn't exist",
+     "PermissionError - Don't have permission to read/write",
+     "IsADirectoryError - Tried to read a directory as a file",
+     "UnicodeDecodeError - Wrong encoding when reading text"
     ]
    },
    {
@@ -7621,7 +7621,7 @@
      ],
      [
       "Instance attribute",
-      "Inside methods onself",
+      "Inside methods on self",
       "No — each instance has its own"
      ],
      [
@@ -7693,7 +7693,7 @@
      ],
      [
       "__str__",
-      "str(),print(), f-strings",
+      "str(), print(), f-strings",
       "Readable human-facing string"
      ]
     ]

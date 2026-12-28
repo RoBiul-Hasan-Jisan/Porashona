@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
-import { useActionState, useState, useTransition, type FormEvent } from "react";
-import { joinAction, logoutAction, sessionAction } from "@/app/actions";
+import { useState, useTransition, type FormEvent } from "react";
+import { logoutAction, sessionAction } from "@/app/actions";
 import { authMessage, emailAuth, firebaseConfigured, resetPassword } from "@/lib/firebase-client";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/primitives";
@@ -41,16 +41,6 @@ export function AuthForm({ mode, next }: { mode: "login" | "signup"; next: strin
       <Button type="submit" disabled={busy} className="w-full">{mode === "signup" ? "Create account" : "Sign in"}</Button>
       {mode === "login" && <Button type="button" variant="ghost" size="sm" disabled={busy} onClick={forgot} className="w-full">Forgot password?</Button>}
       <p className="text-center text-sm text-muted">{mode === "login" ? "New here? " : "Already registered? "}<Link className="font-bold text-primary underline" href={`/${other}?next=${encodeURIComponent(next)}`}>{mode === "login" ? "Create an account" : "Sign in"}</Link></p>
-    </form>
-  );
-}
-export function JoinForm() {
-  const [state, action, busy] = useActionState(joinAction, {});
-  return (
-    <form action={action} className="flex flex-wrap items-end gap-2">
-      <label className={label}>Coaching centre join code<Input name="code" required maxLength={8} className="uppercase" /></label>
-      <Button type="submit" disabled={busy}>Join</Button>
-      {state.error && <p role="alert" className="w-full text-sm text-bad">{state.error}</p>}
     </form>
   );
 }

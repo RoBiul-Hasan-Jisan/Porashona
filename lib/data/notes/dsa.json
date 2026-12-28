@@ -1825,10 +1825,10 @@
    },
    {
     "list": [
-     "Dijkstra:Weighted, non-negative",
-     "Union-Find:Connectivity queries",
-     "Topo Sort:Dependency resolution",
-     "MST:Minimum cost connection"
+     "Dijkstra: Weighted, non-negative",
+     "Union-Find: Connectivity queries",
+     "Topo Sort: Dependency resolution",
+     "MST: Minimum cost connection"
     ]
    }
   ],
@@ -5285,13 +5285,13 @@
     "p": "For each number at index i: Calculatecomplement = target - nums[i]"
    },
    {
-    "p": "Check ifcomplementexists in our hash map"
+    "p": "Check if complement exists in our hash map"
    },
    {
     "p": "If yes → return [map[complement], i] (we found our pair!)"
    },
    {
-    "p": "If no → storenums[i] → iin map for future checks"
+    "p": "If no → store nums[i] → i in map for future checks"
    },
    {
     "p": "This works in a single pass because when we find the complement, it must have been from an earlier index!"

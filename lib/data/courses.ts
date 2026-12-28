@@ -1,7 +1,6 @@
 import type { CategoryId, Course, Lesson } from "../types/index.ts";
 import { pythonModules } from "./python.ts";
 import { dsaModules } from "./dsa.ts";
-import { osModules } from "./os.ts";
 import { mlModules } from "./ml.ts";
 import { languageCourses } from "./languages.ts";
 import { extraCourses, extraModules } from "./imported.ts";
@@ -25,10 +24,10 @@ const baseCourses: Course[] = [
     summary: { en: "Visualise searching, sorting and graph traversal.", bn: "Algorithm চোখে দেখে বুঝুন।" },
     prerequisites: ["Loops, functions and arrays in any language"], outcomes: ["Analyse time and space cost", "Choose a suitable data structure", "Trace classic algorithms by hand"],
     planned: ["Strings", "Hash Tables", "Binary Trees", "Binary Search Trees", "Heaps", "Greedy Algorithms", "Dynamic Programming", "Backtracking", "Advanced Problem Solving"], related: ["cpp", "python"] }),
-  hours({ slug: "operating-systems", title: "Operating Systems", category: "os", level: "Intermediate", author, modules: osModules,
-    summary: { en: "Processes, scheduling, deadlock and memory, with simulators.", bn: "Simulator দিয়ে OS-এর কঠিন বিষয় সহজ করুন।" },
+  hours({ slug: "operating-systems", title: "Operating Systems", category: "os", level: "Intermediate", author, modules: [],
+    summary: { en: "Processes, concurrency, memory, storage and security, with simulators.", bn: "Simulator দিয়ে OS-এর কঠিন বিষয় সহজ করুন।" },
     prerequisites: ["Basic programming", "Computer organisation is helpful"], outcomes: ["Solve scheduling problems", "Analyse deadlock", "Trace page replacement"],
-    planned: ["OS Architecture", "Process Synchronization", "Critical Sections", "Semaphores", "Segmentation", "Disk Scheduling"], related: ["c", "dsa"] }),
+    planned: [], related: ["c", "dsa"] }),
   hours({ slug: "machine-learning", title: "Machine Learning", category: "ml", level: "Intermediate", author, modules: mlModules,
     summary: { en: "Regression, evaluation, clustering and overfitting through experiments.", bn: "পরীক্ষা করে করে Machine Learning বুঝুন।" },
     prerequisites: ["Python basics", "School-level algebra"], outcomes: ["Explain how training reduces loss", "Evaluate a classifier honestly", "Spot overfitting"],

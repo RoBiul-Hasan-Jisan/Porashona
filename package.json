@@ -10,8 +10,9 @@
     "typecheck": "tsc --noEmit",
     "test": "node --experimental-strip-types --no-warnings --test tests/*.test.ts",
     "postinstall": "node scripts/copy-monaco.mjs",
-    "admin": "node --env-file-if-exists=.env --env-file-if-exists=.env.local --experimental-strip-types --no-warnings scripts/make-admin.ts",
-    "seed": "node --env-file-if-exists=.env --env-file-if-exists=.env.local --experimental-strip-types --no-warnings scripts/seed-demo.ts",
+    "admin": "node --import ./scripts/env.mjs --experimental-strip-types --no-warnings scripts/make-admin.ts",
+    "seed": "node --import ./scripts/env.mjs --experimental-strip-types --no-warnings scripts/seed-demo.ts",
+    "cleanup": "node scripts/cleanup.mjs",
     "content": "node --experimental-strip-types --no-warnings scripts/build-content.ts"
   },
   "dependencies": {

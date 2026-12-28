@@ -6,11 +6,9 @@ import { Card } from "@/components/ui/primitives";
 import { authMessage, emailAuth } from "@/lib/firebase-client";
 
 const ACCOUNTS = [
-  ["pro", "Pro Student", "Every lesson open, progress and a certificate"],
-  ["free", "Free Student", "What a visitor sees before paying"],
-  ["teacher", "Demo Teacher", "Coaching centre with a student and join code"],
-  ["student", "Class Student", "A student inside that centre"],
-  ["admin", "Demo Admin", "Admin panel: users, plans and payments"],
+  ["student", "Student with progress", "Finished lessons and a certificate"],
+  ["new", "New student", "A fresh account with no progress"],
+  ["admin", "Demo Admin", "Admin panel: users and their progress"],
 ] as const;
 
 export function SeededAccounts({ password, next }: { password: string; next: string }) {

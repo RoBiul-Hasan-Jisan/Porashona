@@ -3,27 +3,78 @@
 
 :root {
   color-scheme: light;
-  --bg: #f5f4ff; --surface: #ffffff; --surface-2: #f1f0fb; --border: #e6e4f5;
-  --fg: #1c1b3a; --muted: #5a5878; --primary: #5b3df5; --primary-fg: #ffffff;
-  --accent-soft: #ebe7ff; --ink: #1c1b3a; --ink-fg: #edebff; --ink-muted: #aaa6d0;
-  --ok: #1d7f3b; --warn: #a34c00; --bad: #c81e3a;
+  --bg: #fbf9ff;
+  --surface: #ffffff;
+  --surface-2: #f3efff;
+  --border: #e6def6;
+  --fg: #1b153c;
+  --muted: #625b7c;
+  --primary: #4d16c7;
+  --primary-fg: #ffffff;
+  --accent-soft: #eee7ff;
+  --brand-orange: #f6a900;
+  --brand-orange-soft: #fff3d6;
+  --brand-orange-ink: #805000;
+  --ink: #171039;
+  --ink-fg: #f4f0ff;
+  --ink-muted: #b9afd9;
+  --ok: #1d7f3b;
+  --warn: #a34c00;
+  --bad: #c81e3a;
 }
 .dark {
   color-scheme: dark;
-  --bg: #100f20; --surface: #19172e; --surface-2: #232040; --border: #322e55;
-  --fg: #edebfa; --muted: #aaa6c8; --primary: #9d8bff; --primary-fg: #100f20;
-  --accent-soft: #2a2456; --ink: #221f42; --ink-fg: #edebff; --ink-muted: #aaa6d0;
-  --ok: #5fd389; --warn: #ffab57; --bad: #ff8095;
+  --bg: #100d24;
+  --surface: #1b1734;
+  --surface-2: #252044;
+  --border: #39315c;
+  --fg: #f3efff;
+  --muted: #b7aecf;
+  --primary: #ad91ff;
+  --primary-fg: #171039;
+  --accent-soft: #2c234d;
+  --brand-orange: #ffc04b;
+  --brand-orange-soft: #3a2a1b;
+  --brand-orange-ink: #ffd58b;
+  --ink: #0c091e;
+  --ink-fg: #f4f0ff;
+  --ink-muted: #b9afd9;
+  --ok: #5fd389;
+  --warn: #ffb05d;
+  --bad: #ff8095;
 }
 @theme inline {
   --color-bg: var(--bg); --color-surface: var(--surface); --color-surface-2: var(--surface-2);
   --color-border: var(--border); --color-fg: var(--fg); --color-muted: var(--muted);
   --color-primary: var(--primary); --color-primary-fg: var(--primary-fg); --color-accent-soft: var(--accent-soft);
   --color-ink: var(--ink); --color-ink-fg: var(--ink-fg); --color-ink-muted: var(--ink-muted);
+  --color-brand-orange: var(--brand-orange); --color-brand-orange-soft: var(--brand-orange-soft);
+  --color-brand-orange-ink: var(--brand-orange-ink);
   --color-ok: var(--ok); --color-warn: var(--warn); --color-bad: var(--bad);
   --font-sans: "Nunito Variable", "Noto Sans Bengali Variable", ui-sans-serif, system-ui, sans-serif;
 }
-body { font-weight: 500; background: var(--bg); color: var(--fg); -webkit-font-smoothing: antialiased; }
+body {
+  font-weight: 500;
+  background: var(--bg);
+  color: var(--fg);
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: color-mix(in srgb, var(--brand-orange) 30%, transparent); color: var(--fg); }
+.brand-hero {
+  background:
+    radial-gradient(ellipse at 12% 18%, rgb(111 62 222 / 0.13), transparent 42%),
+    radial-gradient(ellipse at 88% 88%, rgb(246 169 0 / 0.16), transparent 38%),
+    linear-gradient(135deg, #fcfaff 0%, #f5f0ff 58%, #fff7e7 100%);
+}
+.dark .brand-hero {
+  background:
+    radial-gradient(ellipse at 12% 18%, rgb(111 62 222 / 0.22), transparent 42%),
+    radial-gradient(ellipse at 88% 88%, rgb(246 169 0 / 0.10), transparent 38%),
+    linear-gradient(135deg, #14102b 0%, #18132f 58%, #20182c 100%);
+}
+.brand-wordmark { letter-spacing: -0.055em; text-shadow: 0 1px 0 rgb(255 255 255 / 0.2); }
+.brand-chip { border: 1px solid color-mix(in srgb, var(--brand-orange) 38%, transparent); background: var(--brand-orange-soft); color: var(--brand-orange-ink); }
+
 [lang="bn"] { line-height: 1.75; }
 *:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
 input[type="range"] { accent-color: var(--primary); }
@@ -32,58 +83,58 @@ h1 [lang="bn"] { line-height: 1.35; }
 
 h1, h2, h3 { font-weight: 800; letter-spacing: -0.015em; }
 
-/* Studdy never stands still: each pose has its own way of moving */
-.studdy {
+/* The Porashona mascot has a gentle motion language across the learning experience. */
+.porashona-mascot {
   position: relative;
   display: inline-block;
   flex-shrink: 0;
   transform-origin: 50% 92%;
   will-change: transform;
 }
-.studdy-hop { animation: studdy-hop 1.1s cubic-bezier(0.35, 0, 0.35, 1) infinite; }
-.studdy-run { animation: studdy-run 0.62s ease-in-out infinite; }
-.studdy-fly { animation: studdy-fly 2.6s ease-in-out infinite; }
-.studdy-dance { animation: studdy-dance 1.2s ease-in-out infinite; }
-.studdy-wobble { animation: studdy-wobble 1.7s ease-in-out infinite; }
-.studdy-sway { animation: studdy-sway 2.4s ease-in-out infinite; }
-.studdy-breathe { animation: studdy-breathe 3.4s ease-in-out infinite; }
-.studdy-tap { animation: studdy-tap 0.7s cubic-bezier(0.3, 0, 0.3, 1); }
-@keyframes studdy-hop {
+.porashona-mascot-hop { animation: mascot-hop 1.1s cubic-bezier(0.35, 0, 0.35, 1) infinite; }
+.porashona-mascot-run { animation: mascot-run 0.62s ease-in-out infinite; }
+.porashona-mascot-fly { animation: mascot-fly 2.6s ease-in-out infinite; }
+.porashona-mascot-dance { animation: mascot-dance 1.2s ease-in-out infinite; }
+.porashona-mascot-wobble { animation: mascot-wobble 1.7s ease-in-out infinite; }
+.porashona-mascot-sway { animation: mascot-sway 2.4s ease-in-out infinite; }
+.porashona-mascot-breathe { animation: mascot-breathe 3.4s ease-in-out infinite; }
+.porashona-mascot-tap { animation: mascot-tap 0.7s cubic-bezier(0.3, 0, 0.3, 1); }
+@keyframes mascot-hop {
   0%, 100% { transform: scale(1.06, 0.93); }
   18% { transform: scale(0.96, 1.06) translateY(-4%); }
   45% { transform: scale(0.98, 1.03) translateY(-15%) rotate(2deg); }
   75% { transform: scale(0.97, 1.04) translateY(-3%); }
 }
-@keyframes studdy-run {
+@keyframes mascot-run {
   0%, 100% { transform: translateY(0) rotate(3deg) scale(1.03, 0.97); }
   50% { transform: translateY(-8%) rotate(-3deg) scale(0.98, 1.03); }
 }
-@keyframes studdy-fly {
+@keyframes mascot-fly {
   0%, 100% { transform: translate(-2%, 4%) rotate(-3deg); }
   30% { transform: translate(3%, -5%) rotate(2deg); }
   65% { transform: translate(1%, -1%) rotate(-5deg) scale(1.03); }
 }
-@keyframes studdy-dance {
+@keyframes mascot-dance {
   0%, 100% { transform: rotate(-7deg) translateX(-3%); }
   25% { transform: rotate(0) translateY(-6%) scale(0.98, 1.03); }
   50% { transform: rotate(7deg) translateX(3%); }
   75% { transform: rotate(0) translateY(-6%) scale(0.98, 1.03); }
 }
-@keyframes studdy-wobble {
+@keyframes mascot-wobble {
   0%, 100% { transform: rotate(-6deg); }
   30% { transform: rotate(5deg) translateX(2%); }
   55% { transform: rotate(-3deg) translateX(-2%); }
   80% { transform: rotate(6deg); }
 }
-@keyframes studdy-sway {
+@keyframes mascot-sway {
   0%, 100% { transform: rotate(-3deg) scale(1.01, 0.99); }
   50% { transform: rotate(3deg) scale(0.99, 1.02); }
 }
-@keyframes studdy-breathe {
+@keyframes mascot-breathe {
   0%, 100% { transform: scale(1, 1); }
   50% { transform: scale(1.03, 1.05); }
 }
-@keyframes studdy-tap {
+@keyframes mascot-tap {
   0%, 100% { transform: none; }
   20% { transform: scale(1.14, 0.82); }
   55% { transform: scale(0.94, 1.08) translateY(-26%) rotate(-8deg); }
@@ -97,8 +148,8 @@ h1, h2, h3 { font-weight: 800; letter-spacing: -0.015em; }
 .shelf-slot { position: relative; display: flex; justify-content: center; padding: 0.5rem 0.9rem 14px; }
 .shelf-slot::after {
   content: ""; position: absolute; inset: auto 0 0; height: 14px;
-  background: linear-gradient(#d79a63 0 9px, #a86e3e 9px);
-  box-shadow: 0 6px 8px rgb(60 30 10 / 0.25);
+  background: linear-gradient(#9b7ae8 0 9px, #5a36b2 9px);
+  box-shadow: 0 6px 8px rgb(43 21 95 / 0.22);
 }
 
 .thin-scroll { scrollbar-width: thin; scrollbar-color: var(--border) transparent; }

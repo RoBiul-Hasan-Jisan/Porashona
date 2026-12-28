@@ -1,20 +1,18 @@
 /* Local demo mode: ready-made accounts with no Firebase or MongoDB. Data lives in memory and resets on restart.
    Off in production builds. In development it is on when Firebase is not configured, or with `npm run demo`. */
-import { activate, joinTeam } from "./billing.ts";
 import { collections, useDatabase } from "./db.ts";
 import { getAttempt, questionsOf, startAttempt, submitAttempt } from "./exams.ts";
 import { firebaseReady } from "./firebase-admin.ts";
 import { memoryDb } from "./memory-db.ts";
-import { findUser, upsertUser } from "./users.ts";
+import { upsertUser } from "./users.ts";
 import { emptyProgress } from "../services/progress.ts";
 
 export const demoMode = () => process.env.NODE_ENV !== "production" && (process.env.DEMO_LOGIN === "1" || !firebaseReady());
 
 export const DEMO_ACCOUNTS = [
-  { key: "pro", name: "Pro Student", shows: "Every lesson open, progress and a certificate" },
-  { key: "free", name: "Free Student", shows: "What a visitor sees before paying" },
-  { key: "teacher", name: "Demo Teacher", shows: "Coaching centre with a student and join code" },
-  { key: "admin", name: "Demo Admin", shows: "Admin panel: users, plans and payments" },
+  { key: "student", name: "Student with progress", shows: "Finished lessons and a certificate" },
+  { key: "new", name: "New student", shows: "A fresh account with no progress" },
+  { key: "admin", name: "Demo Admin", shows: "Admin panel: users and their progress" },
 ] as const;
 
 async function seed() {
@@ -29,19 +27,10 @@ async function seed() {
   };
 
   await users.updateOne({ _id: await add("admin", "Demo Admin") }, { $set: { role: "admin" } });
-  await add("free", "Free Student");
-  const pro = await add("pro", "Pro Student");
-  await activate(pro, "yearly", "mock");
-  await progress(pro, ["python/introduction", "python/loops", "dsa/searching"]);
-  await pass(pro, "operating-systems");
-  const teacher = await add("teacher", "Demo Teacher");
-  await activate(teacher, "coaching", "mock");
-  const { teams } = await collections();
-  const code = (await teams.findOne({ ownerId: teacher }))!.code;
-  const pupil = await add("student", "Class Student");
-  await joinTeam((await findUser(pupil))!, code);
-  await progress(pupil, ["oop/classes", "oop/inheritance"]);
-  await pass(pupil, "oop");
+  await add("new", "New Student");
+  const student = await add("student", "Demo Student");
+  await progress(student, ["python/introduction", "python/loops", "dsa/searching"]);
+  await pass(student, "operating-systems");
 }
 
 const cache = globalThis as { porashonaDemo?: Promise<void> };

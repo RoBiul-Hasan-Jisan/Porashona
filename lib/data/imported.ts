@@ -3,10 +3,10 @@ import index from "./notes-index.json" with { type: "json" };
 
 /* Reference lessons brought over from the Amni project. Only titles and summaries are here,
    so client bundles stay small; lesson bodies are loaded by the lesson page. */
-type Row = { slug: string; title: string; minutes: number; summary: string; visualizer?: string; part?: string };
+type Row = { slug: string; title: string; minutes: number; summary: string; visualizer?: string; part?: string; titleBn?: string; partBn?: string };
 const rows = index as Record<string, Row[]>;
 const toLesson = (r: Row): Lesson => ({
-  slug: r.slug, title: r.title, minutes: r.minutes, notes: true, visualizer: r.visualizer as VisualizerId | undefined,
+  slug: r.slug, title: r.title, titleBn: r.titleBn, minutes: r.minutes, notes: true, visualizer: r.visualizer as VisualizerId | undefined,
   intro: { en: r.summary, bn: r.summary }, objectives: [], explanation: [], flow: [], mistakes: [], practice: [],
   quiz: { id: r.slug, questions: [] },
 });
@@ -17,9 +17,9 @@ const hoursOf = (modules: Module[]) => Math.max(1, Math.round(modules.flatMap((m
 const course = (c: Omit<Course, "hours" | "author" | "planned">, planned: string[] = []): Course =>
   ({ ...c, planned, author: "Amni project (awaiting review)", hours: hoursOf(c.modules) });
 
-/** One module for each part of the operating systems book, then the older short challenges. */
+/** One module for each part of the operating systems course. */
 const osParts = [...new Set(rows["operating-systems"].map((r) => r.part))].map((part) =>
-  notesModule("operating-systems", part ?? "Quick challenges", (r) => r.part === part));
+  ({ ...notesModule("operating-systems", part!, (r) => r.part === part), titleBn: rows["operating-systems"].find((r) => r.part === part)?.partBn }));
 
 export const extraModules: Record<string, Module[]> = {
   python: [notesModule("python", "Python reference notes")],

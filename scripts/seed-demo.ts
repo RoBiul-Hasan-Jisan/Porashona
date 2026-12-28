@@ -1,25 +1,22 @@
 // npm run seed            creates (or recreates) the demo accounts and prints a new password
 // npm run seed -- --remove   deletes them. Do this before real users arrive.
 import { randomBytes } from "node:crypto";
-import { activate, joinTeam, teamOf } from "../lib/server/billing.ts";
 import { collections } from "../lib/server/db.ts";
 import { examList, getAttempt, questionsOf, startAttempt, submitAttempt } from "../lib/server/exams.ts";
 import { firebaseAuth, firebaseReady } from "../lib/server/firebase-admin.ts";
 import { forgetSeeded, saveSeeded } from "../lib/server/seeded.ts";
-import { findUser, upsertUser } from "../lib/server/users.ts";
+import { upsertUser } from "../lib/server/users.ts";
 import { emptyProgress } from "../lib/services/progress.ts";
 
 const DOMAIN = "@demo.porashona.test";
-if (!firebaseReady()) { console.log("Fill in the Firebase and MongoDB settings in .env.local first."); process.exit(1); }
+if (!firebaseReady()) { console.log("Fill in the Firebase and MongoDB settings in .env (or .env.local) first."); process.exit(1); }
 const db = await collections(), auth = firebaseAuth();
-const KEYS = ["admin", "free", "pro", "teacher", "student"];
+// the last three were created by earlier versions and are only removed
+const KEYS = ["admin", "student", "new", "free", "pro", "teacher"];
 for (const key of KEYS) {
   const found = await auth.getUserByEmail(key + DOMAIN).catch((e) => { if (e.code === "auth/user-not-found") return null; throw e; });
   if (!found) continue;
   const userId = found.uid;
-  await db.teams.deleteMany({ ownerId: userId });
-  await db.teams.updateMany({ members: userId }, { $pull: { members: userId } });
-  await db.payments.deleteMany({ userId });
   await db.attempts.deleteMany({ userId });
   await db.users.deleteOne({ _id: userId });
   await auth.deleteUser(userId);
@@ -40,22 +37,13 @@ const passExam = async (id: string, course: string) => {
 };
 
 await db.users.updateOne({ _id: await add("admin", "Demo Admin") }, { $set: { role: "admin" } });
-await add("free", "Free Student");
-const pro = await add("pro", "Pro Student");
-await activate(pro, "yearly", "mock");
-await progress(pro, ["python/introduction", "python/loops", "dsa/searching"]);
-await passExam(pro, examList()[0].course);
-const teacher = await add("teacher", "Demo Teacher");
-await activate(teacher, "coaching", "mock");
-const code = (await teamOf((await findUser(teacher))!))!.code;
-const pupil = await add("student", "Class Student");
-await joinTeam((await findUser(pupil))!, code);
-await progress(pupil, ["oop/classes", "oop/inheritance"]);
-await passExam(pupil, "oop");
+await add("new", "New Student");
+const student = await add("student", "Demo Student");
+await progress(student, ["python/introduction", "python/loops", "dsa/searching"]);
+await passExam(student, "operating-systems");
 
-console.table([["admin", "Admin panel"], ["free", "Free plan"], ["pro", "Pro yearly, one certificate"], ["teacher", "Coaching centre owner"], ["student", "Student in that centre"]]
+console.table([["student", "Progress and one certificate"], ["new", "Fresh account"], ["admin", "Admin panel"]]
   .map(([key, shows]) => ({ email: key + DOMAIN, password, shows })));
 saveSeeded(password);
-console.log("Run `npm run dev` and open /login: all demo accounts are listed there.");
-console.log(`Coaching join code: ${code}\nRemove these with: npm run seed -- --remove`);
+console.log("Run `npm run dev` and open /login: the demo accounts are listed there.\nRemove them with: npm run seed -- --remove");
 process.exit(0);
