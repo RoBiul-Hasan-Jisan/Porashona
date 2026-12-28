@@ -4,7 +4,7 @@ import { Fragment, type ReactNode } from "react";
 
 const tones = { primary: "bg-accent-soft text-primary", warn: "bg-warn/15 text-warn", ok: "bg-ok/15 text-ok", bad: "bg-bad/15 text-bad" };
 /** One titled card per part of a lesson, with an icon so the parts are easy to tell apart. */
-export function Panel({ id, title, icon, tone = "primary", children }: { id: string; title: string; icon: ReactNode; tone?: keyof typeof tones; children: ReactNode }) {
+export function Panel({ id, title, icon, tone = "primary", children }: { id: string; title: ReactNode; icon: ReactNode; tone?: keyof typeof tones; children: ReactNode }) {
   return (
     <section id={id} className="scroll-mt-20 rounded-3xl border border-border bg-surface p-4 shadow-sm shadow-primary/5 sm:p-6">
       <h2 className="mb-4 flex items-center gap-3 text-xl"><span aria-hidden className={`grid size-10 shrink-0 place-items-center rounded-2xl ${tones[tone]} [&>svg]:size-5`}>{icon}</span>{title}</h2>

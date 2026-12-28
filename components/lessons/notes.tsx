@@ -3,7 +3,7 @@ import { CodeTabs } from "./code-tabs";
 import type { QuizQuestion } from "@/lib/types";
 
 export type Block = { h?: number; t?: string; p?: string; list?: string[]; rows?: string[][]; code?: string; lang?: string; link?: string };
-export interface NotesData { blocks: Block[]; quiz: QuizQuestion[] }
+export interface NotesData { blocks: Block[]; quiz: QuizQuestion[]; bn?: { blocks: Block[]; quiz: QuizQuestion[]; partial?: boolean } }
 
 export const headingsOf = (blocks: Block[]): [string, string][] => blocks.flatMap((b, i) => (b.h === 2 ? [[`n${i}`, b.t!] as [string, string]] : []));
 
@@ -63,8 +63,8 @@ const splitAt = (blocks: Block[], starts: (b: Block) => boolean) =>
 
 /** A heading with a little text or a short list fits in a tile. */
 const compact = (g: Block[]) => !!g[0].h && g.length > 1 && g.slice(1).every((b) => b.p || b.list) && JSON.stringify(g).length < 420;
-const tone = (title = "") => /disadvantage|^cons\b|limitation|mistake|weakness|avoid|pitfall/i.test(title) ? "border-bad/40 bg-bad/8"
-  : /advantage|^pros\b|strength|benefit|best practice/i.test(title) ? "border-ok/40 bg-ok/8" : "border-border bg-bg";
+const tone = (title = "") => /অসুবিধা|দুর্বলতা|ভুল|disadvantage|^cons\b|limitation|mistake|weakness|avoid|pitfall/i.test(title) ? "border-bad/40 bg-bad/8"
+  : /সুবিধা|advantage|^pros\b|strength|benefit|best practice/i.test(title) ? "border-ok/40 bg-ok/8" : "border-border bg-bg";
 
 function Body({ blocks, id }: { blocks: Block[]; id: string }) {
   const groups = splitAt(blocks, (b) => !!b.h), out: ReactNode[] = [];
@@ -89,7 +89,7 @@ export function Notes({ blocks }: { blocks: Block[] }) {
         return (
           <section key={start} id={title ? `n${start}` : undefined} className="scroll-mt-20 rounded-3xl border border-border bg-surface p-5 shadow-sm sm:p-7">
             {title && <h2 className="mb-4 flex items-center gap-3 text-xl sm:text-2xl">
-              <span aria-hidden className="grid size-9 shrink-0 place-items-center rounded-xl bg-primary text-base text-primary-fg">{++number}</span>{title.replace(/^\d+[.)]\s*/, "")}</h2>}
+              <span aria-hidden className="grid size-9 shrink-0 place-items-center rounded-xl bg-primary text-base text-primary-fg">{++number}</span><span className="min-w-0">{title.replace(/^\d+[.)]\s*/, "")}</span></h2>}
             <Body blocks={title ? section.slice(1) : section} id={`s${start}`} />
           </section>);
       })}
