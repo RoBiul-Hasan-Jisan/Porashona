@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { emptyProgress, localProgressStore as store } from "@/lib/services/progress";
 import { mergeProgress } from "@/lib/utils/merge";
 
-export interface Me { id: string; name: string; pro: boolean; admin: boolean }
+export interface Me { id: string; name: string; admin: boolean }
 const OWNER = "porashona.owner";
 
 /** Who is signed in, re-checked on navigation. Also keeps progress saved to that account. */
