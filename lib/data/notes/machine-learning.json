@@ -21,12 +21,12 @@
    },
    {
     "list": [
-     "1950s:Alan Turing proposes the Turing Test",
-     "1959:Arthur Samuel creates first ML program",
-     "1980s:Neural networks gain popularity",
-     "1990s:Support Vector Machines (SVM) developed",
-     "2010s:Deep learning revolution",
-     "2020s:Generative AI and LLMs"
+     "1950s: Alan Turing proposes the Turing Test",
+     "1959: Arthur Samuel creates first ML program",
+     "1980s: Neural networks gain popularity",
+     "1990s: Support Vector Machines (SVM) developed",
+     "2010s: Deep learning revolution",
+     "2020s: Generative AI and LLMs"
     ]
    },
    {
@@ -825,11 +825,11 @@
    },
    {
     "list": [
-     "Generative AI:Creating content (text, images, video)",
-     "LLMs:Large Language Models (GPT, Claude)",
-     "AI Agents:Autonomous decision-making systems",
-     "Multimodal AI:Combining text, image, audio",
-     "Edge AI:ML on edge devices"
+     "Generative AI: Creating content (text, images, video)",
+     "LLMs: Large Language Models (GPT, Claude)",
+     "AI Agents: Autonomous decision-making systems",
+     "Multimodal AI: Combining text, image, audio",
+     "Edge AI: ML on edge devices"
     ]
    },
    {
@@ -3305,9 +3305,9 @@
    },
    {
     "list": [
-     "Teacherprovides examples (labeled data)",
-     "Studentlearns patterns (model training)",
-     "Examtests on new questions (prediction)"
+     "Teacher provides examples (labeled data)",
+     "Student learns patterns (model training)",
+     "Exam tests on new questions (prediction)"
     ]
    },
    {
@@ -4926,13 +4926,13 @@
     "p": "Std Dev (σ) 14.14"
    },
    {
-    "p": "For x=10 (10-30)/14.14 =-1.41"
+    "p": "For x=10 (10-30)/14.14 = -1.41"
    },
    {
-    "p": "For x=30 (30-30)/14.14 =0"
+    "p": "For x=30 (30-30)/14.14 = 0"
    },
    {
-    "p": "For x=50 (50-30)/14.14 =1.41"
+    "p": "For x=50 (50-30)/14.14 = 1.41"
    },
    {
     "h": 2,
@@ -9718,10 +9718,10 @@
    },
    {
     "list": [
-     "Hidden Layers:ReLU (default), Leaky ReLU, Tanh",
-     "Binary Classification:Sigmoid",
-     "Multi-class Classification:Softmax",
-     "Regression:Linear (no activation)"
+     "Hidden Layers: ReLU (default), Leaky ReLU, Tanh",
+     "Binary Classification: Sigmoid",
+     "Multi-class Classification: Softmax",
+     "Regression: Linear (no activation)"
     ]
    },
    {

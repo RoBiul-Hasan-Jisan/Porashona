@@ -96,535 +96,244 @@
  ],
  "operating-systems": [
   {
-   "slug": "os-deep-overview",
-   "title": "Operating System Foundations in Depth",
-   "part": "In depth: foundations, processes and CPU",
-   "summary": "An operating system is the software that manages the hardware on behalf of every other program. No single definition fits all systems, so it helps to look at it from two sides. To the user it is what makes the computer convenient. To the machine it is a resource allocator that decides who gets the CPU, memory and devices, and a control program that stops programs from misusing them.",
-   "minutes": 4
+   "slug": "introduction",
+   "title": "Introduction to Operating Systems",
+   "part": "Foundations",
+   "titleBn": "Operating System পরিচিতি",
+   "partBn": "ভিত্তি",
+   "summary": "A computer system has four parts: the hardware (CPU, memory, devices), the operating system, the application programs and the users. The hardware gives raw power. Applications decide what work to do. The operating system is the layer between them that controls and coordinates the use of hardware among all the programs.",
+   "minutes": 9
   },
   {
-   "slug": "os-deep-structures",
-   "title": "Services, System Calls and Kernel Design",
-   "part": "In depth: foundations, processes and CPU",
+   "slug": "os-structures",
+   "title": "System Calls and Kernel Design",
+   "part": "Foundations",
+   "titleBn": "System Call ও Kernel-এর গঠন",
+   "partBn": "ভিত্তি",
    "summary": "Some services help the user: a command line or graphical interface, loading and running programs, I/O, file manipulation, communication between processes and error detection. Others keep the system itself efficient: resource allocation, accounting, protection and security.",
    "minutes": 4
   },
   {
-   "slug": "os-deep-processes",
-   "title": "Processes and Communication Between Them",
-   "part": "In depth: foundations, processes and CPU",
-   "summary": "A process is a program in execution. Its memory has a text section (code), data (initialised globals), BSS (globals that start as zero), a heap that grows with dynamic allocation and a stack holding function frames.",
+   "slug": "process-states",
+   "title": "Processes and Process States",
+   "part": "Processes and CPU",
+   "titleBn": "Process ও Process-এর অবস্থা",
+   "partBn": "Process ও CPU",
+   "summary": "A program is a passive file on disk. A process is that program being executed, with its own memory and CPU state. Running the same program twice gives two processes with the same code but separate data. A thread is one line of execution inside a process.",
+   "minutes": 5
+  },
+  {
+   "slug": "os-ipc",
+   "title": "Interprocess Communication",
+   "part": "Processes and CPU",
+   "titleBn": "Process-এর মধ্যে যোগাযোগ",
+   "partBn": "Process ও CPU",
+   "summary": "Cooperating processes share information, speed up work or keep parts of a system separate. There are two basic models.",
    "minutes": 4
   },
   {
-   "slug": "os-deep-threads",
+   "slug": "os-threads",
    "title": "Threads and Multicore Programming",
-   "part": "In depth: foundations, processes and CPU",
+   "part": "Processes and CPU",
+   "titleBn": "Thread ও Multicore Programming",
+   "partBn": "Process ও CPU",
    "summary": "A thread is one path of execution inside a process. It has its own program counter, registers and stack, and shares the code, data and open files with the other threads of that process. Threads give responsiveness, cheap sharing, lower cost than processes and use of several cores.",
    "minutes": 4
   },
   {
-   "slug": "os-deep-scheduling",
-   "title": "CPU Scheduling Theory and Worked Problems",
-   "part": "In depth: foundations, processes and CPU",
-   "summary": "A process alternates between CPU bursts and I/O waits. When the CPU becomes free, the short-term scheduler picks a ready process and the dispatcher performs the switch; the time it takes is dispatch latency. Scheduling is preemptive if the CPU can be taken away, and non-preemptive if a process keeps it until it blocks or ends.",
-   "minutes": 4,
+   "slug": "cpu-scheduling",
+   "title": "CPU Scheduling",
+   "part": "Processes and CPU",
+   "titleBn": "CPU Scheduling",
+   "partBn": "Process ও CPU",
+   "summary": "A process runs a short CPU burst, then waits for I/O, then runs again. Most bursts are short and a few are long. If the CPU stayed with a waiting process, it would be wasted, so the scheduler gives it to another.",
+   "minutes": 5,
    "visualizer": "scheduling"
   },
   {
-   "slug": "os-deep-synchronization",
-   "title": "Synchronization Theory",
-   "part": "In depth: synchronization and memory",
-   "summary": "When two threads update shared data and the result depends on timing, we have a race condition. count++ is really three steps (load, add, store), so two increments can overlap and one is lost.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-deep-classic-problems",
-   "title": "Classic Synchronization Problems",
-   "part": "In depth: synchronization and memory",
-   "summary": "Producers add to a buffer of n slots and consumers remove. Use a mutex, a semaphore empty = n and a semaphore full = 0.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-deep-deadlocks",
-   "title": "Deadlock Theory and the Banker's Algorithm",
-   "part": "In depth: synchronization and memory",
-   "summary": "Deadlock is possible only when all four hold together.",
-   "minutes": 4,
-   "visualizer": "deadlock"
-  },
-  {
-   "slug": "os-deep-main-memory",
-   "title": "Main Memory Management",
-   "part": "In depth: synchronization and memory",
-   "summary": "A CPU generates a logical (virtual) address and the memory unit sees a physical address. The memory management unit translates between them while the program runs. Binding can happen at compile time, at load time or at execution time; modern systems use execution time, so a process can be placed anywhere.",
-   "minutes": 4,
-   "visualizer": "paging"
-  },
-  {
-   "slug": "os-deep-virtual-memory",
-   "title": "Virtual Memory and Paging Policies",
-   "part": "In depth: synchronization and memory",
-   "summary": "A program does not need all of itself in memory at once. Virtual memory separates the logical space from physical memory, so programs can be larger than RAM, more of them fit and startup is faster.",
-   "minutes": 4,
-   "visualizer": "paging"
-  },
-  {
-   "slug": "os-deep-mass-storage",
-   "title": "Mass Storage and Disk Scheduling",
-   "part": "In depth: storage, I/O and file systems",
-   "summary": "A hard disk has spinning platters divided into tracks and sectors, with heads on a moving arm. Access time is mainly seek time (moving the arm) plus rotational latency (waiting for the sector). At 7200 RPM one turn takes 8.33 ms, so the average wait is half of that, about 4.17 ms.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-deep-io-systems",
-   "title": "I/O Systems",
-   "part": "In depth: storage, I/O and file systems",
-   "summary": "A device connects through a port or bus and is run by a controller with registers for data, status and commands. The CPU reaches them with special I/O instructions or, more often, memory-mapped I/O.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-deep-file-interface",
-   "title": "File System Interface",
-   "part": "In depth: storage, I/O and file systems",
-   "summary": "A file is a named collection of related data on secondary storage. Its attributes include name, identifier, type, location, size, protection, times and owner. The basic operations are create, open, read, write, seek, delete and truncate.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-deep-file-implementation",
-   "title": "File System Implementation",
-   "part": "In depth: storage, I/O and file systems",
-   "summary": "Application → Logical file system → File organisation → Basic file system → Drivers → Device",
-   "minutes": 4
-  },
-  {
-   "slug": "os-deep-file-internals",
-   "title": "Mounting, Virtual File Systems and Sharing",
-   "part": "In depth: storage, I/O and file systems",
-   "summary": "A device is divided into partitions or combined into volumes, each holding a file system or raw data. Mounting attaches a file system at a directory, the mount point, so users see one tree. The root file system is mounted at boot.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-deep-security",
-   "title": "Security Threats and Defences",
-   "part": "In depth: security, virtualization and case studies",
-   "summary": "A system is secure when its resources are used only as intended. Attacks target confidentiality (reading), integrity (changing), availability (denying service) and authenticity. Security must cover the physical machine, the network, the operating system and the applications, and people are part of it.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-deep-protection",
-   "title": "Protection Models and Access Control",
-   "part": "In depth: security, virtualization and case studies",
-   "summary": "Security deals with attackers and the outside world. Protection is the internal mechanism that controls which process or user may use which resource, and how.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-deep-virtual-machines",
-   "title": "Virtualization in Depth",
-   "part": "In depth: security, virtualization and case studies",
-   "summary": "A hypervisor (virtual machine monitor) runs on a host and gives each guest the illusion of its own hardware. Benefits are isolation, consolidation of servers, snapshots, cloning, migration and testing other systems.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-deep-distributed",
-   "title": "Networks and Distributed Systems",
-   "part": "In depth: security, virtualization and case studies",
-   "summary": "A distributed system is a set of computers with no shared memory or clock, connected by a network. It offers resource sharing, speedup, and reliability, since other machines can continue when one fails.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-deep-linux",
-   "title": "Case Study: Linux",
-   "part": "In depth: security, virtualization and case studies",
-   "summary": "Linus Torvalds started Linux in 1991. It is a UNIX-like, open-source kernel, combined with GNU tools and other software into distributions. It aims at speed, standards compliance and portability.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-deep-windows",
-   "title": "Case Study: Windows",
-   "part": "In depth: security, virtualization and case studies",
-   "summary": "Modern Windows descends from Windows NT, designed in the late 1980s under Dave Cutler for security, reliability, portability and compatibility with older software. Windows 10 and 11 belong to this family.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-introduction",
-   "title": "What an Operating System Does",
-   "part": "Introduction and CPU virtualization",
-   "summary": "An operating system sits between programs and hardware. It makes the machine easy to use and shares it fairly and safely.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-processes",
-   "title": "The Process",
-   "part": "Introduction and CPU virtualization",
-   "summary": "A program is instructions stored on disk. A process is that program while it runs, together with its state.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-process-api",
-   "title": "Process API: fork, exec and wait",
-   "part": "Introduction and CPU virtualization",
-   "summary": "fork() returns twice: 0 in the child and the child's ID in the parent.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-direct-execution",
-   "title": "Limited Direct Execution",
-   "part": "Introduction and CPU virtualization",
-   "summary": "Run the program directly on the CPU so it is fast, but limit what it can do so the OS stays in control.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-scheduling",
-   "title": "CPU Scheduling Basics",
-   "part": "Introduction and CPU virtualization",
-   "summary": "Jobs A, B, C arrive together and need 100, 10 and 10 units.",
-   "minutes": 4,
-   "visualizer": "scheduling"
-  },
-  {
-   "slug": "os-mlfq",
-   "title": "Multi-Level Feedback Queue",
-   "part": "Introduction and CPU virtualization",
+   "slug": "os-advanced-scheduling",
+   "title": "Feedback Queues, Fair Share and Multicore",
+   "part": "Processes and CPU",
+   "titleBn": "Feedback Queue, Fair Share ও Multicore",
+   "partBn": "Process ও CPU",
    "summary": "Get short response times for interactive work and good turnaround, without knowing job lengths in advance.",
    "minutes": 4,
    "visualizer": "scheduling"
   },
   {
-   "slug": "os-lottery",
-   "title": "Proportional Share Scheduling",
-   "part": "Introduction and CPU virtualization",
-   "summary": "In lottery scheduling each job holds tickets. The scheduler draws a random ticket and runs its owner, so a job with 75 of 100 tickets gets about 75% of the CPU over time.",
-   "minutes": 4,
-   "visualizer": "scheduling"
-  },
-  {
-   "slug": "os-multicpu",
-   "title": "Multiprocessor Scheduling",
-   "part": "Introduction and CPU virtualization",
-   "summary": "Each CPU has its own cache. Cache coherence hardware keeps copies consistent, but shared data still needs locks. A process runs faster on a CPU that already holds its data: cache affinity.",
+   "slug": "os-locks",
+   "title": "Race Conditions and Locks",
+   "part": "Concurrency and deadlock",
+   "titleBn": "Race Condition ও Lock",
+   "partBn": "Concurrency ও deadlock",
+   "summary": "When two threads update shared data and the result depends on timing, we have a race condition. count++ is really three steps (load, add, store), so two increments can overlap and one is lost.",
    "minutes": 4
   },
   {
+   "slug": "os-semaphores",
+   "title": "Semaphores, Monitors and Condition Variables",
+   "part": "Concurrency and deadlock",
+   "titleBn": "Semaphore, Monitor ও Condition Variable",
+   "partBn": "Concurrency ও deadlock",
+   "summary": "A mutex is locked and unlocked by the same owner. A spinlock waits by looping, which is sensible only when the wait is shorter than two context switches on a multiprocessor. A semaphore is an integer with two atomic operations: wait decreases it and blocks if nothing is available, signal increases it and wakes a waiter.",
+   "minutes": 4
+  },
+  {
+   "slug": "os-classic-problems",
+   "title": "Classic Problems and Event-based Concurrency",
+   "part": "Concurrency and deadlock",
+   "titleBn": "চিরচেনা সমস্যা ও Event-ভিত্তিক Concurrency",
+   "partBn": "Concurrency ও deadlock",
+   "summary": "Producers add to a buffer of n slots and consumers remove. Use a mutex, a semaphore empty = n and a semaphore full = 0.",
+   "minutes": 4
+  },
+  {
+   "slug": "deadlocks",
+   "title": "Deadlocks",
+   "part": "Concurrency and deadlock",
+   "titleBn": "Deadlock",
+   "partBn": "Concurrency ও deadlock",
+   "summary": "A set of threads is deadlocked when each one is waiting for something that only another member of the set can provide. None can move, so none will ever release anything.",
+   "minutes": 7,
+   "visualizer": "deadlock"
+  },
+  {
    "slug": "os-address-spaces",
-   "title": "Address Spaces",
-   "part": "Memory virtualization",
+   "title": "Address Spaces and Segmentation",
+   "part": "Memory",
+   "titleBn": "Address Space ও Segmentation",
+   "partBn": "Memory",
    "summary": "Each process sees its own address space, starting at address 0, though it actually lives elsewhere in physical memory.",
    "minutes": 4
   },
   {
-   "slug": "os-memory-api",
-   "title": "The Memory API",
-   "part": "Memory virtualization",
-   "summary": "Stack memory is allocated and freed automatically with function calls. Heap memory lasts until you free it.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-address-translation",
-   "title": "Address Translation: Base and Bounds",
-   "part": "Memory virtualization",
-   "summary": "The MMU translates every memory access. The simplest scheme uses two registers per CPU:",
-   "minutes": 4
-  },
-  {
-   "slug": "os-segmentation",
-   "title": "Segmentation",
-   "part": "Memory virtualization",
-   "summary": "Give code, heap and stack each their own base and bounds. Only used parts need physical memory.",
-   "minutes": 4,
-   "visualizer": "allocation"
-  },
-  {
-   "slug": "os-free-space",
-   "title": "Free Space Management",
-   "part": "Memory virtualization",
-   "summary": "An allocator keeps a free list. It splits a large block to satisfy a small request and coalesces neighbouring free blocks when they are returned. A header before each block records its size, so free needs only the pointer.",
+   "slug": "memory-allocation",
+   "title": "Memory Allocation",
+   "part": "Memory",
+   "titleBn": "Memory বরাদ্দ",
+   "partBn": "Memory",
+   "summary": "The CPU can directly reach only registers and main memory, so a program must be in memory to run. Several programs share it, which raises three needs: protection, efficient use and the ability to place a program anywhere.",
    "minutes": 4,
    "visualizer": "allocation"
   },
   {
    "slug": "os-paging",
-   "title": "Introduction to Paging",
-   "part": "Memory virtualization",
-   "summary": "Split the address space into pages and physical memory into frames of the same size. Any page can go in any frame, so there is no external fragmentation.",
+   "title": "Paging and the TLB",
+   "part": "Memory",
+   "titleBn": "Paging ও TLB",
+   "partBn": "Memory",
+   "summary": "The logical address is split into a page number p and an offset d.",
    "minutes": 4,
    "visualizer": "paging"
   },
   {
-   "slug": "os-tlb",
-   "title": "Translation Lookaside Buffer",
-   "part": "Memory virtualization",
-   "summary": "The TLB in the MMU remembers recent VPN to PFN mappings. A hit translates quickly. A miss requires walking the page table, then the entry is cached.",
-   "minutes": 4,
+   "slug": "page-replacement",
+   "title": "Virtual Memory and Page Replacement",
+   "part": "Memory",
+   "titleBn": "Virtual Memory ও Page Replacement",
+   "partBn": "Memory",
+   "summary": "Programs do not use everything at once. Error handling code may never run, big arrays are often partly used, and at any moment a program works in a small region (locality). So only the pages in use need to be in memory.",
+   "minutes": 6,
    "visualizer": "paging"
   },
   {
-   "slug": "os-small-page-tables",
-   "title": "Smaller Page Tables",
-   "part": "Memory virtualization",
-   "summary": "Linear tables spend entries on huge unused gaps.",
-   "minutes": 4,
-   "visualizer": "paging"
-  },
-  {
-   "slug": "os-swapping",
-   "title": "Swapping: Mechanisms",
-   "part": "Memory virtualization",
-   "summary": "The OS can keep some pages in swap space on disk. The present bit says whether a page is in memory.",
-   "minutes": 4,
-   "visualizer": "paging"
-  },
-  {
-   "slug": "os-page-replacement",
-   "title": "Swapping: Replacement Policies",
-   "part": "Memory virtualization",
-   "summary": "AMAT = memory time + miss rate × disk time. With 100 ns memory, 10 ms disk and 10% misses, AMAT is about 1 ms, so even rare misses dominate.",
-   "minutes": 4,
-   "visualizer": "paging"
-  },
-  {
-   "slug": "os-complete-vm",
-   "title": "Complete Virtual Memory Systems",
-   "part": "Memory virtualization",
-   "summary": "It combined segmentation with paging and used segmented FIFO with second-chance lists. It introduced demand zeroing (zero a page only when used) and copy-on-write (share pages until someone writes).",
+   "slug": "os-io",
+   "title": "I/O Systems",
+   "part": "Storage, I/O and files",
+   "titleBn": "I/O System",
+   "partBn": "Storage, I/O ও file",
+   "summary": "A device connects through a port or bus and is run by a controller with registers for data, status and commands. The CPU reaches them with special I/O instructions or, more often, memory-mapped I/O.",
    "minutes": 4
   },
   {
-   "slug": "os-threads",
-   "title": "Concurrency and Threads",
-   "part": "Concurrency",
-   "summary": "Threads of one process share its address space but each has its own registers and stack. They give parallelism on many CPUs and let one thread wait for I/O while others work.",
-   "minutes": 4
+   "slug": "os-mass-storage",
+   "title": "Disks, SSDs, RAID and Data Integrity",
+   "part": "Storage, I/O and files",
+   "titleBn": "Disk, SSD, RAID ও Data-র শুদ্ধতা",
+   "partBn": "Storage, I/O ও file",
+   "summary": "A hard disk has spinning platters divided into tracks and sectors, with heads on a moving arm. Access time is mainly seek time (moving the arm) plus rotational latency (waiting for the sector). At 7200 RPM one turn takes 8.33 ms, so the average wait is half of that, about 4.17 ms.",
+   "minutes": 5
   },
   {
-   "slug": "os-thread-api",
-   "title": "The Thread API",
-   "part": "Concurrency",
-   "summary": "Keep critical sections short, initialise locks, check return codes, and never return a pointer to a thread's stack variable.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-locks",
-   "title": "Locks",
-   "part": "Concurrency",
-   "summary": "Mutual exclusion, fairness (no starvation) and performance.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-lock-data-structures",
-   "title": "Lock-based Concurrent Data Structures",
-   "part": "Concurrency",
-   "summary": "Add one lock around the whole structure. It is correct and often fast enough.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-condition-variables",
-   "title": "Condition Variables",
-   "part": "Concurrency",
-   "summary": "pthread_cond_wait releases the mutex and sleeps atomically, then reacquires it on waking. pthread_cond_signal wakes one waiter; broadcast wakes all.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-semaphores",
-   "title": "Semaphores",
-   "part": "Concurrency",
-   "summary": "A semaphore is an integer with two atomic operations. sem_wait decrements and blocks if no unit is available. sem_post increments and wakes a waiter.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-concurrency-bugs",
-   "title": "Concurrency Bugs",
-   "part": "Concurrency",
-   "summary": "These are very common: atomicity violations (a check and a use are separated) and order violations (B runs before A has set things up). Fix with locks or condition variables.",
-   "minutes": 4,
-   "visualizer": "deadlock"
-  },
-  {
-   "slug": "os-event-based",
-   "title": "Event-based Concurrency",
-   "part": "Concurrency",
-   "summary": "One thread waits for events and runs a short handler for each. With a single thread no locks are needed between handlers.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-io-devices",
-   "title": "I/O Devices",
-   "part": "Persistence",
-   "summary": "It exposes status, command and data registers. The OS waits until it is ready, writes data and a command, then waits for completion.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-hard-disks",
-   "title": "Hard Disk Drives",
-   "part": "Persistence",
-   "summary": "Platters spin; a head on an arm reads tracks divided into sectors.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-raid",
-   "title": "Redundant Arrays of Disks (RAID)",
-   "part": "Persistence",
-   "summary": "Parity is the XOR of the data blocks. A lost block is the XOR of the survivors.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-files-directories",
+   "slug": "os-files",
    "title": "Files and Directories",
-   "part": "Persistence",
-   "summary": "A file is a byte array with a low-level name, its inode number. A directory maps human names to inode numbers, forming a tree.",
+   "part": "Storage, I/O and files",
+   "titleBn": "File ও Directory",
+   "partBn": "Storage, I/O ও file",
+   "summary": "A file is a named collection of related data on secondary storage. Its attributes include name, identifier, type, location, size, protection, times and owner. The basic operations are create, open, read, write, seek, delete and truncate.",
    "minutes": 4
   },
   {
-   "slug": "os-file-system-implementation",
-   "title": "File System Implementation",
-   "part": "Persistence",
-   "summary": "Superblock, inode bitmap, data bitmap, inode table and data blocks.",
+   "slug": "os-file-systems",
+   "title": "File System Implementation and Recovery",
+   "part": "Storage, I/O and files",
+   "titleBn": "File System-এর বাস্তবায়ন ও পুনরুদ্ধার",
+   "partBn": "Storage, I/O ও file",
+   "summary": "Application → Logical file system → File organisation → Basic file system → Drivers → Device",
+   "minutes": 5
+  },
+  {
+   "slug": "os-mounting",
+   "title": "Mounting and Virtual File Systems",
+   "part": "Storage, I/O and files",
+   "titleBn": "Mounting ও Virtual File System",
+   "partBn": "Storage, I/O ও file",
+   "summary": "A device is divided into partitions or combined into volumes, each holding a file system or raw data. Mounting attaches a file system at a directory, the mount point, so users see one tree. The root file system is mounted at boot.",
    "minutes": 4
   },
   {
-   "slug": "os-ffs",
-   "title": "Fast File System",
-   "part": "Persistence",
-   "summary": "The early UNIX file system scattered inodes and data, causing long seeks and using only a tiny part of disk bandwidth.",
+   "slug": "os-security",
+   "title": "Security, Authentication and Cryptography",
+   "part": "Security and advanced topics",
+   "titleBn": "Security, Authentication ও Cryptography",
+   "partBn": "Security ও উন্নত বিষয়",
+   "summary": "A system is secure when its resources are used only as intended. Attacks target confidentiality (reading), integrity (changing), availability (denying service) and authenticity. Security must cover the physical machine, the network, the operating system and the applications, and people are part of it.",
    "minutes": 4
   },
   {
-   "slug": "os-journaling",
-   "title": "Crash Consistency and Journaling",
-   "part": "Persistence",
-   "summary": "Appending a block updates data, the inode and the bitmap. A crash between writes can leave them disagreeing.",
+   "slug": "os-protection",
+   "title": "Protection and Access Control",
+   "part": "Security and advanced topics",
+   "titleBn": "Protection ও Access Control",
+   "partBn": "Security ও উন্নত বিষয়",
+   "summary": "Security deals with attackers and the outside world. Protection is the internal mechanism that controls which process or user may use which resource, and how.",
    "minutes": 4
   },
   {
-   "slug": "os-lfs",
-   "title": "Log-structured File System",
-   "part": "Persistence",
-   "summary": "Memory caches serve most reads, so optimise writes: buffer updates and write them sequentially in large segments, never overwriting in place.",
+   "slug": "os-virtualization",
+   "title": "Virtual Machines and Containers",
+   "part": "Security and advanced topics",
+   "titleBn": "Virtual Machine ও Container",
+   "partBn": "Security ও উন্নত বিষয়",
+   "summary": "A hypervisor (virtual machine monitor) runs on a host and gives each guest the illusion of its own hardware. Benefits are isolation, consolidation of servers, snapshots, cloning, migration and testing other systems.",
    "minutes": 4
   },
   {
-   "slug": "os-ssd",
-   "title": "Flash-based SSDs",
-   "part": "Persistence",
-   "summary": "Data is read and programmed in pages but erased in much larger blocks. A page cannot be reprogrammed without erasing its block, and blocks wear out.",
+   "slug": "os-distributed",
+   "title": "Distributed Systems and File Systems",
+   "part": "Security and advanced topics",
+   "titleBn": "Distributed System ও File System",
+   "partBn": "Security ও উন্নত বিষয়",
+   "summary": "A distributed system is a set of computers with no shared memory or clock, connected by a network. It offers resource sharing, speedup, and reliability, since other machines can continue when one fails.",
+   "minutes": 5
+  },
+  {
+   "slug": "os-linux",
+   "title": "Case Study: Linux",
+   "part": "Security and advanced topics",
+   "titleBn": "Case Study: Linux",
+   "partBn": "Security ও উন্নত বিষয়",
+   "summary": "Linus Torvalds started Linux in 1991. It is a UNIX-like, open-source kernel, combined with GNU tools and other software into distributions. It aims at speed, standards compliance and portability.",
    "minutes": 4
   },
   {
-   "slug": "os-data-integrity",
-   "title": "Data Integrity and Protection",
-   "part": "Persistence",
-   "summary": "Store a checksum with each block and verify on read: XOR, addition, Fletcher or CRC, trading strength for speed. Include the block's physical identity to catch misdirected writes, and keep a separate copy of checksums to catch lost writes.",
+   "slug": "os-windows",
+   "title": "Case Study: Windows",
+   "part": "Security and advanced topics",
+   "titleBn": "Case Study: Windows",
+   "partBn": "Security ও উন্নত বিষয়",
+   "summary": "Modern Windows descends from Windows NT, designed in the late 1980s under Dave Cutler for security, reliability, portability and compatibility with older software. Windows 10 and 11 belong to this family.",
    "minutes": 4
-  },
-  {
-   "slug": "os-distributed-systems",
-   "title": "Distributed Systems",
-   "part": "Distributed systems, security and virtualization",
-   "summary": "Machines, disks and networks fail. Messages can be lost, delayed, duplicated or reordered.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-nfs",
-   "title": "Network File System (NFS)",
-   "part": "Distributed systems, security and virtualization",
-   "summary": "In NFSv2 the server keeps no record of open files. Each request carries everything needed: a file handle, offset and count.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-afs",
-   "title": "Andrew File System (AFS)",
-   "part": "Distributed systems, security and virtualization",
-   "summary": "On open the client fetches the whole file to its local disk; reads and writes are local; on close a changed file is sent back.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-security-intro",
-   "title": "Introduction to OS Security",
-   "part": "Distributed systems, security and virtualization",
-   "summary": "The OS matters because every program relies on it.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-authentication",
-   "title": "Authentication",
-   "part": "Distributed systems, security and virtualization",
-   "summary": "Based on something you know (password), have (token, phone) or are (fingerprint). Combining them is multi-factor authentication.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-access-control",
-   "title": "Access Control",
-   "part": "Distributed systems, security and virtualization",
-   "summary": "Rows are subjects, columns are objects, cells list rights.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-cryptography",
-   "title": "Protecting Data with Cryptography",
-   "part": "Distributed systems, security and virtualization",
-   "summary": "A cryptographic hash (SHA-256) detects change. A digital signature shows who produced data and that it is unchanged.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-distributed-security",
-   "title": "Distributed System Security",
-   "part": "Distributed systems, security and virtualization",
-   "summary": "A remote machine cannot be trusted just because it says who it is. Trust must be established with cryptography.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-virtual-machines",
-   "title": "Virtual Machine Monitors",
-   "part": "Distributed systems, security and virtualization",
-   "summary": "A virtual machine monitor (hypervisor) gives each guest OS the illusion of its own hardware. Uses: server consolidation, testing and isolation.",
-   "minutes": 4
-  },
-  {
-   "slug": "os-monitors",
-   "title": "Monitors",
-   "part": "Distributed systems, security and virtualization",
-   "summary": "A monitor groups shared data with the methods that use it, and allows only one thread inside at a time. The language manages the lock.",
-   "minutes": 4
-  },
-  {
-   "slug": "process-thread",
-   "title": "Process vs Thread",
-   "minutes": 3,
-   "summary": "In operating systems, processes and threads are fundamental concepts for program execution. Understanding the difference between them is crucial for writing efficient software and acing technical interviews."
-  },
-  {
-   "slug": "cpu-scheduling-notes",
-   "title": "CPU Scheduling",
-   "minutes": 3,
-   "summary": "The scheduler chooses which ready process gets the CPU. Waiting time is turnaround time minus the CPU time needed.",
-   "visualizer": "scheduling"
-  },
-  {
-   "slug": "deadlocks-notes",
-   "title": "Deadlocks",
-   "minutes": 3,
-   "summary": "A deadlock needs mutual exclusion, hold and wait, no preemption and circular wait, all at once. The Banker's algorithm checks whether every process can still finish.",
-   "visualizer": "deadlock"
-  },
-  {
-   "slug": "memory-management",
-   "title": "Memory Management",
-   "minutes": 3,
-   "summary": "The operating system places each process in a free block. First fit takes the first that fits, best fit the smallest that fits, worst fit the largest.",
-   "visualizer": "allocation"
-  },
-  {
-   "slug": "virtual-memory",
-   "title": "Virtual Memory",
-   "minutes": 3,
-   "summary": "Virtual memory keeps only some pages in RAM. Asking for a missing page causes a page fault, and a replacement rule picks which page to remove.",
-   "visualizer": "paging"
-  },
-  {
-   "slug": "file-systems",
-   "title": "File Systems",
-   "minutes": 3,
-   "summary": "A file system records which disk blocks belong to each file. Blocks can be contiguous, linked one to the next, or listed in an index block."
   }
  ],
  "python": [

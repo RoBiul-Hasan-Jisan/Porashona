@@ -100,11 +100,11 @@
    },
    {
     "list": [
-     "Data Hiding- Internal state is protected from unauthorized access",
-     "Controlled Access- Access only through validated methods",
-     "Maintainability- Internal changes don't affect external code",
-     "Reusability- Encapsulated code can be reused across projects",
-     "Flexibility- Can change internal implementation without breaking external code"
+     "Data Hiding - Internal state is protected from unauthorized access",
+     "Controlled Access - Access only through validated methods",
+     "Maintainability - Internal changes don't affect external code",
+     "Reusability - Encapsulated code can be reused across projects",
+     "Flexibility - Can change internal implementation without breaking external code"
     ]
    },
    {
@@ -298,11 +298,11 @@
    },
    {
     "list": [
-     "Access Modifiers- private, protected",
-     "Public Interface- Getters and Setters",
-     "Encapsulation- Bundling data with methods",
-     "Validation Logic- Inside setter methods",
-     "Private Helpers- Internal helper methods"
+     "Access Modifiers - private, protected",
+     "Public Interface - Getters and Setters",
+     "Encapsulation - Bundling data with methods",
+     "Validation Logic - Inside setter methods",
+     "Private Helpers - Internal helper methods"
     ]
    },
    {
@@ -311,11 +311,11 @@
    },
    {
     "list": [
-     "Security- Sensitive data protected",
-     "Validation- Invalid values prevented",
-     "Data Integrity- Consistent state maintained",
-     "Audit Trail- Access can be tracked",
-     "Flexibility- Internal changes without breaking code"
+     "Security - Sensitive data protected",
+     "Validation - Invalid values prevented",
+     "Data Integrity - Consistent state maintained",
+     "Audit Trail - Access can be tracked",
+     "Flexibility - Internal changes without breaking code"
     ]
    },
    {
@@ -673,9 +673,9 @@
    },
    {
     "list": [
-     "Explicit copy:MyClass obj2(obj1);",
-     "Pass by value:void func(MyClass obj)",
-     "Return by Value:ClassName function() { return obj; }"
+     "Explicit copy: MyClass obj2(obj1);",
+     "Pass by value: void func(MyClass obj)",
+     "Return by Value: ClassName function() { return obj; }"
     ]
    },
    {
@@ -850,11 +850,11 @@
    },
    {
     "list": [
-     "Singleton:Only one instance of class allowed",
-     "Utility class:Math class with only static methods",
-     "Factory pattern:Control object creation",
-     "Builder pattern:Complex object construction",
-     "Constants class:Group related constants"
+     "Singleton: Only one instance of class allowed",
+     "Utility class: Math class with only static methods",
+     "Factory pattern: Control object creation",
+     "Builder pattern: Complex object construction",
+     "Constants class: Group related constants"
     ]
    },
    {
@@ -1406,8 +1406,8 @@
    },
    {
     "list": [
-     "Constructor Order:Student → Exam → Result",
-     "Destructor Order:Result → Exam → Student (reverse)",
+     "Constructor Order: Student → Exam → Result",
+     "Destructor Order: Result → Exam → Student (reverse)",
      "Each level initializes its own members"
     ]
    },
@@ -1852,9 +1852,9 @@
    },
    {
     "list": [
-     "C++:Supports operator overloading (except ::, .*, ., ?:)",
-     "Java:Does NOT support operator overloading (only + for String)",
-     "Reason:Java designers prioritized simplicity and clarity"
+     "C++: Supports operator overloading (except ::, .*, ., ?:)",
+     "Java: Does NOT support operator overloading (only + for String)",
+     "Reason: Java designers prioritized simplicity and clarity"
     ]
    },
    {
@@ -3980,9 +3980,9 @@
    },
    {
     "list": [
-     "Model:Data, business logic, database operations",
-     "View:UI presentation, user interface",
-     "Controller:Handles user input, updates model, selects view"
+     "Model: Data, business logic, database operations",
+     "View: UI presentation, user interface",
+     "Controller: Handles user input, updates model, selects view"
     ]
    },
    {
@@ -5421,15 +5421,15 @@
    },
    {
     "list": [
-     "Q67:== (reference) vs .equals() (content)",
-     "Q68:String interning = string pool optimization",
-     "Q69:Strings immutable for security, caching, thread-safety",
-     "Q70:final = constant, prevents overriding/inheritance",
-     "Q71:Abstract class (state) vs Interface (contract)",
-     "Q72:Functional interface = single abstract method",
-     "Q73:Lambda = anonymous function (params) -> body",
-     "Q74:Method reference :: = shorthand for lambda",
-     "Q75:instanceof = type checking before casting"
+     "Q67: == (reference) vs .equals() (content)",
+     "Q68: String interning = string pool optimization",
+     "Q69: Strings immutable for security, caching, thread-safety",
+     "Q70: final = constant, prevents overriding/inheritance",
+     "Q71: Abstract class (state) vs Interface (contract)",
+     "Q72: Functional interface = single abstract method",
+     "Q73: Lambda = anonymous function (params) -> body",
+     "Q74: Method reference :: = shorthand for lambda",
+     "Q75: instanceof = type checking before casting"
     ]
    },
    {
@@ -5438,13 +5438,13 @@
    },
    {
     "list": [
-     "Q76:C++ vs Java: multiple inheritance, pointers, manual memory",
-     "Q77:Multiple inheritance + diamond problem + virtual inheritance",
-     "Q78:Virtual destructors = proper cleanup in polymorphism",
-     "Q79:Friend = non-member access to private members",
-     "Q80:this pointer = current object reference",
-     "Q81:Templates (compile-time) vs Generics (type erasure)",
-     "Q82:Deep copy vs Shallow copy + Rule of Three/Five"
+     "Q76: C++ vs Java: multiple inheritance, pointers, manual memory",
+     "Q77: Multiple inheritance + diamond problem + virtual inheritance",
+     "Q78: Virtual destructors = proper cleanup in polymorphism",
+     "Q79: Friend = non-member access to private members",
+     "Q80: this pointer = current object reference",
+     "Q81: Templates (compile-time) vs Generics (type erasure)",
+     "Q82: Deep copy vs Shallow copy + Rule of Three/Five"
     ]
    }
   ],
@@ -5889,12 +5889,12 @@
    },
    {
     "list": [
-     "instanceof- Always check before downcasting to avoid ClassCastException",
-     "Lambda- Only works with functional interfaces (@FunctionalInterface)",
-     "Generics vs Templates- Java uses type erasure, C++ generates separate code",
-     "SOLID- Remember \"S.O.L.I.D\" or use a mnemonic",
-     "Coupling vs Cohesion- Low coupling + High cohesion = Good design",
-     "Reflection- Powerful but breaks encapsulation - use sparingly"
+     "instanceof - Always check before downcasting to avoid ClassCastException",
+     "Lambda - Only works with functional interfaces (@FunctionalInterface)",
+     "Generics vs Templates - Java uses type erasure, C++ generates separate code",
+     "SOLID - Remember \"S.O.L.I.D\" or use a mnemonic",
+     "Coupling vs Cohesion - Low coupling + High cohesion = Good design",
+     "Reflection - Powerful but breaks encapsulation - use sparingly"
     ]
    }
   ],
