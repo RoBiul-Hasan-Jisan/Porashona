@@ -5,7 +5,7 @@ import { CourseCard } from "@/components/courses/course-card";
 import { HeroVisual } from "@/components/home/hero-visual";
 import { LabShowcase } from "@/components/home/lab-showcase";
 import { ProgressPreview } from "@/components/home/progress-preview";
-import { Mascot, type Pose } from "@/components/shared/mascot";
+import { Mascot } from "@/components/shared/mascot";
 import { T } from "@/components/shared/language";
 import { Container, Section } from "@/components/shared/section";
 import { Button } from "@/components/ui/button";
@@ -14,21 +14,31 @@ import { visualizers } from "@/components/visualizers/catalog";
 import { categories, courses, getCourse } from "@/lib/data/courses";
 import { exercises } from "@/lib/data/exercises";
 import { roadmaps } from "@/lib/data/roadmaps";
+import type { CategoryId } from "@/lib/types";
 
 const more = (href: string, text: string) => <Link href={href} className="flex items-center gap-1 text-sm font-medium text-primary">{text}<ArrowRight className="size-4" /></Link>;
+
+const subjectMascots: Record<CategoryId, string> = {
+  programming: "/subjects/programming.webp",
+  dsa: "/subjects/dsa.webp",
+  os: "/subjects/operating-systems.webp",
+  ml: "/subjects/machine-learning.webp",
+  se: "/subjects/software-engineering.webp",
+};
 export default function Home() {
   const path = roadmaps[1];
-  const poses: Pose[] = ["highlight", "stones", "detective", "papers", "think"];
   return (
     <>
-      <div className="relative isolate overflow-hidden border-b border-border bg-[#d3eefc] dark:bg-[#171a3a]">
-        <Image src="/scenes/meadow.webp" alt="" fill priority sizes="100vw" className="-z-10 object-cover object-bottom dark:opacity-10" />
+      <div className="brand-hero relative isolate overflow-hidden border-b border-border">
         <Container className="grid items-center gap-10 pt-10 pb-28 lg:grid-cols-[1.1fr_1fr] lg:pt-16 lg:pb-40">
           <div>
-            <Mascot pose="rocket" size={130} priority />
+            <div className="mb-4 flex items-center gap-3">
+              <Mascot pose="rocket" size={118} priority animated className="drop-shadow-xl" />
+              <span className="brand-chip inline-flex rounded-full px-3 py-1.5 text-[11px] font-extrabold tracking-[0.12em]">LEARN · EXPLORE · BUILD</span>
+            </div>
             <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl"><T en="Understand Computer Science. Build What Comes Next." bn="Computer Science বুঝুন। আগামীটা গড়ুন।" /></h1>
             <p className="mt-5 max-w-lg text-lg text-muted"><T en="Learn programming, algorithms, operating systems, and machine learning through interactive lessons, visual experiments, and hands-on practice." bn="Interactive lesson, visual experiment ও হাতে-কলমে অনুশীলনের মাধ্যমে programming, algorithm, operating system এবং machine learning শিখুন।" /></p>
-            <div className="mt-7 flex flex-wrap gap-3"><Button asChild size="lg"><Link href="/learn/python/introduction"><T en="Start Learning" bn="শেখা শুরু করুন" /></Link></Button><Button asChild size="lg" variant="outline"><Link href="/courses"><T en="Explore Courses" bn="কোর্স দেখুন" /></Link></Button></div>
+            <div className="mt-7 flex flex-wrap gap-3"><Button asChild size="lg"><Link href="/learn/python/introduction"><T en="Start Learning" bn="শেখা শুরু করুন" /></Link></Button><Button asChild size="lg" variant="outline" className="border-brand-orange/60 hover:bg-brand-orange-soft"><Link href="/courses"><T en="Explore Courses" bn="কোর্স দেখুন" /></Link></Button></div>
           </div>
           <HeroVisual />
         </Container>
@@ -37,7 +47,7 @@ export default function Home() {
         <div className="grid gap-4 md:grid-cols-3">{roadmaps.slice(0, 3).map((r) => <Link key={r.slug} href="/roadmaps"><Card className="h-full p-5 hover:border-primary"><h3 className="font-semibold">{r.title}</h3><p className="mt-1 text-sm text-muted">{r.summary}</p><p className="mt-3 text-xs text-muted">{r.steps.length} steps · about {r.steps.reduce((s, x) => s + x.hours, 0)} hours</p></Card></Link>)}</div>
       </Section>
       <Section title={<T en="Explore CSE subjects" bn="CSE-র বিষয়গুলো" />} className="bg-surface">
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{categories.map((c, i) => <Link key={c.id} href={`/courses?category=${c.id}`} className="flex items-center gap-4 rounded-3xl border border-border bg-bg p-5 hover:border-primary hover:bg-accent-soft"><Mascot pose={poses[i]} size={88} /><span><h3 className="text-lg">{c.title}</h3><p className="mt-1 text-sm text-muted">{c.blurb}</p></span></Link>)}</div>
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{categories.map((c) => <Link key={c.id} href={`/courses?category=${c.id}`} className="flex items-center gap-4 rounded-3xl border border-border bg-bg p-5 hover:border-primary hover:bg-accent-soft"><Image src={subjectMascots[c.id]} alt="" aria-hidden width={88} height={88} sizes="88px" className="h-[88px] w-[88px] shrink-0 object-contain drop-shadow-[0_5px_10px_rgba(12,8,30,0.35)]" /><span><h3 className="text-lg">{c.title}</h3><p className="mt-1 text-sm text-muted">{c.blurb}</p></span></Link>)}</div>
       </Section>
       <Section title={<T en="Learn by experimenting" bn="পরীক্ষা করে শিখুন" />} description="These are live. Change the inputs."><LabShowcase /></Section>
       <Section title="Featured visualizations" className="bg-surface">
@@ -55,9 +65,6 @@ export default function Home() {
       <Section title="Your progress and achievements" className="bg-surface"><ProgressPreview /></Section>
       <Section title="Community and contributors" description="Spotted a mistake or know a great resource? Contributions are reviewed before they are published.">
         <Button asChild variant="outline"><Link href="/resources#contribute">Suggest or report</Link></Button>
-      </Section>
-      <Section title="Go further with Pro" description="Unlock every reference lesson, take timed exams and earn certificates. Coaching centres get one plan for the whole class." action={more("/pricing", "See pricing")}>
-        <div className="flex flex-wrap gap-3"><Button asChild size="lg"><Link href="/pricing">View plans</Link></Button><Button asChild size="lg" variant="outline"><Link href="/exams">See the exams</Link></Button></div>
       </Section>
       <Container className="pb-16"><div className="rounded-2xl bg-ink p-8 text-ink-fg sm:p-12">
         <h2 className="max-w-xl text-2xl font-semibold sm:text-3xl">Don&apos;t just watch. Understand. Experiment. Code. Build.</h2>
