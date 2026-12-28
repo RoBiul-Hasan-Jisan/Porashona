@@ -5,5 +5,5 @@ public/monaco
 !.env.example
 *.tsbuildinfo
 next-env.d.ts
-
+data/
 demo-accounts.json
