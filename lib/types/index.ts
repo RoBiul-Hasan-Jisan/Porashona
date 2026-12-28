@@ -17,6 +17,7 @@ export interface CodeExample { language: CodeLanguage; source: string; output: s
 export interface Lesson {
   slug: string;
   title: string;
+  titleBn?: string;
   minutes: number;
   objectives: string[];
   intro: Text;
@@ -33,7 +34,7 @@ export interface Lesson {
   notes?: boolean;
 }
 
-export interface Module { id: string; title: string; lessons: Lesson[] }
+export interface Module { id: string; title: string; titleBn?: string; lessons: Lesson[] }
 
 export interface Course {
   slug: string;
