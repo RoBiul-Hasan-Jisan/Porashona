@@ -1,6 +1,6 @@
-# In depth: security, virtualization and case studies
+# Security and advanced topics
 
-@@ os-deep-security | Security Threats and Defences | -
+@@ os-security | Security, Authentication and Cryptography | security-intro,security-authentication,security-crypto
 ## The goals
 A system is secure when its resources are used only as intended. Attacks target **confidentiality** (reading), **integrity** (changing), **availability** (denying service) and authenticity. Security must cover the physical machine, the network, the operating system and the applications, and people are part of it.
 ## Program threats
@@ -29,6 +29,18 @@ Prove identity by something you know, have or are. Store passwords only as **sal
 - Antivirus and intrusion detection, watching for known signatures or unusual behaviour.
 - Firewalls, logging, auditing and backups.
 No single layer is enough, so use **defence in depth**. Windows, for example, combines access tokens, integrity levels, user account control, disk encryption and code signing.
+## Design principles
+- Least privilege.
+- Economy of mechanism: keep it simple.
+- Complete mediation: check every access.
+- Fail-safe defaults: deny unless allowed.
+- Open design: do not rely on secrecy of the method.
+- Separation of privilege, least common mechanism and usability.
+The OS matters because every program relies on it.
+## Storing passwords
+Never store plain text. Store a **salted** hash made with a deliberately slow function such as bcrypt, scrypt or Argon2. The salt stops one precomputed table from cracking many accounts.
+## In the OS
+Disk encryption protects a stolen device, but not data while the system is unlocked. Key management is usually the hardest part. Do not invent your own cipher.
 ## Exam focus
 Tell a virus from a worm, and symmetric from asymmetric encryption.
 Q: What makes a worm different from a virus?
@@ -43,20 +55,44 @@ Q: Why add a salt to a password hash?
 - To make login faster
 - To replace the password
 = Each account must be attacked separately.
-Q: Which gives a signature others can verify?
-* Signing with a private key
-- Hashing without any key
-- Sharing one secret with everyone
-- Compressing the message
-= Anyone with the public key can check it.
 Q: What does address space layout randomisation make harder?
 * Guessing where code and data are during an attack
 - Writing files
 - Creating processes
 - Scheduling threads
 = Exploits often depend on fixed addresses.
+Q: Giving a program only the rights it needs is
+* Least privilege
+- Open design
+- Availability
+- Caching
+= It limits damage.
+Q: Fail-safe default means
+* Access is denied unless granted
+- Everything is allowed first
+- Passwords are public
+- Errors are ignored
+= Mistakes then err on the safe side.
+Q: Which is multi-factor?
+* Password plus a code from your phone
+- Two passwords
+- A longer password
+- Username and password
+= It combines different kinds of proof.
+Q: A password hash function should be
+* Deliberately slow
+- As fast as possible
+- Reversible
+- The same as a CRC
+= Slowness limits guessing.
+Q: A digital signature is created with the
+* Private key
+- Public key
+- Salt
+- File name
+= Anyone can verify it with the public key.
 
-@@ os-deep-protection | Protection Models and Access Control | -
+@@ os-protection | Protection and Access Control | security-access
 ## Protection and security
 **Security** deals with attackers and the outside world. **Protection** is the internal mechanism that controls which process or user may use which resource, and how.
 ## Guiding principles
@@ -86,6 +122,8 @@ Access may be removed at once or later, from some or all users, partly or fully,
 **Role-based access control** gives rights to roles and roles to users. In **discretionary** control the owner decides who has access. In **mandatory** control, such as SELinux, a system-wide policy labels subjects and objects, and even the administrator's programs must obey it.
 ## Other methods and languages
 Modern systems add entitlements signed into applications, sandboxes, system-call filters and protected kernel integrity. Language-based protection lets a compiler or runtime enforce rules, as Java's bytecode verification and Rust's ownership do.
+## Who sets the rules
+**Discretionary:** the owner decides. **Mandatory:** system policy decides, as in SELinux. **Role based:** rights belong to roles.
 ## Exam focus
 Draw an access matrix and explain how ACLs and capabilities split it.
 Q: An access control list corresponds to which part of the access matrix?
@@ -112,8 +150,26 @@ Q: A setuid program runs with the rights of
 - The group "others"
 - No one
 = That is how passwd can update a protected file.
+Q: Mode 640 lets the group
+* Read only
+- Read and write
+- Execute only
+- Do nothing
+= 4 is the read bit.
+Q: An access control list is organised by
+* Object
+- CPU
+- Time slice
+- Page frame
+= Each object lists its permitted subjects.
+Q: SELinux is an example of
+* Mandatory access control
+- Scheduling
+- Paging
+- RAID
+= Owners cannot override the policy.
 
-@@ os-deep-virtual-machines | Virtualization in Depth | -
+@@ os-virtualization | Virtual Machines and Containers | vmm-intro
 ## The parts
 A **hypervisor** (virtual machine monitor) runs on a host and gives each **guest** the illusion of its own hardware. Benefits are isolation, consolidation of servers, snapshots, cloning, migration and testing other systems.
 ## Trap and emulate
@@ -136,6 +192,9 @@ It schedules virtual CPUs on real ones, which can disturb a guest's timing. It m
 Copy memory while the guest runs → Recopy changed pages → Pause briefly → Resume on target
 ## Containers against virtual machines
 Containers use namespaces to limit what a process sees and control groups to limit what it uses. They start quickly and are light, but isolation is weaker than a separate kernel.
+## Memory
+There are two mappings: guest virtual to guest physical (by the guest) and guest physical to machine (by the VMM). Hardware support (nested or extended page tables) or shadow tables combine them.
+**Paravirtualization** changes the guest to cooperate with the VMM. Containers, by contrast, share one kernel.
 ## Exam focus
 Explain trap and emulate, and compare type 1, type 2 and containers.
 Q: What do containers share with the host?
@@ -162,8 +221,26 @@ Q: What does a balloon driver help with?
 - Encrypting network traffic
 - Scheduling the disk arm
 = It allocates memory inside the guest so the host can reuse it.
+Q: A hypervisor runs
+* Several operating systems on one machine
+- One thread without a kernel
+- Only file systems
+- A compiler
+= Each guest believes it owns the hardware.
+Q: A guest's privileged instruction typically
+* Traps to the VMM
+- Runs with no checks
+- Deletes the host
+- Is skipped silently always
+= The VMM emulates its effect.
+Q: Containers differ from virtual machines because containers
+* Share the host kernel
+- Each run a full hypervisor
+- Need no operating system
+- Cannot isolate anything
+= They isolate processes, not hardware.
 
-@@ os-deep-distributed | Networks and Distributed Systems | -
+@@ os-distributed | Distributed Systems and File Systems | dist-intro,dist-nfs,dist-afs,security-distributed
 ## Why distribute
 A distributed system is a set of computers with no shared memory or clock, connected by a network. It offers resource sharing, speedup, and reliability, since other machines can continue when one fails.
 ## Network and protocol layers
@@ -177,13 +254,45 @@ In a network operating system users know the machines are separate and log in or
 - Robustness: detect failures, often by heartbeats and timeouts, then reconfigure and recover.
 - Scalability: avoid central bottlenecks.
 A missed reply cannot tell you whether the machine, the link or only the reply failed.
+## Reliable communication
+UDP may drop packets. Reliability adds **acknowledgements**, **timeouts** and retries, with sequence numbers so the receiver can discard duplicates.
+## Remote procedure call
+RPC makes a network request look like a function call. Stubs pack (marshal) arguments and unpack results. It must deal with timeouts, byte order and slow servers.
+## End-to-end argument
+Guarantees such as integrity must finally be checked by the two ends, whatever lower layers promise.
 ## Distributed file systems
 | Model | Where files live |
 | Client–server (NFS, AFS) | A server holds files; clients cache them |
 | Cluster (GFS, HDFS) | A metadata server plus data servers holding replicated chunks |
 **Naming** should be location transparent. Remote access can use remote procedure calls for each operation, or cache blocks locally. A **write-through** cache is safer; **delayed writes** are faster but can lose data. Consistency can be checked by the client or the server can call back when a file changes.
+## Stateless design
+In NFSv2 the server keeps no record of open files. Each request carries everything needed: a **file handle**, offset and count.
+## Why
+A crashed server can restart and continue. Clients simply retry, which is safe because most operations are **idempotent**.
+## Caching
+Clients cache blocks and attributes. NFS uses **flush on close** and checks attributes on open, so another client sees changes after the writer closes. The server must make writes durable before replying.
+## Goal: scale
+Serve many clients per server.
+## Whole-file caching
+On open the client fetches the whole file to its local disk; reads and writes are local; on close a changed file is sent back.
+## Callbacks
+The server promises to tell the client if a cached file changes, so clients need not keep asking. This reduces server load but means the server holds state to rebuild after a crash.
+When two clients write, the last close wins.
+| | NFSv2 | AFS |
+| Cache unit | Blocks | Whole files |
+| Freshness | Client checks | Server callbacks |
+| Server state | Stateless | Tracks callbacks |
 ## Ordering and agreement
 Without a common clock, **logical clocks** order events by cause and effect. Replicas that must agree use consensus algorithms such as Paxos or Raft, which need a majority to be alive.
+## No shared trusted OS
+A remote machine cannot be trusted just because it says who it is. Trust must be established with cryptography.
+## Tools
+- **Certificates:** a certificate authority signs the link between a name and a public key.
+- **TLS:** authenticates the server and encrypts the channel; HTTPS uses it.
+- **Passwords or keys** authenticate clients; SSH supports key pairs.
+- **Tickets:** Kerberos issues time-limited tickets from a trusted server.
+## Dangers
+Man-in-the-middle and replay attacks are countered by certificates, fresh numbers (nonces) and expiry times.
 ## Exam focus
 Compare TCP and UDP, stateful and stateless service, and explain why failures are hard to diagnose.
 Q: Which protocol gives a reliable ordered byte stream?
@@ -192,26 +301,50 @@ Q: Which protocol gives a reliable ordered byte stream?
 - UDP
 - DNS
 = It numbers, acknowledges and resends.
-Q: How many of five consensus replicas may fail while the rest still have a majority?
-* 2
-- 1
-- 3
-- 4
-= Three of five is a majority.
 Q: What is a risk of delayed writes in a client cache?
 * Data can be lost if the client crashes first
 - Reads become impossible
 - The network gets no traffic ever
 - Names stop resolving
 = The server has not received it yet.
-Q: In HDFS-like systems, why are chunks replicated?
-* To survive machine failures and serve more readers
-- To save space
-- To remove the metadata server
-- To avoid using a network
-= Copies on different machines protect the data.
+Q: If no acknowledgement arrives in time, the sender
+* Retries after a timeout
+- Assumes success
+- Deletes the data
+- Formats the server
+= Either the message or the acknowledgement may be lost.
+Q: RPC aims to make a remote request look like
+* A local function call
+- A disk format
+- A page fault
+- A compiler
+= Stubs hide the messaging.
+Q: Why is a stateless server helpful?
+* Crash recovery is simple
+- It never needs disks
+- It removes the network
+- It blocks all clients
+= There is no client state to rebuild.
+Q: AFS caches
+* Whole files on the client's local disk
+- Only inodes on the server
+- Nothing
+- CPU registers
+= Later access is local.
+Q: Two clients modify a file; which version remains?
+* The one closed last
+- The one opened first
+- Both merged line by line
+- Neither
+= Last writer (closer) wins.
+Q: Nonces help against
+* Replay attacks
+- Disk seeks
+- Starvation
+- Fragmentation
+= Old messages cannot be reused.
 
-@@ os-deep-linux | Case Study: Linux | -
+@@ os-linux | Case Study: Linux | -
 ## Origins and design
 Linus Torvalds started Linux in 1991. It is a UNIX-like, open-source kernel, combined with GNU tools and other software into distributions. It aims at speed, standards compliance and portability.
 ## Structure
@@ -253,7 +386,7 @@ Q: What is /proc?
 - A compiler
 = Its contents are generated by the kernel.
 
-@@ os-deep-windows | Case Study: Windows | -
+@@ os-windows | Case Study: Windows | -
 ## Background
 Modern Windows descends from **Windows NT**, designed in the late 1980s under Dave Cutler for security, reliability, portability and compatibility with older software. Windows 10 and 11 belong to this family.
 ## Components
@@ -306,3 +439,4 @@ Q: How does Windows usually start a new program?
 - With mount
 - With mmap only
 = One call creates the process and loads the program.
+

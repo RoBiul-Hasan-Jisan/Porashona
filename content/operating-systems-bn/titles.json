@@ -1,0 +1,38 @@
+{
+ "parts": {
+  "Foundations": "ভিত্তি",
+  "Processes and CPU": "Process ও CPU",
+  "Concurrency and deadlock": "Concurrency ও deadlock",
+  "Memory": "Memory",
+  "Storage, I/O and files": "Storage, I/O ও file",
+  "Security and advanced topics": "Security ও উন্নত বিষয়"
+ },
+ "lessons": {
+  "introduction": "Operating System পরিচিতি",
+  "os-structures": "System Call ও Kernel-এর গঠন",
+  "process-states": "Process ও Process-এর অবস্থা",
+  "os-ipc": "Process-এর মধ্যে যোগাযোগ",
+  "os-threads": "Thread ও Multicore Programming",
+  "cpu-scheduling": "CPU Scheduling",
+  "os-advanced-scheduling": "Feedback Queue, Fair Share ও Multicore",
+  "os-locks": "Race Condition ও Lock",
+  "os-semaphores": "Semaphore, Monitor ও Condition Variable",
+  "os-classic-problems": "চিরচেনা সমস্যা ও Event-ভিত্তিক Concurrency",
+  "deadlocks": "Deadlock",
+  "os-address-spaces": "Address Space ও Segmentation",
+  "memory-allocation": "Memory বরাদ্দ",
+  "os-paging": "Paging ও TLB",
+  "page-replacement": "Virtual Memory ও Page Replacement",
+  "os-io": "I/O System",
+  "os-mass-storage": "Disk, SSD, RAID ও Data-র শুদ্ধতা",
+  "os-files": "File ও Directory",
+  "os-file-systems": "File System-এর বাস্তবায়ন ও পুনরুদ্ধার",
+  "os-mounting": "Mounting ও Virtual File System",
+  "os-security": "Security, Authentication ও Cryptography",
+  "os-protection": "Protection ও Access Control",
+  "os-virtualization": "Virtual Machine ও Container",
+  "os-distributed": "Distributed System ও File System",
+  "os-linux": "Case Study: Linux",
+  "os-windows": "Case Study: Windows"
+ }
+}
