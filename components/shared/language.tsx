@@ -18,3 +18,8 @@ export function T({ en, bn }: { en: ReactNode; bn: ReactNode }) {
   const { lang } = useLanguage();
   return <span lang={lang}>{lang === "bn" ? bn : en}</span>;
 }
+
+/** Like T, without a wrapping element, so it can hold whole blocks. */
+export function L({ en, bn }: { en: ReactNode; bn: ReactNode }) {
+  return <>{useLanguage().lang === "bn" ? bn : en}</>;
+}

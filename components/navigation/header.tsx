@@ -11,7 +11,7 @@ import { cn } from "@/lib/utils/cn";
 
 const links = [
   ["/courses", "Explore Courses", "কোর্সসমূহ"], ["/roadmaps", "Learning Roadmaps", "রোডম্যাপ"], ["/practice", "Practice", "অনুশীলন"],
-  ["/exams", "Exams", "পরীক্ষা"], ["/pricing", "Pricing", "মূল্য"], ["/playground", "Playground", "প্লেগ্রাউন্ড"], ["/resources", "Resources", "রিসোর্স"], ["/about", "About", "আমাদের কথা"],
+  ["/exams", "Exams", "পরীক্ষা"], ["/playground", "Playground", "প্লেগ্রাউন্ড"], ["/resources", "Resources", "রিসোর্স"], ["/about", "About", "আমাদের কথা"],
 ] as const;
 
 export function Header() {
@@ -31,8 +31,12 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-bg/92 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-7xl items-center gap-2 px-4 sm:px-6">
-        <Link href="/" className="mr-3 flex items-center gap-2 font-semibold">
-          <Mascot pose="wave" size={38} /><span className="text-xl font-extrabold text-primary">Porashona</span>
+        <Link href="/" aria-label="Porashona home" className="group mr-3 flex shrink-0 items-center gap-2.5 rounded-2xl px-1 py-1">
+          <Mascot pose="wave" size={42} className="transition-transform group-hover:scale-105" />
+          <span className="flex flex-col leading-none">
+            <span className="brand-wordmark text-[1.35rem] font-black text-primary">Porashona</span>
+            <span className="mt-1 text-[9px] font-extrabold tracking-[0.2em] text-brand-orange-ink">CSE LEARNING</span>
+          </span>
         </Link>
         <nav aria-label="Main" className="hidden items-center xl:flex">{nav}</nav>
         <div className="ml-auto flex items-center gap-1">
